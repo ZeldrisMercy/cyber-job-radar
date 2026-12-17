@@ -1,5 +1,6 @@
 """Public board scanner and offline search result importer."""
 import json
+from concurrent.futures import ThreadPoolExecutor
 import re
 import sys
 import time
@@ -8,6 +9,9 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import build_opener, HTTPRedirectHandler
+
+
+FILTERS = json.loads(Path(__file__).with_name("filters.json").read_text())
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -44,7 +48,7 @@ def collect(provider, slug, get=fetch):
     if provider == 'lever':
         seen = set()
         for _ in range(80):
-            page = get(f'https://api.lever.co/v0/postings/{slug}?mode=json&limit=50&skip={len(seen)}')
+            page = get(f'https://api.lever.co/v0/postings/{slug}?mode=json&limit=100&skip={len(seen)}')
             if not isinstance(page, list):
                 raise ValueError("schema")
             if not page:
@@ -53,7 +57,7 @@ def collect(provider, slug, get=fetch):
                 if j['id'] in seen:
                     raise ValueError("pagination")
                 seen.add(j['id'])
-                yield j['id'], j['text'], j['hostedUrl'], j['categories'].get('location')
+                yield j['id'], j['text'], j['hostedUrl'], j['categories'].get('location') or j.get('workplaceType')
         raise ValueError("page budget")
     if provider == 'greenhouse':
         data = get(f'https://boards-api.greenhouse.io/v1/boards/{slug}/jobs')
@@ -74,9 +78,8 @@ def item(title, url, location=None):
     if u.scheme != 'https' or not re.fullmatch(r'[a-zA-Z0-9.-]+', u.netloc) or not title.strip():
         raise ValueError("invalid listing")
     return dict(title=title.strip(), url=u._replace(fragment='').geturl(),
-                location=location, focus=bool(re.search(
-                    r'\bsoc\b|security|seguran[cç]a|infra|linux|redes|network|support|suporte|incident|siem|cyber|blue team',
-                    title, re.I)))
+                location=location, focus=bool(re.search(FILTERS['roles'], title, re.I)),
+                regional=bool(re.search(FILTERS['region'], f'{title} {location or ""}', re.I)))
 
 
 def import_links(rows):
@@ -87,11 +90,12 @@ def import_links(rows):
     return list(found.values())
 
 
-def scan(config, prior, now, get=fetch):
+def scan_provider(config, prior, now, get=fetch):
     history = prior.get('history', {}).copy()
     health, items = {}, {}
     for provider, boards in config.items():
-        for slug in boards:
+        for slug in sorted(boards, key=lambda s: s == "jobgether"):
+            print(json.dumps(dict(starting=slug)))
             board = f'{provider}/{slug}'
             try:
                 batch = {f'{board}/{key}': item(title, url, loc)
@@ -105,6 +109,25 @@ def scan(config, prior, now, get=fetch):
                 health[board] = dict(status='failed', error=type(exc).__name__, code=getattr(exc,'code',None))
             print(json.dumps(dict(board=board, **health[board])))
     return dict(generated_at=now, coverage=health, history=history, items=list(items.values()))
+
+
+def scan(config, prior, now, get=fetch):
+    # Only different hosts run concurrently. A single worker owns each provider.
+    result = dict(generated_at=now, coverage={}, history=prior.get('history', {}).copy())
+    by_url = {}
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        tasks = []
+        for provider, slugs in config.items():
+            subset = {k: v for k, v in result['history'].items() if k.startswith(provider + '/')}
+            tasks.append(pool.submit(scan_provider, {provider: slugs}, {'history': subset}, now, get))
+        for task in tasks:
+            batch = task.result()
+            result['coverage'].update(batch['coverage'])
+            result['history'].update(batch['history'])
+            for job in batch['items']:
+                by_url.setdefault(job['url'], job)
+    result['items'] = list(by_url.values())
+    return result
 
 
 if __name__ == '__main__':
