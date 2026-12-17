@@ -1,0 +1,272 @@
+{
+ "coverage": {
+  "ashby/amagistechcareers": {
+   "count": 2,
+   "status": "ok"
+  },
+  "ashby/apex-technology-inc": {
+   "count": 137,
+   "status": "ok"
+  },
+  "ashby/arq": {
+   "count": 38,
+   "status": "ok"
+  },
+  "ashby/avra": {
+   "count": 11,
+   "status": "ok"
+  },
+  "ashby/breakmark": {
+   "count": 53,
+   "status": "ok"
+  },
+  "ashby/consensys": {
+   "count": 3,
+   "status": "ok"
+  },
+  "ashby/double": {
+   "count": 11,
+   "status": "ok"
+  },
+  "ashby/enter-ai": {
+   "count": 29,
+   "status": "ok"
+  },
+  "ashby/hirehangar": {
+   "count": 128,
+   "status": "ok"
+  },
+  "ashby/horizon3ai": {
+   "count": 184,
+   "status": "ok"
+  },
+  "ashby/litellm": {
+   "count": 18,
+   "status": "ok"
+  },
+  "ashby/localstack": {
+   "count": 7,
+   "status": "ok"
+  },
+  "ashby/manychat": {
+   "count": 27,
+   "status": "ok"
+  },
+  "ashby/motorway": {
+   "count": 22,
+   "status": "ok"
+  },
+  "ashby/nubank": {
+   "count": 93,
+   "status": "ok"
+  },
+  "ashby/posh-ai": {
+   "count": 5,
+   "status": "ok"
+  },
+  "ashby/pragmatike": {
+   "count": 76,
+   "status": "ok"
+  },
+  "ashby/retell-ai": {
+   "count": 11,
+   "status": "ok"
+  },
+  "ashby/sardine": {
+   "count": 34,
+   "status": "ok"
+  },
+  "ashby/semperis": {
+   "count": 29,
+   "status": "ok"
+  },
+  "ashby/skiffra": {
+   "count": 5,
+   "status": "ok"
+  },
+  "ashby/skydropx": {
+   "count": 30,
+   "status": "ok"
+  },
+  "ashby/tako": {
+   "count": 15,
+   "status": "ok"
+  },
+  "ashby/tigerdata": {
+   "count": 5,
+   "status": "ok"
+  },
+  "ashby/truelogic": {
+   "count": 86,
+   "status": "ok"
+  },
+  "ashby/withclutch": {
+   "count": 13,
+   "status": "ok"
+  },
+  "greenhouse/abinbev": {
+   "count": 48,
+   "status": "ok"
+  },
+  "greenhouse/aloyoga": {
+   "count": 428,
+   "status": "ok"
+  },
+  "greenhouse/aspenviewtech": {
+   "count": 72,
+   "status": "ok"
+  },
+  "greenhouse/bees": {
+   "count": 45,
+   "status": "ok"
+  },
+  "greenhouse/c6bank": {
+   "count": 170,
+   "status": "ok"
+  },
+  "greenhouse/capco": {
+   "count": 656,
+   "status": "ok"
+  },
+  "greenhouse/clara": {
+   "count": 120,
+   "status": "ok"
+  },
+  "greenhouse/elo": {
+   "count": 17,
+   "status": "ok"
+  },
+  "greenhouse/fivesky": {
+   "count": 3,
+   "status": "ok"
+  },
+  "greenhouse/getnet": {
+   "count": 61,
+   "status": "ok"
+  },
+  "greenhouse/ifoodcarreiras": {
+   "count": 82,
+   "status": "ok"
+  },
+  "greenhouse/ilia": {
+   "count": 9,
+   "status": "ok"
+  },
+  "greenhouse/inter": {
+   "count": 78,
+   "status": "ok"
+  },
+  "greenhouse/jusbrasil": {
+   "count": 19,
+   "status": "ok"
+  },
+  "greenhouse/knowbe4": {
+   "count": 62,
+   "status": "ok"
+  },
+  "greenhouse/nimblegravity": {
+   "count": 13,
+   "status": "ok"
+  },
+  "greenhouse/pronto": {
+   "count": 36,
+   "status": "ok"
+  },
+  "greenhouse/quintoandar": {
+   "count": 88,
+   "status": "ok"
+  },
+  "greenhouse/stone": {
+   "count": 203,
+   "status": "ok"
+  },
+  "greenhouse/tenableinc": {
+   "count": 56,
+   "status": "ok"
+  },
+  "greenhouse/vitta": {
+   "count": 2,
+   "status": "ok"
+  },
+  "greenhouse/vmlenterprisesolutions": {
+   "count": 112,
+   "status": "ok"
+  },
+  "greenhouse/volexity": {
+   "count": 8,
+   "status": "ok"
+  },
+  "greenhouse/wgroup": {
+   "count": 49,
+   "status": "ok"
+  },
+  "greenhouse/yubico": {
+   "count": 24,
+   "status": "ok"
+  },
+  "lever/base-flowa": {
+   "count": 9,
+   "status": "ok"
+  },
+  "lever/ciandt": {
+   "count": 68,
+   "status": "ok"
+  },
+  "lever/coins": {
+   "count": 90,
+   "status": "ok"
+  },
+  "lever/flashapp": {
+   "count": 13,
+   "status": "ok"
+  },
+  "lever/jumpcloud": {
+   "count": 31,
+   "status": "ok"
+  },
+  "lever/lalamove": {
+   "count": 133,
+   "status": "ok"
+  },
+  "lever/lvs1": {
+   "count": 40,
+   "status": "ok"
+  },
+  "lever/massive-rocket": {
+   "count": 21,
+   "status": "ok"
+  },
+  "lever/moonpay": {
+   "count": 23,
+   "status": "ok"
+  },
+  "lever/oowlish": {
+   "count": 13,
+   "status": "ok"
+  },
+  "lever/rfa-2": {
+   "count": 13,
+   "status": "ok"
+  },
+  "lever/rws": {
+   "count": 133,
+   "status": "ok"
+  },
+  "lever/tryjeeves": {
+   "count": 89,
+   "status": "ok"
+  },
+  "lever/watchguard": {
+   "count": 27,
+   "status": "ok"
+  }
+ },
+ "generated_at": "2026-12-17T22:49:52.337259+00:00",
+ "review": {
+  "brazil": 90,
+  "other": 192,
+  "remote": 56
+ },
+ "unique": 4236,
+ "withheld": 0
+}
