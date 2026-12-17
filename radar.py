@@ -52,17 +52,24 @@ def collect(provider, slug, get=fetch):
         raise ValueError("slug")
     if provider == 'lever':
         seen = set()
+        offset = 0
         for _ in range(80):
-            page = get(f'https://api.lever.co/v0/postings/{slug}?mode=json&limit=100&skip={len(seen)}')
+            page = get(f'https://api.lever.co/v0/postings/{slug}?mode=json&limit=100&skip={offset}')
             if not isinstance(page, list):
                 raise ValueError("schema")
             if not page:
                 return
+            before = len(seen)
+            offset += len(page)
             for j in page:
                 if j['id'] in seen:
-                    raise ValueError("pagination")
+                    continue
                 seen.add(j['id'])
                 yield j['id'], j['text'], j['hostedUrl'], j['categories'].get('location') or j.get('workplaceType')
+            if len(seen) == before:
+                raise ValueError("pagination")
+            if len(seen) - before != len(page):
+                print(json.dumps(dict(board=slug, warning="overlapping_pages", offset=offset)))
         raise ValueError("page budget")
     if provider == 'greenhouse':
         data = get(f'https://boards-api.greenhouse.io/v1/boards/{slug}/jobs')
@@ -126,7 +133,10 @@ def scan_provider(config, prior, now, get=fetch):
                 if isinstance(exc, HTTPError):
                     exc.close()
                 denials = denials + 1 if getattr(exc, 'code', None) == 403 else 0
-                health[board] = dict(status='failed', error=type(exc).__name__, code=getattr(exc,'code',None))
+                category = str(exc) if str(exc) in {
+                    'page budget', 'pagination', 'schema', 'partial', 'oversize', 'invalid listing'
+                } else type(exc).__name__
+                health[board] = dict(status='failed', error=category, code=getattr(exc,'code',None))
             print(json.dumps(dict(board=board, **health[board])))
     return dict(generated_at=now, coverage=health, history=history, items=list(items.values()))
 

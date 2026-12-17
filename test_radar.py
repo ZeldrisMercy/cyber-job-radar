@@ -78,3 +78,23 @@ class Tests(unittest.TestCase):
         for title in ['SOC N1', 'Analista de Segurança da Informação', 'CSIRT',
                       'Analista de Infraestrutura', 'Incident Responder', 'IAM Analyst']:
             self.assertTrue(item(title, 'https://a.test/2')['focus'], title)
+
+    def test_page_overlap(self):
+        pages = iter([[job], [job, dict(job, id='2')], []])
+        urls = []
+
+        def load(url):
+            urls.append(url)
+            return next(pages)
+        self.assertEqual([j[0] for j in collect('lever', 'test', load)], ['1', '2'])
+        self.assertTrue(urls[-1].endswith('skip=3'))
+
+    def test_markdown_escape(self):
+        from review import label
+        self.assertNotIn('](', label('Developer](https://a.test)'))
+        self.assertNotIn('<', label('<script>'))
+
+    def test_greenhouse_legacy_link(self):
+        from digest import public_url
+        row = dict(key='greenhouse/test/123', url='https://boards.greenhouse.io/test/jobs/123')
+        self.assertEqual(public_url(row), 'https://job-boards.greenhouse.io/test/jobs/123')

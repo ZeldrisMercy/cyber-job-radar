@@ -6,6 +6,10 @@ A Python discovery pipeline for defensive security, operations and infrastructur
 
 ## Review the latest run
 
+**[Open the live shortlist](https://github.com/ZeldrisMercy/cyber-job-radar/tree/data)** · Sorted by defensive security signals and seniority.
+
+Chainlink Labs currently requires a separate web search after the public API returned 404.
+
 | File on the data branch | How to use it |
 | --- | --- |
 | [Health](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/health.json) | Check per-board errors, empty responses, skipped requests and unique URL counts. |

@@ -17,6 +17,8 @@ BRAZIL = re.compile(r'brasil|brazil|\bbr\b|s[aã]o paulo|belo horizonte|contagem
 def public_url(job):
     provider, slug, key = job['key'].split('/', 2)
     u = urlsplit(job['url'])
+    if provider == 'greenhouse' and u.netloc == 'boards.greenhouse.io' and key.isdigit():
+        return f'https://job-boards.greenhouse.io/{slug}/jobs/{key}'
     if u.scheme == 'https' and u.netloc in HOSTS[provider] and re.fullmatch(r'/[a-zA-Z0-9_./-]+', u.path):
         return u._replace(query='', fragment='').geturl()
     if provider == 'greenhouse' and key.isdigit():
