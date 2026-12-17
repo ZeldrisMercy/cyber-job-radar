@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:49:52.337259+00:00",
+ "generated_at": "2026-12-17T22:52:06.979466+00:00",
  "items": [
   {
    "first_seen": "2026-12-17",
@@ -10,6 +10,11 @@
    "first_seen": "2026-12-17",
    "title": "Application Security Engineer",
    "url": "https://jobs.lever.co/tryjeeves/650736f8-85d2-4da8-adab-a5f59d4e8300"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Senior Site Reliability Engineer (SRE)",
+   "url": "https://jobs.lever.co/swile/da48a613-ddea-416e-9556-faaf8dba70c8"
   },
   {
    "first_seen": "2026-12-17",
@@ -25,16 +30,6 @@
    "first_seen": "2026-12-17",
    "title": "Analista de Infraestrutura (SysOps/DevOps/SRE) Sr.",
    "url": "https://jobs.lever.co/base-flowa/2636715f-867f-4426-9744-d6b9fce201df"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Talent Sourcer (Strategy & Consulting) - Technology & Creative Network",
-   "url": "https://jobs.ashbyhq.com/truelogic/fa605c6b-3ba1-4b4f-9afc-ec5e4b854620"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Talent Sourcer (Design & Creative) - Technology & Creative Network",
-   "url": "https://jobs.ashbyhq.com/truelogic/2ec38fbf-51b0-4cba-9455-f6f36de1c70c"
   },
   {
    "first_seen": "2026-12-17",
@@ -83,13 +78,18 @@
   },
   {
    "first_seen": "2026-12-17",
-   "title": "Quality Assurance (Support)",
-   "url": "https://jobs.ashbyhq.com/Skydropx/a64baf24-01cc-4744-a1e7-6187d03358a7"
+   "title": "Infrastructure Engineer (Brazil)",
+   "url": "https://jobs.ashbyhq.com/articul8/bcab484a-1557-4656-b464-02cca66a32ed"
   },
   {
    "first_seen": "2026-12-17",
-   "title": "Assistente de Suporte Ao Negocio",
-   "url": "https://jobs.ashbyhq.com/Skydropx/1468e85c-9e82-4d4b-b16e-28512a2ef545"
+   "title": "Infrastructure Engineer (India)",
+   "url": "https://jobs.ashbyhq.com/articul8/0092cc6c-3681-4c56-8cdb-53fa637b1f6a"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Quality Assurance (Support)",
+   "url": "https://jobs.ashbyhq.com/Skydropx/a64baf24-01cc-4744-a1e7-6187d03358a7"
   },
   {
    "first_seen": "2026-12-17",
@@ -98,8 +98,53 @@
   },
   {
    "first_seen": "2026-12-17",
+   "title": "Staff Site Reliability Engineer - Dev Platform",
+   "url": "https://jobs.ashbyhq.com/Payward/e24e55c7-a5dc-40c5-ac58-bd09284ca87e"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Analista de Suporte - Serviços Financeiros | Vaga exclusiva para Pessoa com Deficiência",
+   "url": "https://job-boards.greenhouse.io/xpinc/jobs/8790772002"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Technical Security Governance Lead - Exposure Management",
+   "url": "https://job-boards.greenhouse.io/wpp/jobs/8949620002"
+  },
+  {
+   "first_seen": "2026-12-17",
    "title": "Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo (Remote)",
    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5511752008"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Manager, Tier 2 Support",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8164464003"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Senior Security Engineer, Network & Zero Trust",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8032194003"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Senior Software Engineer, Security Platform",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031669003"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Senior Security Engineer, Detection & Response",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031469003"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Principal Infrastructure Engineer",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7993258003"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Senior Site Reliability Engineer",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7612267003"
   },
   {
    "first_seen": "2026-12-17",
@@ -123,11 +168,6 @@
   },
   {
    "first_seen": "2026-12-17",
-   "title": "Grupo QuintoAndar | Especialista em Sistemas de Cobrança (CyberFinancial)",
-   "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4374532009"
-  },
-  {
-   "first_seen": "2026-12-17",
    "title": "Grupo QuintoAndar | Senior Site Reliability Engineer",
    "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4249527009"
   },
@@ -148,248 +188,23 @@
   },
   {
    "first_seen": "2026-12-17",
+   "title": "Analista de Suporte ao Cliente (CX) - Vaga Afirmativa para Pessoas com Deficiência",
+   "url": "https://job-boards.greenhouse.io/gympass/jobs/8986574002"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Staff Corporate Network Engineer | CorpIT",
+   "url": "https://job-boards.greenhouse.io/gympass/jobs/8949998002"
+  },
+  {
+   "first_seen": "2026-12-17",
    "title": "Senior Implementation Support Analyst",
    "url": "https://job-boards.greenhouse.io/getnet/jobs/4860649101"
   },
   {
    "first_seen": "2026-12-17",
-   "title": "Credit Operations & Control Desk Analyst (Analista de Operações de Crédito e Mesa de Controle) – São Paulo (Hybrid)",
-   "url": "https://job-boards.greenhouse.io/clara/jobs/5290216007"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Engenheiro de Segurança do Trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8496410"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Analista de SMS com foco em Saúde e Segurança (Engenheiro Segurança do Trabalho)",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8496380"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Engenheiro Segurança do Trabalho - Home Office",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8496348"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho | Hibrido",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8487751"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho - Hibrido",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8487683"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Analista de SMS com foco em Saúde e Segurança (Engenheiro Segurança do Trabalho)",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8487663"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Analista de SMS com foco em Saúde e Segurança (Engenheiro Segurança do Trabalho)",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8487649"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8477255"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho - Turno - Macaé",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8473695"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8468973"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8468966"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Analista de Negócios Pleno - Ênfase em Suporte à Gestão - Híbrido - Macaé/RJ",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8468383"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em Segurança do Trabalho - Presencial - Macaé/RJ",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8468346"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Analista de Negócios Pleno - Ênfase em Suporte à Gestão - Híbrido - Rio de Janeiro/RJ",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8457680"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho - Turno - Macaé",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8457621"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em Segurança do Trabalho - Presencial - Rio de Janeiro/RJ",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8457459"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Engenheiro de Segurança do Trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8419232"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8419203"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8419183"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8417224"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho | Remoto",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8414216"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8399459"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Engenheiro de Segurança do Trabalho - Presencial - Itaboraí/RJ",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8392910"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho | Remoto",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8385343"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8378245"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho - Araucária - PR",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8352683"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho - Araucária - PR",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8352453"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8318542"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8318495"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8318453"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8318408"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8318394"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em Segurança do Trabalho | São José dos Campos/SP - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8318387"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Engenheiro de Segurança do Trabalho - Home Office com Embarque Eventual",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8303400"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho - Offshore",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8267741"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em Segurança do Trabalho onshore - Presencial Catu/BA",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8262011"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em Segurança do Trabalho onshore - Presencial Macaé",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8261965"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho - Remoto",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8247151"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho - Turno - Macaé",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8243733"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Trade Support Senior - Com Inglês - 100% Presencial - Barueri/SP",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8224378"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico de Segurança do Trabalho - Híbrido 3x - Rio de Janeiro - RJ",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8128662"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8107029"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8107020"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8107014"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8106996"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8106990"
-  },
-  {
-   "first_seen": "2026-12-17",
-   "title": "Técnico em segurança do trabalho - Presencial",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8106986"
+   "title": "Senior Site Reliability Engineer (SRE) – Application Observability & Readiness (Azure)",
+   "url": "https://job-boards.greenhouse.io/encora10/jobs/5250992007"
   },
   {
    "first_seen": "2026-12-17",
@@ -413,6 +228,11 @@
   },
   {
    "first_seen": "2026-12-17",
+   "title": "Especialista em Engenharia de Plataforma com foco em GCP | SRE Experience",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4739905005"
+  },
+  {
+   "first_seen": "2026-12-17",
    "title": "SRE | Site Reliability Engineering",
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4732405005"
   },
@@ -428,6 +248,11 @@
   },
   {
    "first_seen": "2026-12-17",
+   "title": "SRE | Developer Platform / Polymer",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4712712005"
+  },
+  {
+   "first_seen": "2026-12-17",
    "title": "Sr Cyber Engineer | Atom Security - Squads",
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4699233005"
   },
@@ -440,6 +265,11 @@
    "first_seen": "2026-12-17",
    "title": "Intermediate Support Analyst",
    "url": "https://job-boards.greenhouse.io/bees/jobs/8690833002"
+  },
+  {
+   "first_seen": "2026-12-17",
+   "title": "Senior Network Engineer - Campinas/SP",
+   "url": "https://job-boards.greenhouse.io/agibank/jobs/5510675008"
   },
   {
    "first_seen": "2026-12-17",

@@ -4,12 +4,20 @@
    "count": 2,
    "status": "ok"
   },
+  "ashby/anyone-ai": {
+   "count": 177,
+   "status": "ok"
+  },
   "ashby/apex-technology-inc": {
    "count": 137,
    "status": "ok"
   },
   "ashby/arq": {
    "count": 38,
+   "status": "ok"
+  },
+  "ashby/articul8": {
+   "count": 20,
    "status": "ok"
   },
   "ashby/avra": {
@@ -20,8 +28,21 @@
    "count": 53,
    "status": "ok"
   },
+  "ashby/chainlink-labs": {
+   "code": 404,
+   "error": "HTTPError",
+   "status": "failed"
+  },
   "ashby/consensys": {
    "count": 3,
+   "status": "ok"
+  },
+  "ashby/delinea": {
+   "count": 78,
+   "status": "ok"
+  },
+  "ashby/doctoralia-brasil": {
+   "count": 12,
    "status": "ok"
   },
   "ashby/double": {
@@ -30,6 +51,10 @@
   },
   "ashby/enter-ai": {
    "count": 29,
+   "status": "ok"
+  },
+  "ashby/gt-hq": {
+   "count": 7,
    "status": "ok"
   },
   "ashby/hirehangar": {
@@ -60,12 +85,28 @@
    "count": 93,
    "status": "ok"
   },
+  "ashby/optery": {
+   "count": 15,
+   "status": "ok"
+  },
+  "ashby/paymentology": {
+   "count": 6,
+   "status": "ok"
+  },
+  "ashby/payward": {
+   "count": 53,
+   "status": "ok"
+  },
   "ashby/posh-ai": {
    "count": 5,
    "status": "ok"
   },
   "ashby/pragmatike": {
    "count": 76,
+   "status": "ok"
+  },
+  "ashby/reap": {
+   "count": 8,
    "status": "ok"
   },
   "ashby/retell-ai": {
@@ -88,16 +129,48 @@
    "count": 30,
    "status": "ok"
   },
+  "ashby/snyk": {
+   "count": 35,
+   "status": "ok"
+  },
   "ashby/tako": {
    "count": 15,
+   "status": "ok"
+  },
+  "ashby/tessera-labs": {
+   "count": 33,
    "status": "ok"
   },
   "ashby/tigerdata": {
    "count": 5,
    "status": "ok"
   },
+  "ashby/tilthq": {
+   "count": 24,
+   "status": "ok"
+  },
+  "ashby/tivita": {
+   "count": 2,
+   "status": "ok"
+  },
+  "ashby/trm-labs": {
+   "count": 78,
+   "status": "ok"
+  },
   "ashby/truelogic": {
    "count": 86,
+   "status": "ok"
+  },
+  "ashby/vanta": {
+   "count": 39,
+   "status": "ok"
+  },
+  "ashby/vidmob": {
+   "count": 3,
+   "status": "ok"
+  },
+  "ashby/whippy": {
+   "count": 25,
    "status": "ok"
   },
   "ashby/withclutch": {
@@ -108,8 +181,16 @@
    "count": 48,
    "status": "ok"
   },
+  "greenhouse/agibank": {
+   "count": 96,
+   "status": "ok"
+  },
   "greenhouse/aloyoga": {
    "count": 428,
+   "status": "ok"
+  },
+  "greenhouse/alpaca": {
+   "count": 78,
    "status": "ok"
   },
   "greenhouse/aspenviewtech": {
@@ -136,12 +217,32 @@
    "count": 17,
    "status": "ok"
   },
+  "greenhouse/encora10": {
+   "count": 259,
+   "status": "ok"
+  },
+  "greenhouse/exame": {
+   "count": 6,
+   "status": "ok"
+  },
   "greenhouse/fivesky": {
    "count": 3,
    "status": "ok"
   },
+  "greenhouse/flexport": {
+   "count": 228,
+   "status": "ok"
+  },
   "greenhouse/getnet": {
    "count": 61,
+   "status": "ok"
+  },
+  "greenhouse/gitlab": {
+   "count": 236,
+   "status": "ok"
+  },
+  "greenhouse/gympass": {
+   "count": 75,
    "status": "ok"
   },
   "greenhouse/ifoodcarreiras": {
@@ -152,12 +253,20 @@
    "count": 9,
    "status": "ok"
   },
+  "greenhouse/inflect": {
+   "count": 2,
+   "status": "ok"
+  },
   "greenhouse/inter": {
    "count": 78,
    "status": "ok"
   },
   "greenhouse/jusbrasil": {
    "count": 19,
+   "status": "ok"
+  },
+  "greenhouse/keepersecurity": {
+   "count": 57,
    "status": "ok"
   },
   "greenhouse/knowbe4": {
@@ -176,12 +285,24 @@
    "count": 88,
    "status": "ok"
   },
+  "greenhouse/securityscorecard": {
+   "count": 12,
+   "status": "ok"
+  },
+  "greenhouse/sezzle": {
+   "count": 147,
+   "status": "ok"
+  },
   "greenhouse/stone": {
    "count": 203,
    "status": "ok"
   },
   "greenhouse/tenableinc": {
    "count": 56,
+   "status": "ok"
+  },
+  "greenhouse/turing": {
+   "count": 29,
    "status": "ok"
   },
   "greenhouse/vitta": {
@@ -200,12 +321,28 @@
    "count": 49,
    "status": "ok"
   },
+  "greenhouse/wpp": {
+   "count": 193,
+   "status": "ok"
+  },
+  "greenhouse/xpinc": {
+   "count": 105,
+   "status": "ok"
+  },
   "greenhouse/yubico": {
    "count": 24,
    "status": "ok"
   },
   "lever/base-flowa": {
    "count": 9,
+   "status": "ok"
+  },
+  "lever/bluelightconsulting": {
+   "count": 1357,
+   "status": "ok"
+  },
+  "lever/certik": {
+   "count": 28,
    "status": "ok"
   },
   "lever/ciandt": {
@@ -216,9 +353,18 @@
    "count": 90,
    "status": "ok"
   },
+  "lever/despegar": {
+   "count": 97,
+   "status": "ok"
+  },
   "lever/flashapp": {
    "count": 13,
    "status": "ok"
+  },
+  "lever/jobgether": {
+   "code": null,
+   "error": "ValueError",
+   "status": "failed"
   },
   "lever/jumpcloud": {
    "count": 31,
@@ -252,6 +398,10 @@
    "count": 133,
    "status": "ok"
   },
+  "lever/swile": {
+   "count": 20,
+   "status": "ok"
+  },
   "lever/tryjeeves": {
    "count": 89,
    "status": "ok"
@@ -261,12 +411,12 @@
    "status": "ok"
   }
  },
- "generated_at": "2026-12-17T22:49:52.337259+00:00",
+ "generated_at": "2026-12-17T22:52:06.979466+00:00",
  "review": {
-  "brazil": 90,
-  "other": 192,
-  "remote": 56
+  "brazil": 56,
+  "other": 324,
+  "remote": 161
  },
- "unique": 4236,
+ "unique": 7876,
  "withheld": 0
 }
