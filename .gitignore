@@ -1,0 +1,4 @@
+feed.json
+feed.tmp
+__pycache__/
+.env
