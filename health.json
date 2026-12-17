@@ -28,11 +28,6 @@
    "count": 53,
    "status": "ok"
   },
-  "ashby/chainlink-labs": {
-   "code": 404,
-   "error": "HTTPError",
-   "status": "failed"
-  },
   "ashby/consensys": {
    "count": 3,
    "status": "ok"
@@ -238,7 +233,7 @@
    "status": "ok"
   },
   "greenhouse/gitlab": {
-   "count": 236,
+   "count": 235,
    "status": "ok"
   },
   "greenhouse/gympass": {
@@ -362,9 +357,8 @@
    "status": "ok"
   },
   "lever/jobgether": {
-   "code": null,
-   "error": "ValueError",
-   "status": "failed"
+   "count": 3548,
+   "status": "ok"
   },
   "lever/jumpcloud": {
    "count": 31,
@@ -411,12 +405,12 @@
    "status": "ok"
   }
  },
- "generated_at": "2026-12-17T22:52:06.979466+00:00",
+ "generated_at": "2026-12-17T22:55:21.938093+00:00",
  "review": {
-  "brazil": 56,
-  "other": 324,
-  "remote": 161
+  "brazil": 87,
+  "other": 531,
+  "remote": 164
  },
- "unique": 7876,
+ "unique": 11423,
  "withheld": 0
 }
