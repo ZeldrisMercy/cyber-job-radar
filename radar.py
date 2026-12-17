@@ -83,7 +83,7 @@ def item(title, url, location=None):
     if u.scheme != 'https' or not re.fullmatch(r'[a-zA-Z0-9.-]+', u.netloc) or not title.strip():
         raise ValueError("invalid listing")
     return dict(title=title.strip(), url=u._replace(fragment='').geturl(),
-                location=location, focus=bool(re.search(FILTERS['roles'], title, re.I)),
+                location=location, focus=bool(re.search(FILTERS['roles'], title, re.I) and not re.search(FILTERS['exclude'], title, re.I)),
                 regional=bool(re.search(FILTERS['region'], f'{title} {location or ""}', re.I)))
 
 
@@ -109,7 +109,7 @@ def scan_provider(config, prior, now, get=fetch):
             started = time.monotonic()
 
             def bounded(url):
-                if time.monotonic() - started > 45:
+                if time.monotonic() - started > (360 if slug == 'jobgether' else 45):
                     raise TimeoutError("board budget")
                 return get(url)
 

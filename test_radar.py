@@ -68,3 +68,13 @@ class Tests(unittest.TestCase):
     def test_untrusted_destination(self):
         from digest import public_url
         self.assertIsNone(public_url(dict(key='lever/test/1', url='https://example.org/job')))
+
+    def test_title_noise(self):
+        for title in ['Técnico de Segurança do Trabalho', 'Credit Operations Analyst',
+                      'Engenheiro de Segurança do Trabalho', 'Talent Sourcer - Network']:
+            self.assertFalse(item(title, 'https://a.test/1')['focus'], title)
+
+    def test_roles(self):
+        for title in ['SOC N1', 'Analista de Segurança da Informação', 'CSIRT',
+                      'Analista de Infraestrutura', 'Incident Responder', 'IAM Analyst']:
+            self.assertTrue(item(title, 'https://a.test/2')['focus'], title)

@@ -1,10 +1,38 @@
 # Cyber Job Radar
-Experimental read-only Python 3.12+ scanner. Standard library only.
 
-Run `python3 -m unittest -v` then `python3 radar.py` from the repository root. The Cyber Job Radar workflow runs the same commands. Exit 2 means at least one board failed or was empty. Check coverage before interpreting counts. The 65 board identifiers are research candidates, including international employers and aggregators. Brazil eligibility is unverified.
+[![Scan status](https://github.com/ZeldrisMercy/cyber-job-radar/actions/workflows/pilot.yml/badge.svg)](https://github.com/ZeldrisMercy/cyber-job-radar/actions/workflows/pilot.yml)
 
-Local feed.json retains first and last observations by provider key across scans. Items reflect only the latest successful boards. Absence never proves closure. The focus flag is a title hint, not an eligibility filter. Never render returned markup or automatically follow untrusted links.
+A Python discovery pipeline for defensive security, operations and infrastructure positions. It checks selected public employer boards, records observation dates and publishes a shortlist for human review. **A successful run can have incomplete coverage.** Check the timestamp and provider status before using a shortlist.
 
-For indexed search leads run `python3 radar.py path/to/raw.json > leads.json` with a JSON array of [source, title, absolute URL] triples. This mode checks URL shape and deduplicates URLs only. Keep inputs private. No application data belongs here.
+## Review the latest run
 
-The data branch contains link feeds, board status and hashed identifiers with UTC observation dates. Scheduled scans run at 01:17, 09:17 and 17:17 UTC. Jobgether is handled via supplementary web search. See docs/mvp.md for the original design.
+| File on the data branch | How to use it |
+| --- | --- |
+| [Health](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/health.json) | Check per-board errors, empty responses, skipped requests and unique URL counts. |
+| [Brazil](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/brazil.json) | Review title or location matches for Brazil. Check city, workplace and seniority on the original listing. |
+| [Remote and regional](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/remote.json) | Verify residency and hiring restrictions. A remote label alone does not establish eligibility. |
+| [Other locations](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/other.json) | Inspect remaining title matches for geographic false negatives. |
+
+All times use UTC. Scheduled start times are 01:17, 09:17 and 17:17. Delays are possible. Treat a snapshot older than 12 hours as stale. The first observation date describes this scanner's history, not the publication date. Do not infer closure from absence.
+
+## Run locally
+
+Use Python 3.12 or newer. No package installation or API credentials are required.
+
+```sh
+python3 -m unittest -v
+python3 radar.py
+```
+
+Run from the repository root. Exit 0 indicates all configured boards returned listings. Exit 2 signals incomplete coverage. Inspect the JSON lines on stdout for details. Local feed.json contains current listings and first/last observations by posting key. Preserve it between scans. Run `mkdir -p public-data && python3 digest.py` to build review files locally.
+
+For offline search leads, run `python3 radar.py path/to/raw.json > leads.json` with a JSON array of [source, title, absolute URL] triples. This checks URL shape and removes repeated links. Keep inputs outside the repository. Candidate identities, applications, email and credentials do not belong in public outputs.
+
+## Collection boundaries
+
+- [Greenhouse](https://docs.greenhouse.io/job-board.html), [Lever](https://github.com/lever/postings-api) and [Ashby](https://developers.ashbyhq.com/docs/public-job-posting-api) use employer identifiers from boards.json. Each provider runs independently. Two consecutive HTTP 403 responses suspend further boards for that provider during the current run.
+- filters.json defines bilingual title and geography hints. They intentionally favor recall. The pipeline matches titles, not full descriptions. It collapses identical URLs and retains distinct requisitions. Similar ads across vendors may remain.
+- Public exports include only review metadata and approved ATS destinations. A custom Greenhouse destination may be converted to a standard board link. Verify it before applying. history.json stores hashed posting keys and observation dates. Git preserves previous snapshots.
+- LinkedIn, Gupy, InHire, Sólides and other supplementary sources require independent searches. The scheduled Python job does not log into portals or scrape authenticated pages.
+
+The [original design](docs/mvp.md) describes longer-term requirements. Use [workflow logs](https://github.com/ZeldrisMercy/cyber-job-radar/actions) and health.json to evaluate current behavior.
