@@ -40,3 +40,31 @@ class Tests(unittest.TestCase):
         result = scan(cfg,scan(cfg,{},'first',get),'second',get)
         self.assertEqual(result['items'][0]['first_seen'],'first')
         self.assertEqual(len(result['history']),1)
+
+    def test_circuit_breaker(self):
+        from urllib.error import HTTPError
+        calls = []
+
+        def denied(url):
+            calls.append(url)
+            raise HTTPError(url, 403, "Forbidden", {}, None)
+        report = scan({'ashby': ['a', 'b', 'c']}, {}, 'today', denied)
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(report['coverage']['ashby/c']['status'], 'skipped')
+
+    def test_export(self):
+        from digest import digest
+        state = {}
+        role = item('SOC Analyst', 'https://jobs.lever.co/test/1?tracking=x', 'Brazil')
+        role['key'] = 'lever/test/1'
+        report = dict(items=[role, role], generated_at='2026-12-17T10:00:00+00:00')
+        groups, skipped = digest(report, state)
+        self.assertEqual(skipped, 0)
+        self.assertEqual(len(groups['brazil']), 1)
+        self.assertNotIn('?', groups['brazil'][0]['url'])
+        report['generated_at'] = '2026-12-18T10:00:00+00:00'
+        self.assertEqual(digest(report, state)[0]['brazil'][0]['first_seen'], '2026-12-17')
+
+    def test_untrusted_destination(self):
+        from digest import public_url
+        self.assertIsNone(public_url(dict(key='lever/test/1', url='https://example.org/job')))

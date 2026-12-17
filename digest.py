@@ -1,0 +1,77 @@
+"""Build small, public, review-only link feeds from a local scan."""
+from datetime import datetime
+import hashlib
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlsplit
+
+HOSTS = {
+    'ashby': {'jobs.ashbyhq.com'},
+    'lever': {'jobs.lever.co'},
+    'greenhouse': {'boards.greenhouse.io', 'job-boards.greenhouse.io'},
+}
+BRAZIL = re.compile(r'brasil|brazil|\bbr\b|s[aã]o paulo|belo horizonte|contagem|rio de janeiro|curitiba|florian[oó]polis|porto alegre|recife|minas gerais', re.I)
+
+
+def public_url(job):
+    provider, slug, key = job['key'].split('/', 2)
+    u = urlsplit(job['url'])
+    if u.scheme == 'https' and u.netloc in HOSTS[provider] and re.fullmatch(r'/[a-zA-Z0-9_./-]+', u.path):
+        return u._replace(query='', fragment='').geturl()
+    if provider == 'greenhouse' and key.isdigit():
+        return f'https://job-boards.greenhouse.io/{slug}/jobs/{key}'
+    return None
+
+
+def digest(report, state):
+    today = datetime.fromisoformat(report['generated_at']).date().isoformat()
+    groups = {'brazil': [], 'remote': [], 'other': []}
+    skipped = 0
+    unique = set()
+    for job in report['items']:
+        fingerprint = hashlib.sha256(job['key'].encode()).hexdigest()[:32]
+        dates = state.setdefault(fingerprint, [today, today])
+        dates[1] = today
+        if not job['focus']:
+            continue
+        link = public_url(job)
+        if not link or len(link) > 350 or '@' in job['title']:
+            skipped += 1
+            continue
+        if link in unique:
+            continue
+        unique.add(link)
+        geo = f"{job['title']} {job['location'] or ''}"
+        group = 'brazil' if BRAZIL.search(geo) else 'remote' if job['regional'] else 'other'
+        groups[group].append(dict(title=' '.join(job['title'].split())[:140],
+                                  url=link, first_seen=dates[0]))
+    for rows in groups.values():
+        rows.sort(key=lambda j: (j['first_seen'], j['url']), reverse=True)
+    return groups, skipped
+
+
+def save(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, sort_keys=True, indent=1) + '\n')
+
+
+def main():
+    output = Path('public-data')
+    report = json.loads(Path('feed.json').read_text())
+    statefile = output / 'history.json'
+    state = json.loads(statefile.read_text()) if statefile.exists() else {}
+    groups, skipped = digest(report, state)
+    counts = {group: len(rows) for group, rows in groups.items()}
+    stats = dict(generated_at=report['generated_at'], unique=len(report['items']),
+                 review=counts, withheld=skipped, coverage=report['coverage'])
+    print(json.dumps({k: v for k, v in stats.items() if k != 'coverage'}))
+    save(output / 'health.json', stats)
+    if not report['items']:
+        raise SystemExit('No usable listings. Preserve previous data.')
+    statefile.write_text('{\n' + ',\n'.join(json.dumps(k) + ':' + json.dumps(state[k]) for k in sorted(state)) + '\n}\n')
+    for group, rows in groups.items():
+        save(output / f'{group}.json', dict(generated_at=report['generated_at'], items=rows))
+
+
+if __name__ == '__main__':
+    main()

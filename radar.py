@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
-from urllib.request import build_opener, HTTPRedirectHandler
+from urllib.request import build_opener, HTTPRedirectHandler, Request
 
 
 FILTERS = json.loads(Path(__file__).with_name("filters.json").read_text())
@@ -20,15 +20,20 @@ class NoRedirect(HTTPRedirectHandler):
 
 
 def fetch(url):
+    request = Request(url, headers={
+        "User-Agent": "CyberJobRadar/0.1 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
+        "Accept": "application/json",
+    })
     for attempt in range(3):
         delay = 2 ** attempt
         try:
-            with build_opener(NoRedirect).open(url, timeout=12) as r:
+            with build_opener(NoRedirect).open(request, timeout=10) as r:
                 body = r.read(16_000_001)
                 if len(body) > 16_000_000:
                     raise ValueError("oversize")
                 return json.loads(body)
         except HTTPError as e:
+            e.close()
             if e.code != 429 and not 500 <= e.code < 600:
                 raise
             if e.headers.get("Retry-After"):
@@ -94,18 +99,33 @@ def scan_provider(config, prior, now, get=fetch):
     history = prior.get('history', {}).copy()
     health, items = {}, {}
     for provider, boards in config.items():
-        for slug in sorted(boards, key=lambda s: s == "jobgether"):
+        denials = 0
+        for slug in boards:
             print(json.dumps(dict(starting=slug)))
             board = f'{provider}/{slug}'
+            if denials >= 2:
+                health[board] = dict(status="skipped", error="RepeatedAccessDenial")
+                continue
+            started = time.monotonic()
+
+            def bounded(url):
+                if time.monotonic() - started > 45:
+                    raise TimeoutError("board budget")
+                return get(url)
+
             try:
                 batch = {f'{board}/{key}': item(title, url, loc)
-                         for key, title, url, loc in collect(provider, slug, get)}
+                         for key, title, url, loc in collect(provider, slug, bounded)}
+                denials = 0
                 health[board] = dict(status='ok' if batch else 'empty', count=len(batch))
                 for key, job in batch.items():
                     first = history.get(key, {}).get('first_seen', now)
                     history[key] = dict(first_seen=first, last_seen=now)
                     items.setdefault(job['url'], dict(job, key=key, first_seen=first))
             except Exception as exc:
+                if isinstance(exc, HTTPError):
+                    exc.close()
+                denials = denials + 1 if getattr(exc, 'code', None) == 403 else 0
                 health[board] = dict(status='failed', error=type(exc).__name__, code=getattr(exc,'code',None))
             print(json.dumps(dict(board=board, **health[board])))
     return dict(generated_at=now, coverage=health, history=history, items=list(items.values()))
