@@ -9,12 +9,12 @@ CONFIG = json.loads(Path(__file__).with_name('ranking.json').read_text())
 SKILLS = {name: re.compile(pattern) for name, pattern in CONFIG['skills'].items()}
 BRAZIL = re.compile(r'\b(brasil|brazil|br|sao paulo|rio de janeiro|curitiba|florianopolis|porto alegre|recife|minas gerais|brasilia|salvador|fortaleza|campinas)\b')
 METRO = re.compile(r'\b(belo horizonte|contagem|betim|nova lima|bh)\b')
-REMOTE = re.compile(r'\b(remot[eoas]+|home office|teletrabalho|work from home|anywhere|worldwide)\b')
-SENIOR = re.compile(r'\b(senior|sr|principal|staff|lead|head|manager|diretor|director|vp|gerente|coordenador|especialista|lider)\b')
+REMOTE = re.compile(r'\b(remote|remot[oa]s?|home office|teletrabalho|work from home|anywhere|worldwide)\b')
+SENIOR = re.compile(r'\b(senior|sr|principal|staff|lead|head|manager|diretor|director|vp|gerente|coordenador|especialista|lider|chief|master|architect|arquiteto|arquiteta|specialist iii|distinguished|executive|ciso)\b')
 DEFENSE = re.compile(r'\b(soc|blue team|defensive security|security operations|incident response|resposta a incidentes|csirt|dfir|threat hunting|detection engineer|mdr|sirt|secops)\b')
 SECURITY = re.compile(r'security|seguranca|cyber|ciber|\b(iam|grc|pam|siem|edr|infosec|firewall|devsecops)\b')
 INFRA = re.compile(r'infra|network|redes|linux|sysadmin|systems? admin|cloud engineer|\b(sre|sysops|devops|n2|l2|tier 2)\b')
-EXCLUDE = re.compile(r'\b(noc|service desk|help ?desk|customer support|sales|account executive|recruiter|talent acquisition|customer success|security guard)\b|suporte (?:tecnico )?(?:n1|nivel 1)\b|\b(?:l1|tier 1) (?:it )?support\b')
+EXCLUDE = re.compile(r'\b(noc|network operations?|service desk|help ?desk|customer support|sales|account executive|recruiter|talent acquisition|customer success|security guard)\b|suporte (?:tecnico )?(?:n1|nivel 1)\b|\b(?:l1|tier 1) (?:it )?support\b')
 FOREIGN = re.compile(r'\b(?:us|usa|united states|uk|eu|emea|canada|europe|india|australia)[ -]only\b|must (?:reside|be (?:based|located)) in (?:the )?(?:united states|us\b|uk\b|europe|canada|india)|(?:active|require[ds]?) (?:a )?(?:us |security |secret )clearance')
 LOCAL = re.compile(r'(?:must (?:live|be (?:based|located)) in|residir em|presencial em) (?:sao paulo|rio de janeiro|curitiba|brasilia|porto alegre)\b')
 
@@ -66,14 +66,18 @@ def classify(title, location='', description='', workplace='', weights=None):
     }
     reasons = [track] + [name for name, hit in rules.items() if hit]
     score = sum(weights[k] for k in reasons)
+    regional = bool(re.search(r'\b(latam|latin america|americas|worldwide|anywhere|south america)\b', geo))
     if blocked or rules['foreign_only'] or rules['local_only']:
         tier = 'hold'
     elif (senior or region == 'other' or (track == 'support' and not specialist)
-          or (region == 'remote' and not re.search(r'latam|latin america|americas|global|worldwide|anywhere', geo))):
+          or (region == 'remote' and not regional)
+          or (brazil and not metro and not remote)):
         tier = 'review'
     else:
         tier = 'priority' if score >= 40 else 'review'
     if blocked:
         reasons.append('scope')
+    if not (metro or (remote and (brazil or regional))):
+        reasons.append('verify_location')
     return dict(track=track, score=score, reasons=reasons, skills=skills, tier=tier,
                 region=region, description_used=bool(body), remote_hint=remote)

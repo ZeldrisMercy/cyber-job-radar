@@ -12,7 +12,7 @@ from review import render
 
 class Classification(unittest.TestCase):
     def test_soc_and_service_desk(self):
-        self.assertEqual(classify('SOC N1', 'Brazil')['tier'], 'priority')
+        self.assertEqual(classify('SOC N1', 'Brazil Remote')['tier'], 'priority')
         for t in ['Suporte N1', 'NOC Analyst', 'Service Desk', 'M365 Analyst']:
             self.assertEqual(classify(t)['tier'], 'hold')
 
@@ -40,7 +40,7 @@ class Classification(unittest.TestCase):
 
     def test_free_text_never_exported(self):
         def get(url):
-            return dict(jobs=[dict(isListed=True, title='SOC Analyst', location='Brasil',
+            return dict(jobs=[dict(isListed=True, title='SOC Analyst', location='Brasil', isRemote=True,
                                    descriptionPlain='private@example.org Linux, Linux, SIEM',
                                    jobUrl='https://jobs.ashbyhq.com/x/1')])
         data = scan({'ashby': ['x']}, {}, '2026-12-18T12:00:00+00:00', get)
@@ -85,3 +85,17 @@ class Classification(unittest.TestCase):
         for cfg in ({'bad': ['x']}, {'lever': ['x', 'x']}, {'ashby': ['../a']}, {}):
             with self.assertRaises(ValueError):
                 scan(cfg, {}, 'now', lambda _: self.fail('unexpected request'))
+
+    def test_leadership_and_location(self):
+        for title in ['Chief Security Engineer', 'Master DevOps', 'Arquiteto de Infraestrutura']:
+            role = classify(title, 'Brazil Remote', 'Linux Security+')
+            self.assertIn('senior', role['reasons'])
+            self.assertEqual(role['tier'], 'review')
+        self.assertEqual(classify('SOC L1', 'São Paulo')['tier'], 'review')
+        self.assertEqual(classify('SOC L1', 'LATAM Remote')['tier'], 'priority')
+        self.assertEqual(classify('SOC L1 Global', 'London Remote')['tier'], 'review')
+        self.assertFalse(item('Analista de Redes Sociais', 'https://a.test/3')['focus'])
+
+    def test_noc_vs_soc(self):
+        self.assertEqual(classify('Network Operations Engineer', 'Brazil Remote')['tier'], 'hold')
+        self.assertEqual(classify('Network Security Engineer', 'Brazil Remote', 'Linux')['tier'], 'priority')
