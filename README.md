@@ -1,20 +1,18 @@
 # Cyber Job Radar
 
-Updated 2026-12-18 16:13 UTC · 100/101 boards returned listings
-**Coverage alert** · 0 earlier links require confirmation. [Inspect recovery data](recovery.json).
-
+Updated 2026-12-18 16:20 UTC · 101/101 boards returned listings
 
 Review leads only. Check location, seniority and application status on each employer page. Dates show first observation in UTC.
 
 [Brazil](#brazil) · [Remote and regional](#remote-and-regional) · [Other locations](other.json) · [Board health](health.json)
 
-**27 priority leads** from 644 regional title matches. Scores order the review queue. They do not predict eligibility.
+**18 priority leads** from 842 regional title matches. Scores order the review queue. They do not predict eligibility.
 
 [Skill mentions](market.json) · [Daily samples](daily.json) · [Availability](availability.json)
 
 ## Brazil
 
-106 title matches
+131 title matches
 
 
 ### Priority
@@ -26,38 +24,59 @@ Review leads only. Check location, seniority and application status on each empl
 - **50** · [Azure Cloud Engineer](https://jobs.lever.co/oowlish/e288861b-4713-4420-a429-74e355677da0) · oowlish · Networking, Cloud, Windows Server · 2026-12-17
 - **50** · [AWS Cloud Engineer](https://jobs.lever.co/oowlish/7ff8e1ee-4256-4f5b-a6a9-745072f5931c) · oowlish · Networking, Cloud, Python · 2026-12-17
 - **50** · [Azure Cloud Engineer](https://jobs.lever.co/jobgether/67f87de7-3d5d-41df-bbe4-22a4b5476bb0) · jobgether · Networking, Cloud, IAM · 2026-12-17
-- **50** · [Chief Java Software Engineer \(Security Engineering\)](https://jobs.lever.co/jobgether/62300e71-0be0-48a3-93b3-3a4dd682c53d) · jobgether · Networking, Python, MITRE ATT&amp;CK · 2026-12-17
 - **50** · [AWS Cloud Engineer](https://jobs.lever.co/jobgether/04af50c0-f653-4a61-86df-6c80bde8aef5) · jobgether · Networking, Cloud, Python · 2026-12-17
 - **48** · [CYBER SECURITY ANALYST II \| GRC TI MG](https://job-boards.greenhouse.io/inter/jobs/4760821005) · inter · Security+, English · 2026-12-17
 - **45** · [Network Build &amp; Deployment Engineer](https://jobs.lever.co/jobgether/faec0059-160d-4c3a-a930-3b0f37ae7124) · jobgether · Networking, Firewall · 2026-12-17
-- **45** · [Network Operation Engineer](https://jobs.lever.co/jobgether/838efc6a-629a-4c97-99ad-c21ed9cfa925) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **45** · [Network Operation Engineer - AMRS Based Shift](https://jobs.lever.co/jobgether/7e96ea89-38f3-4f54-ac18-f5c93e8b88a0) · jobgether · Networking, Firewall, Python · 2026-12-17
 - **45** · [Microsoft 365 Security Engineer – Intune &amp; DLP Specialist](https://jobs.lever.co/jobgether/2796a665-a7c6-4ab2-8416-4059d6549657) · jobgether · SIEM, EDR, IAM · 2026-12-17
-- **44** · [\[Job-33052\] Master DevOps, Brazil](https://jobs.lever.co/ciandt/ad10bf36-ce0c-4872-b2b0-c3f55258ca22) · ciandt · Networking, Cloud, Python · 2026-12-17
 - **43** · [Technical Support Engineer - Bilingual English/Portuguese](https://jobs.lever.co/jobgether/8ff63f8a-83a2-41f7-9331-f5a919a83967) · jobgether · Linux, Networking, SIEM · 2026-12-17
 - **40** · [Cybersecurity Analytics Automation Engineer](https://jobs.lever.co/jobgether/f1a9e5bd-6214-4b39-aeb3-6c79c20bb255) · jobgether · Cloud, Python · 2026-12-18
 - **40** · [Application Security Engineer](https://jobs.lever.co/tryjeeves/650736f8-85d2-4da8-adab-a5f59d4e8300) · tryjeeves · Incident response, Cloud, Python · 2026-12-17
 - **40** · [DevSecOps Engineer](https://jobs.lever.co/jobgether/bcb4a9c8-6fee-4d7e-8926-9fc8f3bd8d64) · jobgether · Incident response, Cloud, Python · 2026-12-17
-- **40** · [Chief Security Cloud Engineer](https://jobs.lever.co/jobgether/2bc9b4d3-25a0-45fb-a03e-c01f8a79d586) · jobgether · SIEM, EDR, Incident response · 2026-12-17
-- **40** · [Arquiteto de Soluções AWS/Azure DevOps - COM INGLÊS \| REMOTO](https://job-boards.greenhouse.io/capco/jobs/8476363) · capco · Cloud, Python, IAM · 2026-12-17
 - **40** · [AWS/Azure DevOps - COM INGLÊS \| REMOTO](https://job-boards.greenhouse.io/capco/jobs/8476297) · capco · Cloud, Python, IAM · 2026-12-17
-- **40** · [Cloud Security Specialist \(GCP\) \| SECOPS](https://job-boards.greenhouse.io/c6bank/jobs/4757910005) · c6bank · Networking, Incident response, Firewall · 2026-12-17
 
 ### Check requirements
 
+- **40** · [Cloud Security Specialist \(GCP\) \| SECOPS](https://job-boards.greenhouse.io/c6bank/jobs/4757910005) · c6bank · Networking, Incident response, Firewall · 2026-12-17
 - **39** · [DevOps Implementation Specialist](https://jobs.lever.co/jobgether/288d48c8-9dff-4139-b684-36bda18bf8e7) · jobgether · Linux, Cloud · 2026-12-17
+- **39** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1) · bluelightconsulting · Cloud · 2026-12-17
+- **39** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386) · bluelightconsulting · Cloud · 2026-12-17
 - **36** · [IT Systems Administrator](https://jobs.lever.co/tryjeeves/feed47d4-1207-47bc-ab7b-ae6bdd863859) · tryjeeves · Networking, Python · 2026-12-17
 - **35** · [Cybersecurity Engineer](https://jobs.ashbyhq.com/tako/27d5d3dc-1053-41ad-aef0-587de2d645bb) · tako · Networking, SIEM, EDR · 2026-12-17
 - **33** · [Technical Support Engineer I](https://jobs.lever.co/jobgether/13089357-d77f-46f0-8387-ebb891bcdec4) · jobgether · support · 2026-12-18
 - **33** · [Cloud Security Engineer Pleno \(GCP\) \| Splunk SecOps](https://job-boards.greenhouse.io/c6bank/jobs/4757924005) · c6bank · Networking, SIEM, Incident response · 2026-12-17
 - **30** · [Site Reliability Engineer \(SRE\)](https://job-boards.greenhouse.io/encora10/jobs/5328422007) · encora10 · Networking, Incident response, Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/fd9a1660-68d6-4a45-b244-78c87a15ea5a) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/f972aa9c-0cb2-40f4-960a-d4aad6a99653) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/f850ffe0-3822-485d-ba73-8062d7fd1b5f) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/f230e200-81bf-4824-b8ba-9aed66078a37) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/ee7606cc-d455-4a91-ba4c-f53c503a286b) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/de40005b-0e71-4906-9896-22e1cad2a616) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/b2f784b2-6bf5-47a0-bc4c-2b7feca974c5) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/ad4a7d49-69be-44c8-a487-ea065bfa29f1) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/a2bc1d51-8fdb-4b4a-9dee-3e486aec1be5) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/8280a767-2ea4-446e-aaef-20da2ae3b756) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/7e9d423e-215d-4908-bea4-7f5b42b0bfa6) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/7e2920fc-39c3-4522-9a20-efaba92b9ea4) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/7cb43fe1-308c-4e34-afed-61a6f876c8b6) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/79b6d015-e6dc-48dc-a65d-984bceec9b27) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/6b114cd0-7be3-4008-be55-7aafb00ed030) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/683229e1-ed7c-435e-adff-0ca80fbd3bbc) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/65e4695c-168a-4660-9985-cb78bb8a8525) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/51443447-51fc-4cb6-9bf6-06df5e0f4f2d) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/471e8118-acfa-47cf-a78b-867eace3624c) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/322f1e59-0dad-4a82-907a-4774f7526f7f) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/28e2a859-10be-429b-ad56-4c58c1443655) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/27fa7a6d-d78f-4f38-95e8-4dd11b522a52) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/203d412d-7e66-417e-a197-d332146b84f7) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/109b46e0-3507-4e5f-8393-93724467805b) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/0da6f9ac-5b3c-4f77-8f9e-8b319a9b4fe9) · bluelightconsulting · Cloud · 2026-12-17
+- **29** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/03bf90fa-d5e0-4519-8062-8b71a363e5e3) · bluelightconsulting · Cloud · 2026-12-17
 - **29** · [Infrastructure Engineer \(Brazil\)](https://jobs.ashbyhq.com/articul8/bcab484a-1557-4656-b464-02cca66a32ed) · articul8 · Cloud, Python · 2026-12-17
 - **29** · [Infrastructure Engineer \(India\)](https://jobs.ashbyhq.com/articul8/0092cc6c-3681-4c56-8cdb-53fa637b1f6a) · articul8 · Cloud, Python · 2026-12-17
 - **25** · [Grupo QuintoAndar \| Analista de Segurança Corporativa](https://job-boards.greenhouse.io/quintoandar/jobs/4472985009) · quintoandar · Incident response · 2026-12-17
 - **25** · [Grupo QuintoAndar \| Information Security Specialist - IAM](https://job-boards.greenhouse.io/quintoandar/jobs/4452400009) · quintoandar · IAM · 2026-12-17
 - **24** · [DevOps Engineer](https://jobs.lever.co/watchguard/b698ed83-2778-4841-893e-a5dd310abd7d) · watchguard · Networking, Cloud, Python · 2026-12-17
 - **23** · [Microsoft Security Engineer Pleno \| SECOPS](https://job-boards.greenhouse.io/c6bank/jobs/4741483005) · c6bank · EDR, Windows Server · 2026-12-17
-- **21** · [Legal Assistant \| Legal &amp; Litigation Support Specialist](https://jobs.lever.co/jobgether/055aa937-7e59-4889-b02a-925778df3523) · jobgether · support · 2026-12-17
 - **21** · [Snr. Site Reliability Engineer \(Remote in Brazil\)](https://job-boards.greenhouse.io/knowbe4/jobs/8857067002) · knowbe4 · Cloud, Python · 2026-12-17
 - **20** · [SRE \| Site Reliability Engineering](https://job-boards.greenhouse.io/c6bank/jobs/4732405005) · c6bank · SIEM, Cloud, Python · 2026-12-17
 - **15** · [Analista Segurança Sênior Pessoa com Deficiência](https://jobs.lever.co/jobgether/d301ff6c-8afb-45cd-97d0-6d87deead86f) · jobgether · Linux, Networking, Firewall · 2026-12-17
@@ -66,6 +85,7 @@ Review leads only. Check location, seniority and application status on each empl
 - **12** · [Security Program Team Lead](https://jobs.lever.co/jobgether/3d225667-02aa-4ced-b13b-5ccbeabec180) · jobgether · Cloud · 2026-12-17
 - **10** · [Lead Java Software Engineer \(Security Engineering\)](https://jobs.lever.co/jobgether/b41fb347-8e41-45c8-b626-bf8386648034) · jobgether · Networking, Python, MITRE ATT&amp;CK · 2026-12-17
 - **10** · [Senior Specialist, Cloud Engineer](https://jobs.lever.co/jobgether/95432deb-7026-4958-a87a-4d1a20a139c8) · jobgether · Networking, Incident response, Cloud · 2026-12-17
+- **10** · [Chief Java Software Engineer \(Security Engineering\)](https://jobs.lever.co/jobgether/62300e71-0be0-48a3-93b3-3a4dd682c53d) · jobgether · Networking, Python, MITRE ATT&amp;CK · 2026-12-17
 - **10** · [Senior Java Software Engineer \(Security Engineering\)](https://jobs.lever.co/jobgether/588e021b-6d2e-4419-95dc-3e1ff0a698fa) · jobgether · Networking, Python, MITRE ATT&amp;CK · 2026-12-17
 - **10** · [Senior DevOps Engineer](https://jobs.lever.co/jobgether/5813dc7d-1bba-4a10-9f90-8b20b22f4432) · jobgether · Networking, Cloud, Python · 2026-12-17
 - **10** · [Member of Technical Staff \| Security](https://jobs.ashbyhq.com/avra/5a031e53-7805-4d5e-a07a-edf0cf51bd85) · avra · Networking, Cloud, Python · 2026-12-17
@@ -78,7 +98,6 @@ Review leads only. Check location, seniority and application status on each empl
 - **6** · [Analista de Suporte - Serviços Financeiros \| Vaga exclusiva para Pessoa com Deficiência](https://job-boards.greenhouse.io/xpinc/jobs/8790772002) · xpinc · support · 2026-12-17
 - **6** · [IT Core Support \(Position located in São Paulo\) \(Fluent in English\)](https://job-boards.greenhouse.io/knowbe4/jobs/8986914002) · knowbe4 · support · 2026-12-17
 - **6** · [Analista de TI](https://job-boards.greenhouse.io/jusbrasil/jobs/6251349004) · jusbrasil · Cloud · 2026-12-17
-- **6** · [Analista de Suporte ao Cliente \(CX\) - Vaga Afirmativa para Pessoas com Deficiência](https://job-boards.greenhouse.io/gympass/jobs/8986574002) · gympass · support · 2026-12-17
 - **6** · [Analista de Sistemas I - Híbrido Macaé/Rio de Janeiro](https://job-boards.greenhouse.io/capco/jobs/8328720) · capco · support · 2026-12-17
 - **5** · [Red Team Engagement Manager, Information Security](https://jobs.lever.co/jobgether/205b6fa7-1f54-44b5-bf16-fc769081d035) · jobgether · IAM, English · 2026-12-18
 - **5** · [Pessoa Analista de Infraestrutura Sr](https://jobs.lever.co/jobgether/b4e9c889-d80a-418a-bf4c-3d89906a973a) · jobgether · Linux, Networking, Cloud · 2026-12-17
@@ -87,13 +106,16 @@ Review leads only. Check location, seniority and application status on each empl
 - **5** · [Lead Security Engineer - GRC](https://jobs.ashbyhq.com/nubank/b4338f62-1814-4650-a873-40fb4aefc5cf) · nubank · Cloud, English · 2026-12-17
 - **5** · [Senior Security Engineer, Network &amp; Zero Trust](https://job-boards.greenhouse.io/sezzle/jobs/8032194003) · sezzle · Networking, SIEM, Incident response · 2026-12-17
 - **5** · [Principal Infrastructure Engineer](https://job-boards.greenhouse.io/sezzle/jobs/7993258003) · sezzle · Linux, Networking, Incident response · 2026-12-17
+- **4** · [\[Job-33052\] Master DevOps, Brazil](https://jobs.lever.co/ciandt/ad10bf36-ce0c-4872-b2b0-c3f55258ca22) · ciandt · Networking, Cloud, Python · 2026-12-17
 - **0** · [Gestão de Identidade e Acesso \(IAM\) - Sênior](https://jobs.lever.co/jobgether/c943b742-6d9f-45d1-b356-002b294db61b) · jobgether · Python, IAM · 2026-12-17
 - **0** · [Analista de Segurança da Informação Sr - DevSecOps, Vulnerabilidades e Riscos](https://jobs.lever.co/jobgether/a5f09aaf-6bdf-4025-8055-eb0284e3a354) · jobgether · Incident response, Cloud, IAM · 2026-12-17
 - **0** · [Lead Security Cloud Engineer](https://jobs.lever.co/jobgether/a42957a6-2b2f-4d64-a9d5-75ba3fad65a4) · jobgether · SIEM, EDR, Incident response · 2026-12-17
 - **0** · [Analista de Segurança da Informação Sr - IAM e PAM](https://jobs.lever.co/jobgether/69e5892c-2ac2-44fe-9f02-1ff70399136e) · jobgether · Incident response, Windows Server, Python · 2026-12-17
+- **0** · [Chief Security Cloud Engineer](https://jobs.lever.co/jobgether/2bc9b4d3-25a0-45fb-a03e-c01f8a79d586) · jobgether · SIEM, EDR, Incident response · 2026-12-17
 - **0** · [Lead Security Engineer - Runtime Security](https://jobs.ashbyhq.com/nubank/ba3afe5b-f45a-4765-8ba6-5f6b5ba1b574) · nubank · Incident response · 2026-12-17
 - **0** · [AI Security Manager](https://jobs.ashbyhq.com/nubank/4cd7c49f-9ba9-4eef-a712-3fd8ce2ddf26) · nubank · Incident response · 2026-12-17
 - **0** · [Head of Security \(CISO\)](https://jobs.ashbyhq.com/breakmark/a956615e-024f-424c-81b4-abf4b9aac31a) · breakmark · SIEM, Incident response, Cloud · 2026-12-17
+- **0** · [Arquiteto de Soluções AWS/Azure DevOps - COM INGLÊS \| REMOTO](https://job-boards.greenhouse.io/capco/jobs/8476363) · capco · Cloud, Python, IAM · 2026-12-17
 - **0** · [Sênior Cloud Security Engineer \(AWS\) \| SECOPS](https://job-boards.greenhouse.io/c6bank/jobs/4757873005) · c6bank · Networking, Incident response, Cloud · 2026-12-17
 - **-1** · [Pessoa DevOps Sênior](https://jobs.lever.co/jobgether/bd3b5e36-9890-42ab-80f7-a49394df7bb8) · jobgether · Linux, Networking, Cloud · 2026-12-18
 - **-1** · [Pessoa SRE Sênior \(Site Reliability Engineer\)](https://jobs.lever.co/jobgether/b9662eb1-e177-41b3-9421-464e4a821af7) · jobgether · Linux, Networking, Cloud · 2026-12-18
@@ -110,7 +132,6 @@ Review leads only. Check location, seniority and application status on each empl
 - **-10** · [Grupo QuintoAndar \| Senior Security Engineer - Endpoint Security](https://job-boards.greenhouse.io/quintoandar/jobs/4471377009) · quintoandar · SIEM, EDR, Cloud · 2026-12-17
 - **-10** · [Senior Network Engineer - Campinas/SP](https://job-boards.greenhouse.io/agibank/jobs/5510675008) · agibank · Networking, Firewall, Cloud · 2026-12-17
 - **-11** · [Senior Site Reliability Engineer \(SRE\)](https://jobs.lever.co/swile/da48a613-ddea-416e-9556-faaf8dba70c8) · swile · Cloud, Python · 2026-12-17
-- **-11** · [Analista de Employer Branding Sênior - Redes Sociais](https://jobs.lever.co/jobgether/16c5e619-8aa0-470e-b4f3-2cf7c415743e) · jobgether · infra · 2026-12-17
 - **-15** · [Technical Security Governance Lead - Exposure Management](https://job-boards.greenhouse.io/wpp/jobs/8949620002) · wpp · security · 2026-12-17
 - **-15** · [Grupo QuintoAndar \| Senior Offensive Security Engineer](https://job-boards.greenhouse.io/quintoandar/jobs/4467682009) · quintoandar · SIEM, Cloud · 2026-12-17
 - **-15** · [Sr Cyber Engineer \| Atom Security - Squads](https://job-boards.greenhouse.io/c6bank/jobs/4699233005) · c6bank · SIEM, Cloud, Python · 2026-12-17
@@ -126,6 +147,8 @@ Review leads only. Check location, seniority and application status on each empl
 
 ### Likely outside scope
 
+- **45** · [Network Operation Engineer](https://jobs.lever.co/jobgether/838efc6a-629a-4c97-99ad-c21ed9cfa925) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **45** · [Network Operation Engineer - AMRS Based Shift](https://jobs.lever.co/jobgether/7e96ea89-38f3-4f54-ac18-f5c93e8b88a0) · jobgether · Networking, Firewall, Python · 2026-12-17
 - **43** · [Service Desk Incident Coordinator](https://jobs.lever.co/jobgether/5e537c19-36e8-4459-8e63-3d470ff9ce6f) · jobgether · Networking · 2026-12-17
 - **33** · [Customer Support Specialist](https://jobs.lever.co/jobgether/1b78c3a3-9186-4baa-89c1-38fe1a3b74f5) · jobgether · support · 2026-12-17
 - **21** · [Customer Support Specialist, Freelance](https://jobs.lever.co/jobgether/efcbd975-3023-4055-a765-e19e74bf0736) · jobgether · support · 2026-12-17
@@ -134,13 +157,11 @@ Review leads only. Check location, seniority and application status on each empl
 
 ## Remote and regional
 
-538 title matches
+711 title matches
 
 
 ### Priority
 
-- **44** · [SOC Analyst L1](https://job-boards.greenhouse.io/wgroup/jobs/5012727101) · wgroup · SIEM, EDR, Incident response · 2026-12-17
-- **40** · [SOC Analyst - Global Security Operations](https://jobs.lever.co/jobgether/2ed2ffc2-d5d0-4806-aa35-0352c1b0bfa0) · jobgether · Linux, SIEM, EDR · 2026-12-17
 - **40** · [Incident Response / DFIR](https://job-boards.greenhouse.io/aspenviewtech/jobs/4559147009) · aspenviewtech · Linux, Networking, SIEM · 2026-12-17
 - **40** · [Security Operations Engineer](https://job-boards.greenhouse.io/alpaca/jobs/6241652004) · alpaca · Linux, SIEM, Incident response · 2026-12-17
 
@@ -153,11 +174,13 @@ Review leads only. Check location, seniority and application status on each empl
 - **50** · [Information System Security Engineer](https://jobs.lever.co/jobgether/35d0b53c-fdcb-4847-9167-5bf15bfc79b3) · jobgether · Security+, Linux, SIEM · 2026-12-17
 - **45** · [IT Risk Cybersecurity Specialist](https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8725888002) · ifoodcarreiras · Security+, Cloud, English · 2026-12-17
 - **44** · [Junior DevOps Engineer](https://jobs.lever.co/jobgether/9f788d2c-5b06-4f4f-96d2-116a9314ac43) · jobgether · Linux, Networking, Cloud · 2026-12-17
+- **44** · [SOC Analyst L1](https://job-boards.greenhouse.io/wgroup/jobs/5012727101) · wgroup · SIEM, EDR, Incident response · 2026-12-17
 - **42** · [Tier 2 Support Engineer \(SoCal\)](https://jobs.lever.co/jobgether/03e7f48b-948c-4fe9-be81-5e447e95fc13) · jobgether · Linux, Networking, Firewall · 2026-12-18
 - **42** · [Network Engineer](https://jobs.lever.co/jobgether/220be6d1-6d2a-4e3d-9f6b-a961dc7545b9) · jobgether · Networking, Firewall · 2026-12-17
 - **42** · [IT Support Specialist, Tier 2](https://job-boards.greenhouse.io/keepersecurity/jobs/4459433009) · keepersecurity · Linux, Networking, Firewall · 2026-12-17
 - **40** · [Governance, Risk, and Compliance \(GRC\) Analyst](https://jobs.lever.co/jobgether/64d6e718-0b9d-4807-a669-06f991f286fd) · jobgether · Security+, Windows Server · 2026-12-18
 - **40** · [IT Security Analyst – GRC](https://jobs.lever.co/jobgether/8e6ef52d-7fc8-4c1c-9e42-23555b61f701) · jobgether · Security+ · 2026-12-17
+- **40** · [SOC Analyst - Global Security Operations](https://jobs.lever.co/jobgether/2ed2ffc2-d5d0-4806-aa35-0352c1b0bfa0) · jobgether · Linux, SIEM, EDR · 2026-12-17
 - **40** · [SOC Analyst](https://jobs.lever.co/coins/c18fb9ba-06aa-41ff-8173-716078a223b4) · coins · Linux, Networking, SIEM · 2026-12-17
 - **40** · [Cloud Security Engineer](https://jobs.ashbyhq.com/horizon3ai/2ee80b22-b450-48fb-b401-cd9cd7f28422) · horizon3ai · Security+, Cloud, Python · 2026-12-17
 - **40** · [SOC Analyst](https://jobs.ashbyhq.com/consensys/6151a76b-400a-450d-b6ab-f1494ec2ee4b) · consensys · Linux, SIEM, Incident response · 2026-12-17
@@ -187,35 +210,9 @@ Review leads only. Check location, seniority and application status on each empl
 - **30** · [Connectivity &amp; Network Engineer](https://jobs.lever.co/jobgether/8293d72c-dba8-4270-af71-108edd13067e) · jobgether · Networking, Firewall · 2026-12-18
 - **30** · [Connectivity &amp; Network Engineer](https://jobs.lever.co/jobgether/18e4a811-d40c-4347-8930-cf3e460524e6) · jobgether · Networking, Firewall · 2026-12-18
 - **30** · [GRC Specialist](https://jobs.lever.co/jobgether/fdba5093-1b7b-4c87-8832-7250eae1bc1f) · jobgether · Cloud, English · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/f16278d5-bd45-4a80-aea7-a5897c399a59) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/f1551212-12f4-4e86-a6dc-4b6bb7432594) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer - AMRS Based Shift](https://jobs.lever.co/jobgether/e4b950fa-c7fe-4037-9b46-d7068338bc44) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/deb57f20-5324-48eb-90be-0387a3545e8d) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/d56430b6-42f3-42a3-82de-3a6ee27bc89b) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/c6129693-9fb4-4d1c-980f-d8403266d845) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/bc7ce88c-5182-401b-ac28-ab08e4e9ad5d) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/b3111c3f-3949-4429-8abf-d476c51d1216) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/af33ba30-d41c-4d4b-943b-5a3b68e075ac) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer - AMRS Based Shift](https://jobs.lever.co/jobgether/af09c60e-cfb0-49c9-a41f-e00ff5a73772) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/ad087a58-c728-4375-8b17-0f5115e08f8b) · jobgether · Networking, Firewall, Python · 2026-12-17
 - **30** · [Platform Engineer \(SRE\)](https://jobs.lever.co/jobgether/aab850eb-0980-48ae-a990-a5618eef8d82) · jobgether · Linux, Networking, Firewall · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/a7813a65-ee23-4e43-a0e3-0023710d0e95) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/a18853c1-0575-4b3e-b7b0-7fe865ee0fbb) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/9aaab737-84f1-46da-aff4-636de4a32618) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/99c315fb-8ce3-476b-9fe0-832ad316ce61) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/98e98a6e-8379-419c-8c6b-6c7f0c162fbc) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/8e767cb7-2ef4-46ee-987b-ea0b8bebf0f5) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operations Center](https://jobs.lever.co/jobgether/7dc44449-ec30-469f-97f7-54f9601a7180) · jobgether · Linux, Networking, SIEM · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/7cb7ef34-74f5-49e9-8f92-bb8655d1c977) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/7bfcad0b-5a9e-4a14-b469-720a54d9d2af) · jobgether · Networking, Firewall, Python · 2026-12-17
 - **30** · [IAM Governance Specialist](https://jobs.lever.co/jobgether/747614d0-3b94-409f-8cb7-31343533c38b) · jobgether · Cloud, Python, IAM · 2026-12-17
 - **30** · [Soc Team Leader](https://jobs.lever.co/jobgether/57a07468-660f-45e2-b747-8e5dbb79fc39) · jobgether · SIEM, EDR, Incident response · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/422ac07e-6e68-4213-aaf8-49a51ea40f4f) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/2cb55558-148b-4ea4-9b94-7bef66c8c62a) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/249247ef-6868-4ae6-953a-74b03706a625) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/1d98f61a-a685-4069-8dad-53d441d7fe26) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/18d386a4-779a-49ff-bd84-5ba067eb28f8) · jobgether · Networking, Firewall, Python · 2026-12-17
-- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/12e398ba-396b-4f71-971f-778add1cbe4c) · jobgether · Networking, Firewall, Python · 2026-12-17
 - **30** · [Azure Cloud Engineer](https://jobs.lever.co/jobgether/03e74f6d-4d83-4a53-81e2-2f2902f63ab0) · jobgether · Networking, Cloud, IAM · 2026-12-17
 - **30** · [GRC Specialist](https://jobs.ashbyhq.com/manychat/f6c858ab-b5e1-4221-90c8-994851a82faf) · manychat · English · 2026-12-17
 - **30** · [GRC Specialist](https://jobs.ashbyhq.com/manychat/994f6465-f909-4284-9799-90747a13598e) · manychat · English · 2026-12-17
@@ -234,10 +231,8 @@ Review leads only. Check location, seniority and application status on each empl
 - **28** · [Bilingual Systems Support Engineer, Spanish \(Wednesday - Sunday\)](https://job-boards.greenhouse.io/keepersecurity/jobs/4504018009) · keepersecurity · Linux, Networking, Firewall · 2026-12-17
 - **28** · [IT Operations Specialist](https://job-boards.greenhouse.io/alpaca/jobs/6278488004) · alpaca · Linux · 2026-12-17
 - **25** · [SAP Security,GRC Consultant](https://jobs.lever.co/jobgether/ed8384e2-e492-4f11-82db-f57e3b71ffeb) · jobgether · security · 2026-12-18
-- **25** · [Security Architect - DevSecOps and Exposure Management Presales](https://jobs.lever.co/jobgether/bee1ffc2-e088-4423-b903-3c61112df08d) · jobgether · Cloud · 2026-12-18
 - **25** · [Auditor de Controles de Ciberseguridad](https://jobs.lever.co/jobgether/94b5b2c6-6921-4a7f-ad79-ce1d61a51403) · jobgether · security · 2026-12-18
 - **25** · [SAP GRC Functional Consultant](https://jobs.lever.co/jobgether/7f6e4300-3f26-4b22-b53d-f76c92fffebd) · jobgether · security · 2026-12-18
-- **25** · [Security Architect – Sector Bancario](https://jobs.lever.co/jobgether/53e5e719-d494-4551-9dd8-2f3fa58c4685) · jobgether · Cloud, IAM · 2026-12-18
 - **25** · [Cloud Security Engineer](https://jobs.lever.co/jobgether/0d80c91b-2be9-4425-8b80-d4b66f7536c1) · jobgether · SIEM, EDR, Incident response · 2026-12-18
 - **25** · [Application Security Engineer](https://jobs.lever.co/tryjeeves/f8ac1b50-36d4-4c2e-bb0e-35c74eb8a5d0) · tryjeeves · Incident response, Cloud, Python · 2026-12-17
 - **25** · [Application Security Engineer](https://jobs.lever.co/tryjeeves/18f1b7a2-6ebb-43a0-a734-2a509e127376) · tryjeeves · Incident response, Cloud, Python · 2026-12-17
@@ -251,7 +246,6 @@ Review leads only. Check location, seniority and application status on each empl
 - **25** · [Cybersecurity GRC Risk Analyst](https://jobs.lever.co/jobgether/703e305f-81fb-48d6-aa60-0181c59a4bc5) · jobgether · Cloud, IAM · 2026-12-17
 - **25** · [DevSecOps Engineer](https://jobs.lever.co/jobgether/5efb5d41-54e9-4372-88e1-65565c2b3300) · jobgether · Incident response, Cloud, Python · 2026-12-17
 - **25** · [Security Engineer](https://jobs.lever.co/jobgether/40f068a1-293b-466f-b68e-fec8a150008a) · jobgether · Incident response, Cloud · 2026-12-17
-- **25** · [Chief Information Security Officer \(CISO\)](https://jobs.lever.co/jobgether/235dc331-8dd3-4093-997e-a13d08aac85b) · jobgether · Incident response, IAM · 2026-12-17
 - **25** · [Security Design Consultant](https://jobs.lever.co/jobgether/0db3c58d-b26e-4978-840b-05410832fa9e) · jobgether · security · 2026-12-17
 - **25** · [Founding Security Engineer](https://jobs.lever.co/jobgether/09c10542-9a00-4509-9c1e-088dce98b0cf) · jobgether · security · 2026-12-17
 - **25** · [Blockchain Security Expert - Security Audit Track](https://jobs.lever.co/certik/d3b215da-1367-4a98-9fcf-4a63249125da) · certik · security · 2026-12-17
@@ -311,7 +305,6 @@ Review leads only. Check location, seniority and application status on each empl
 - **20** · [SRE Partner \[Vaga Afirmativa para PCD\]](https://job-boards.greenhouse.io/jusbrasil/jobs/5993711004) · jusbrasil · Incident response, Cloud · 2026-12-17
 - **20** · [SRE Partner](https://job-boards.greenhouse.io/jusbrasil/jobs/5971010004) · jusbrasil · Incident response, Cloud · 2026-12-17
 - **18** · [Technical Support Specialist](https://jobs.lever.co/jobgether/e852336b-f0ed-4abe-8474-840ccdb81119) · jobgether · support · 2026-12-17
-- **18** · [Client Support Specialist III](https://jobs.lever.co/jobgether/c59173f5-0bc6-4f77-8781-5828ffa8dce0) · jobgether · support · 2026-12-17
 - **18** · [WordPress and WooCommerce Technical Support Virtual Assistant](https://jobs.lever.co/jobgether/ad210bfe-639d-4f6c-8336-4247de96bb42) · jobgether · support · 2026-12-17
 - **18** · [Product Support Representative - DBX Agent Cloud](https://jobs.lever.co/jobgether/a39f567b-ef60-48a1-97e7-8032159aead4) · jobgether · support · 2026-12-17
 - **18** · [Support Engineer Europe](https://jobs.ashbyhq.com/sardine/cd94c5a4-6ad8-469a-b4cd-6ac5368800bd) · sardine · support · 2026-12-17
@@ -334,12 +327,185 @@ Review leads only. Check location, seniority and application status on each empl
 - **14** · [Fiber Network Technician](https://jobs.lever.co/jobgether/e49a18c7-9534-4bd3-b6e0-1a390591998b) · jobgether · infra · 2026-12-17
 - **14** · [Power Apps Systems Administrator / Engineer IV](https://jobs.lever.co/jobgether/7c555e76-6add-40e6-aa11-3eaa0a9c93cc) · jobgether · Cloud · 2026-12-17
 - **14** · [HR Systems Administrator, Hourly &amp; Warehouse Operations](https://jobs.lever.co/jobgether/6d7d1921-ac66-4fdd-bae7-574219cfcb51) · jobgether · infra · 2026-12-17
-- **14** · [Provider Network Operations Professional](https://jobs.lever.co/jobgether/4c395c3c-4b89-471e-a377-b3218ccd735a) · jobgether · infra · 2026-12-17
 - **14** · [Administrative Coordinator, Network Services](https://jobs.lever.co/jobgether/21fe28b0-f903-40de-8972-c4d15a46caad) · jobgether · infra · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/fd4bad91-0326-412d-8662-5df0e754a6d5) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/fcc3d62d-0f96-4a24-91e1-8f8147fb5672) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/f9db72ea-5c22-4e16-9917-2ee7141929bd) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/f86ff568-54f1-496d-845b-3d9aca9b0ab6) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/f4da8dcd-3f2c-4997-9a08-2bfeda6ea3ea) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/f44ed994-56de-45c2-91b9-327145623c14) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/f435eed4-7ba0-40c3-91f8-8447629b70b3) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/f2c1c551-c49b-4800-a618-53121ad6300a) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/ebf2a252-be6a-4ea4-bf52-4a01552e72bc) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/eb43f377-c7d2-44c1-b68d-37acf989e17f) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/eadf3312-99da-471c-bf85-e95bb80617b3) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/e9d39237-2fd3-4c57-bff4-33b324751ada) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/e739b7b8-a8a6-4a14-9700-049385d6392f) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/e680d695-f6be-4483-9cb1-15415b6c459b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/e42d5627-0d93-4da7-8c1b-3c518147bcaa) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/e2fb0ccb-b12c-4901-a017-bededb182134) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/e22972c0-2109-422d-873a-cf24b570efee) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/e18ce734-2416-4834-a295-651a6b408ac0) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/de31dfc2-3af4-499d-80e6-e2e248a48776) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/db5ec90f-ba3b-4737-b61f-f2fc7fff94d6) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/d8dfaece-803a-41c4-bdf8-b70527071433) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/d8a6f598-6101-4b89-b826-2b252bbad6f6) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/d6c7f6eb-707b-4a43-b551-4fd299479fbe) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/d6c09e61-9bbb-42d6-8344-8416f13c7944) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/d6618486-23f1-4a77-8c1c-c05d7bca8c0a) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/d35b3371-a939-4fb9-af47-3c682505c5b2) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/d3380f72-9d7f-48ba-9974-b6f6b574fa22) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/d20c77b8-0205-491e-8892-36ce49af5096) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/d18ab87d-763a-46ac-bfcb-b29346c5212b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/d1862b58-9589-4f59-a68e-ce315538ba6b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/d1601dfa-4250-44e7-8e9f-feedb2af2301) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/d0f552a9-fc8f-4403-a25b-36143661db60) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/d0c8928a-380b-4e39-93be-bbd3557e3e0a) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/d0acf0c2-431d-43b7-8fd2-c1b92c7d498b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/cdb04483-e067-4d37-a4b0-37a576657976) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/cd3e3376-d16d-48f2-9cb8-e42e00f1381c) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/cce41e8e-cb31-454d-9485-745e4273f6f4) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/ca6c6320-b9ed-4c73-89c9-a66634c7f35e) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/ca5dff2c-c180-4c60-b30f-e2f29ab7b034) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/c7cc87ee-510a-45ba-94a4-f80d62d60c10) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/c73bf0bf-1aad-4f61-95a8-09ea438a58b7) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/c37575a8-8e23-4634-b20c-db30ff0e4496) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/c0fd5fd6-37c1-4665-94b7-ca08121aa9a0) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/c014f86f-db46-4f9b-8032-285615772196) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/bcc32b8c-2399-421b-be24-6ff95b2ed5ca) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/b981a145-925d-4502-8fcc-7fc1ae908230) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/b95638ad-4f4d-42a8-9f18-512fedfe72e3) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/b7217159-12fc-4d03-a044-3315d666a0c2) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/b681dda0-d490-4040-81de-794455c45eeb) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/b5b5c76c-f320-4058-91e9-46c1d0261438) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/b421f8f0-b76c-4938-bff7-d9a9285f614c) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/b38b9692-ec4a-4fe7-af9a-7fa7a38b33cb) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/b329d52f-2df8-45cc-9072-087b82d2351a) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/b1bfa7f7-511a-4d98-b003-224d78dddf17) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/b1320792-498a-42d4-813b-98a804a22999) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/b1207267-ae51-46c5-812f-ed57ba651d56) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/b0e61498-74ac-4b52-bc64-70740c154be5) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/af5e3235-f4c0-4c76-8348-739e6f2c6932) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/af2c7472-34c8-4ff8-9aec-d6f266747ad9) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/af0a1aaf-18ab-43ff-a980-dd8fa813c8cb) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/aec5d165-1dec-4b41-8edd-10d9b28e07f8) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/ae6ea2de-aac9-42de-ba61-3f35fbdb3839) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/ada15973-cfcb-4283-ac1a-67b70957d0db) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/a8515c19-d1da-4575-9b3e-3e0d5acb0b29) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/a7a2ca45-b4e6-4426-ab15-01a28370c7bb) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/a53babb3-131b-4c5d-9614-9791d8f28d77) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/a4fc75b7-52f8-40c8-881d-4cb6b6274a95) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/a1e1b58b-5cc9-49cc-bef6-178c5b8dd958) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/9f782d58-e35a-4d91-a337-cdd3287d7407) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/9e204d2f-c7e8-4709-bdcd-0f18b6f4352c) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/9b2edc85-9446-493a-803e-642308361c89) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/9b16bc49-17d2-4e0c-b106-7e32f19b99cb) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/99624bdc-fc78-4ea8-bc31-cfcfeca88c37) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/991fb0e4-5f4a-42bf-93a7-61b34fcbd997) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/98731ade-89ab-4bb5-90eb-61a8a7c1aec6) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/9825f730-d91c-4c8d-ba1a-a5697ffeb211) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/9767ef87-2d7d-42da-82e7-0727cdf99aac) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/964a7411-48be-4f7d-a636-fbcf398ae222) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/947abbbc-0d43-452b-889a-cb445c31983f) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/945b9392-77c7-421a-bbfd-5bb8ffa6e68b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/941f0868-e85d-4074-bcde-312b146c19f4) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/93b0f684-f600-413f-b459-29402ce15801) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/925edbfd-3d21-4dcc-b60e-1060ff807d93) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/90470514-aae9-4d7e-b8d5-4cd17522a98a) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/8f32e1d9-e20e-4159-8f4c-ac6766b44d9b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/8b761625-ee39-45dc-85ad-2aa8c2b7add0) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/8b0b8cb2-1a4b-4438-9bf7-ce29c0436a95) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/899d83f7-310a-4ad9-9a0b-d3bf30e499fc) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/8999af6a-5dad-469e-99e9-9de453e6b8ab) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/88c6bec0-eb99-48f2-a1da-0fcfa2654431) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/84d204e6-0310-4f57-8452-471334921292) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/82a5af73-1358-459d-9019-23ba03a4b8da) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/825f95c0-2e4c-472d-ba7f-7097de5543f7) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/7efb50ba-07c0-4947-9c7f-5c57662a2d20) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/7dff9558-5afc-4d84-abc2-9e1016ca1a87) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/7a353c08-021b-4167-9622-17bd6a1adabb) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/79e26863-f670-4254-82ce-4f80d70df87a) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/7965a1d8-f364-46af-88e2-771bce7445b9) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/78854b9d-2e66-45f6-bc7d-0f6190b726c8) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/780c10af-74d0-4a90-b876-42c5eb097303) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/777df3ec-62bc-453b-9058-9ee37527ccc9) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/726d62ed-44bb-48ec-ba94-a7b8c4b9e5fc) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/6f41d859-780a-4ad6-9c98-54e25fb5f2cb) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/6af809ca-7fe3-4fc9-b2ae-e6e0c6b01076) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/6ad728a5-603d-4365-9c47-caaefb1a41dc) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/6a337b62-df88-4d24-afe7-0e8e7ecf74b5) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/65b7daa9-4407-4749-82d2-4aeee1de5290) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/630da6d9-f056-4e4f-998c-21a307fe6a59) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/62fb2bdc-e7d2-4074-9a48-22ae1051cce5) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/62b933d1-8e5a-46e0-b899-bb3ebc49d028) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/613025f0-f905-4659-8e72-e1c0e6d3212e) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/5f8f997f-4f6c-4d1f-aac1-fb1ff3da7f59) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/5ee2cecd-3d5a-4f9e-9862-d448145e9b38) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/5a41d98e-a4a1-454d-bf39-4a06f90118e5) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/576cdaa9-207b-47d1-a290-b99c90197138) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/56cb7ef9-4541-486b-969e-b85535a06f6d) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/5416d634-5432-411c-b66b-2bf2261bdde7) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/540ccfdc-ddd4-4737-b99c-e18df9fa7a2a) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/523c8b11-7a54-4054-9f08-cbbd7ea43104) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/51cbdce7-898d-4e55-aae0-708a99a5d62b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/51221ca5-9636-4d06-a6bc-84dfcf50e350) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/507bcd35-0dbc-480e-96af-270823a92b01) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/4f8d0b11-98d6-460e-903c-ef2bd6fdd560) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/4e046f3b-9e8f-4f50-bffa-51a287f24c51) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/4d2f78b3-c4d3-4410-aa27-9290ae13ddad) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/4c4554c4-56d7-4196-bcde-03366f6c8622) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/49c144f5-4d11-40c6-a660-36b28d1dc7f5) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/48f82d07-7ad8-4a2c-b5c6-ebce429d8d09) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/47e20980-160b-4ca7-b272-348b5fc9181a) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/4769384e-5d8d-42c2-b4a9-87322b5dcc0b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/46a06097-e98f-4bf7-bd25-0c1285b5e536) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/45c2dcfb-b770-445c-b294-edc0ca1f2779) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/445fed32-1027-4c06-bebc-8e0b0f3cd41d) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/3d8566d6-a539-4987-b5e5-5009e4c2c3ef) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/3b427e13-ad93-4995-bb16-d8eabc633e68) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/3b354aa1-3ac2-4b2a-b3b0-53fce9756704) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/3b0a5411-7ffe-4ad1-8d46-cdb7a5c65cb2) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/3a902768-bbd6-47b0-9d3f-fa73326bcbcf) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/39b3b753-d709-44c1-b59b-ece73cf44967) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/387de860-7725-4af5-bbf6-11dcc6e6afba) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/374f98e8-f510-4cd6-bd80-a1abba0dfabf) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/3698b00a-d43c-480c-89fe-9f7333b36b86) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/36695c5d-57d3-4e8e-ae6e-5340425cfe1c) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/34c74e72-7a76-40fc-aeb2-9f29bc236dac) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/33a340dd-a8a5-4020-933b-30d1798c4bc9) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/2c7322d9-d839-4560-b50f-d142fde881b5) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/28702765-8f2c-47e2-9b9c-d5a96a761296) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/272c2d24-2c7d-46d4-bcc5-7392ea8aa989) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/25850e44-8268-4dc2-9b32-52be68d71e37) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/24de4e6b-2f54-48bc-9af4-cab180c8beae) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/2370021a-bedf-4784-b443-008c9637073b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/22ac58d3-0f0d-457b-b046-ef3c7eb1781b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/1fb81274-9ae1-4643-918c-835894a6d2c0) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/1d39b230-39d6-4e64-9908-09846da7b140) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/1c531d0d-28bc-4239-8835-d9cb0b0f9a2a) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/1aad264b-5a3e-45bb-a224-e76f8d701d65) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/19e51024-5b0e-4d41-b7a4-8a5f29b72392) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/185b22d9-ce6d-4849-8635-2b007b2536e0) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/17ea4946-429f-425e-b4a9-5c1533726a19) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/17c95af6-42e9-4cec-ac98-a8e7d233a54b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/178c8dab-5dcb-4037-b80e-9332aa96c03d) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/12ba32c5-f68b-4a69-8b1e-f26c264851ea) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/11df355d-5db9-4bd6-a56e-22c1a263d98b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/115f948d-43eb-44df-8dda-c095a76a484d) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/10f42097-77bd-4c2d-adef-d77dc0346a1b) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/0de3e1bf-5de1-41f4-94ed-8f31b1d51803) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/0aceb48c-edba-447d-adbe-0dde3651a1f9) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/08b5a189-6782-45e3-8b23-a8942b65b57a) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/08917640-f9e5-4dda-86bf-97ee11c745cc) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/05433c8c-43dc-46bf-bca4-2d8e7dc500ad) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/04f4c925-6c64-45af-9195-691321f29e9d) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Latin America, Remote](https://jobs.lever.co/bluelightconsulting/04a38189-8131-4ea1-b78b-9e8a80be5663) · bluelightconsulting · Cloud · 2026-12-17
+- **14** · [DevOps Engineer - Remote, Latin America](https://jobs.lever.co/bluelightconsulting/012771cc-7056-407e-bc07-1019fa9e2169) · bluelightconsulting · Cloud · 2026-12-17
 - **14** · [Threat Intelligence Analyst, Money Laundering Networks](https://jobs.ashbyhq.com/trm-labs/7d323d8a-c53e-449c-ad0d-b727854e84ac) · trm-labs · infra · 2026-12-17
 - **14** · [LLM Infrastructure Engineer](https://jobs.ashbyhq.com/hirehangar/83dc7a2b-12f7-4416-a570-c52eeeeded1b) · hirehangar · Cloud, Python · 2026-12-17
 - **11** · [Internal IT Support Engineer II](https://jobs.lever.co/jobgether/a2b2b3b1-f3da-487f-987a-6f93655803e5) · jobgether · Windows Server · 2026-12-17
-- **11** · [Business Support Executive](https://jobs.lever.co/jobgether/3e936f10-6f6c-4c09-883a-f93fead6bcca) · jobgether · English · 2026-12-17
 - **10** · [Senior Application Security Engineer](https://jobs.lever.co/jobgether/24cbe852-ce1c-4eff-a7d0-8870a5b55c83) · jobgether · Security+, Linux, Networking · 2026-12-17
 - **10** · [Senior Security Engineer](https://job-boards.greenhouse.io/securityscorecard/jobs/8334213) · securityscorecard · Security+, Networking, EDR · 2026-12-17
 - **9** · [\[Foundation\] Site Reliability Engineer Pleno](https://job-boards.greenhouse.io/stone/jobs/8033053003) · stone · Linux, Networking, Cloud · 2026-12-17
@@ -360,9 +526,7 @@ Review leads only. Check location, seniority and application status on each empl
 - **6** · [Supervisor, Access and Patient Support](https://jobs.lever.co/jobgether/7e24b5b4-31be-4fc0-b536-fdc716059899) · jobgether · support · 2026-12-17
 - **6** · [Technical Support Analyst](https://jobs.lever.co/jobgether/53e3ad2b-7b9e-4013-a934-345f5a1a49e0) · jobgether · Python · 2026-12-17
 - **6** · [Privacy Analyst, AI Support](https://jobs.lever.co/jobgether/42ecaff0-8715-4a55-89de-577e638dfbbe) · jobgether · support · 2026-12-17
-- **6** · [Legal Assistant \| Legal &amp; Litigation Support Specialist](https://jobs.lever.co/jobgether/2c60ccbb-f059-42e1-8c4a-c13bbb74e3b9) · jobgether · support · 2026-12-17
 - **6** · [Threat Intelligence Analyst, Crypto \(Transnational Crime Organizations\)](https://jobs.ashbyhq.com/trm-labs/f5e7509e-ac58-43c9-a65d-54be4d9e44ad) · trm-labs · support · 2026-12-17
-- **6** · [Business Development Executive, US Defense](https://jobs.ashbyhq.com/trm-labs/cb29f0f0-cd09-4c0a-a33d-8de3670a663d) · trm-labs · support · 2026-12-17
 - **6** · [Threat Intelligence Analyst, All Source](https://jobs.ashbyhq.com/trm-labs/b7601354-1524-4f27-b167-b29528a8f27e) · trm-labs · Python · 2026-12-17
 - **6** · [Applied AI Engineer, Autonomous Defense](https://jobs.ashbyhq.com/horizon3ai/c87e8623-770a-489f-9ab1-1be4a37a3263) · horizon3ai · SIEM, EDR, Incident response · 2026-12-17
 - **6** · [Virtual Assistant \(Marketing Support\)](https://jobs.ashbyhq.com/hirehangar/6d120842-6126-407d-810a-98de64a4f885) · hirehangar · support · 2026-12-17
@@ -448,8 +612,6 @@ Review leads only. Check location, seniority and application status on each empl
 - **-10** · [Principal DevOps Engineer](https://jobs.lever.co/jobgether/5168fb4c-3c62-4387-b570-6942f64d1218) · jobgether · Networking, Incident response, Cloud · 2026-12-17
 - **-10** · [Incident Response Engagement Manager \(all genders\)](https://jobs.lever.co/jobgether/3343430e-2985-41b2-8593-c8f84c7e4778) · jobgether · Incident response · 2026-12-17
 - **-10** · [Sr. Network Engineer](https://jobs.lever.co/jobgether/32b008c6-9818-42fe-8411-fb5053c7df75) · jobgether · Networking, Firewall · 2026-12-17
-- **-10** · [Sr. Manager Network Operations](https://jobs.lever.co/jobgether/205c568b-c8d9-4a0d-b714-c0e6c4682c3a) · jobgether · Networking, Firewall · 2026-12-17
-- **-10** · [Lead Cloud Infrastructure Architect](https://jobs.lever.co/jobgether/18eaf030-43a3-4038-bb58-a37a41b302b1) · jobgether · Linux, Networking, Cloud · 2026-12-17
 - **-10** · [Principal, Security Architect](https://jobs.lever.co/jobgether/1569f028-d754-4791-8bca-d0a1de6b6823) · jobgether · Incident response, Cloud, IAM · 2026-12-17
 - **-10** · [Staff Infrastructure Engineer](https://jobs.ashbyhq.com/trm-labs/f7a0d7fa-3b51-4bf6-9b3b-dc6a10879123) · trm-labs · Networking, Cloud, Python · 2026-12-17
 - **-10** · [Senior Solutions Architect \(Infrastructure, Security &amp; Compliance\)](https://jobs.ashbyhq.com/tessera-labs/87c609f3-876d-4e01-8d9d-b8470cb0b670) · tessera-labs · Networking, Cloud, IAM · 2026-12-17
@@ -485,9 +647,11 @@ Review leads only. Check location, seniority and application status on each empl
 - **-12** · [Senior Technical Support Engineer, EMEA](https://jobs.ashbyhq.com/horizon3ai/0371c81c-9330-4202-af9f-38226cdb8c8c) · horizon3ai · Linux, Networking, Firewall · 2026-12-17
 - **-15** · [Cyber Operations Lead](https://jobs.lever.co/jobgether/fc08bf4e-0a1c-41eb-8ac6-0906aba58833) · jobgether · SIEM, EDR, Incident response · 2026-12-18
 - **-15** · [Regional Account Manager - Central \(Technical/Cybersecurity\)](https://jobs.lever.co/jobgether/e6f9b8b1-f765-409e-b227-253a793accbd) · jobgether · security · 2026-12-18
+- **-15** · [Security Architect - DevSecOps and Exposure Management Presales](https://jobs.lever.co/jobgether/bee1ffc2-e088-4423-b903-3c61112df08d) · jobgether · Cloud · 2026-12-18
 - **-15** · [Senior Product Security Engineer](https://jobs.lever.co/jobgether/b8ff0839-a205-4b22-b55c-c873648bbf4d) · jobgether · security · 2026-12-18
 - **-15** · [Senior Security Consultant - DevSecOps &amp; Security Automation](https://jobs.lever.co/jobgether/b06f52ec-fa88-4c08-8736-e68074a053ae) · jobgether · security · 2026-12-18
 - **-15** · [Senior Security Engineer, Application Security](https://jobs.lever.co/jobgether/8e6bcad2-bd24-400f-bc90-17a9521e2b8e) · jobgether · security · 2026-12-18
+- **-15** · [Security Architect – Sector Bancario](https://jobs.lever.co/jobgether/53e5e719-d494-4551-9dd8-2f3fa58c4685) · jobgether · Cloud, IAM · 2026-12-18
 - **-15** · [Member of Technical Staff, Security](https://jobs.lever.co/jobgether/1ced3060-45d2-4c23-be05-82f2feb9fc66) · jobgether · Incident response · 2026-12-18
 - **-15** · [Engineering Manager, Privileged Access Management \(PAM\) - India](https://jobs.lever.co/jumpcloud/828ca670-fdab-4b79-91ef-8995db298a19) · jumpcloud · Cloud · 2026-12-17
 - **-15** · [Director, Product Marketing - Trust &amp; Security](https://jobs.lever.co/jobgether/fd725044-8d96-49ca-a3ff-6b1838b81940) · jobgether · IAM · 2026-12-17
@@ -512,6 +676,7 @@ Review leads only. Check location, seniority and application status on each empl
 - **-15** · [Manager, IAM Program](https://jobs.lever.co/jobgether/3302bd84-52b5-4f00-b95d-e184228988cb) · jobgether · Incident response, Cloud, IAM · 2026-12-17
 - **-15** · [Product Manager - Managed Security Services \(Onboarding\)](https://jobs.lever.co/jobgether/32f50a51-0b37-419d-a25d-575ebbdc60cb) · jobgether · security · 2026-12-17
 - **-15** · [Staff IAM Engineer](https://jobs.lever.co/jobgether/31ef066e-94ac-448b-b7c3-37ba624fa388) · jobgether · Cloud, Python, IAM · 2026-12-17
+- **-15** · [Chief Information Security Officer \(CISO\)](https://jobs.lever.co/jobgether/235dc331-8dd3-4093-997e-a13d08aac85b) · jobgether · Incident response, IAM · 2026-12-17
 - **-15** · [Senior Offensive Security Engineer](https://jobs.lever.co/jobgether/206f9b09-0e24-483b-9be9-6e3c9eb4ea9b) · jobgether · Python, MITRE ATT&amp;CK · 2026-12-17
 - **-15** · [Security Architect Senior Consultant](https://jobs.lever.co/jobgether/12a55d73-46a7-493c-8375-5bebc0898c83) · jobgether · SIEM, Incident response, Cloud · 2026-12-17
 - **-15** · [IT &amp; Security Lead](https://jobs.lever.co/jobgether/0a563e72-8196-462f-bf01-3140dfe0520b) · jobgether · Incident response, IAM · 2026-12-17
@@ -584,6 +749,7 @@ Review leads only. Check location, seniority and application status on each empl
 - **-19** · [Senior Site Reliability Engineer \(MAAS\)](https://jobs.ashbyhq.com/pragmatike/09ec06b3-d681-49f3-8662-177bc0af9370) · pragmatike · Linux, Networking, Incident response · 2026-12-17
 - **-20** · [Senior Backend Engineer, Core DevOps](https://job-boards.greenhouse.io/gitlab/jobs/8689243002) · gitlab · Incident response · 2026-12-17
 - **-22** · [Senior Technical Support Engineer](https://jobs.lever.co/jobgether/7e9929dc-b111-4ee4-9787-27b5e8dd87af) · jobgether · Python · 2026-12-18
+- **-22** · [Client Support Specialist III](https://jobs.lever.co/jobgether/c59173f5-0bc6-4f77-8781-5828ffa8dce0) · jobgether · support · 2026-12-17
 - **-22** · [Support Account Manager](https://jobs.lever.co/jobgether/24b1c341-a504-4899-a5b6-c250ff0e63af) · jobgether · support · 2026-12-17
 - **-22** · [Support Engineering Manager](https://jobs.ashbyhq.com/sardine/b9119961-806c-40d9-a38f-b9df69ecf684) · sardine · Incident response · 2026-12-17
 - **-22** · [Incident &amp; Escalation Lead- Enterprise Customers](https://job-boards.greenhouse.io/gitlab/jobs/8968064002) · gitlab · support · 2026-12-17
@@ -612,6 +778,7 @@ Review leads only. Check location, seniority and application status on each empl
 - **-26** · [Staff Software Engineer – AI Infrastructure - Intelligence &amp; Personalisation](https://jobs.ashbyhq.com/Payward/0f1f44f8-8785-4165-84ed-d89f24ccafe0) · Payward · Python · 2026-12-17
 - **-26** · [Senior DevOps Engineer](https://job-boards.greenhouse.io/encora10/jobs/5325825007) · encora10 · Cloud · 2026-12-17
 - **-26** · [Senior Site Reliability Engineer \(SRE\) – Application Observability &amp; Readiness \(Azure\)](https://job-boards.greenhouse.io/encora10/jobs/5252595007) · encora10 · Cloud · 2026-12-17
+- **-29** · [Business Support Executive](https://jobs.lever.co/jobgether/3e936f10-6f6c-4c09-883a-f93fead6bcca) · jobgether · English · 2026-12-17
 - **-34** · [Senior Program Manager – Patient Support Programs](https://jobs.lever.co/jobgether/c2ade99e-7220-4d0d-b0de-253d87fa5ebc) · jobgether · support · 2026-12-18
 - **-34** · [Manager, Client Support](https://jobs.lever.co/jobgether/5a6795df-814f-45da-a8c1-485b930fc3f8) · jobgether · support · 2026-12-18
 - **-34** · [Director, Site Reliability Engineering](https://jobs.lever.co/jobgether/f9f924df-78d8-424c-adaa-784479660cfc) · jobgether · Firewall, Cloud · 2026-12-17
@@ -623,6 +790,7 @@ Review leads only. Check location, seniority and application status on each empl
 - **-34** · [Senior Threat Intelligence Analyst](https://jobs.lever.co/jobgether/60b00721-01e2-41a2-92b6-b8da6b9cfd96) · jobgether · support · 2026-12-17
 - **-34** · [Director, Business Development - Patient Support Services](https://jobs.lever.co/jobgether/58516876-9ac6-46ea-b2d5-e48712fbf24b) · jobgether · support · 2026-12-17
 - **-34** · [Senior / Staff Threat Intelligence Analyst, Hacks](https://jobs.ashbyhq.com/trm-labs/db211fc3-b7d2-4834-a696-99b03baf9ad1) · trm-labs · Incident response · 2026-12-17
+- **-34** · [Business Development Executive, US Defense](https://jobs.ashbyhq.com/trm-labs/cb29f0f0-cd09-4c0a-a33d-8de3670a663d) · trm-labs · support · 2026-12-17
 - **-34** · [Account Director, Defense](https://jobs.ashbyhq.com/trm-labs/52117eb8-a8c0-45d5-ad74-fe31a347a15b) · trm-labs · support · 2026-12-17
 - **-34** · [Senior Support Engineer, EMEA and APAC](https://jobs.ashbyhq.com/litellm/41941f09-c92e-4305-9c2e-afcd660cdedf) · litellm · support · 2026-12-17
 - **-34** · [Principal Software Engineer, Autonomous Defense](https://jobs.ashbyhq.com/horizon3ai/e4d89cc9-262e-4c51-896e-ac94217eeb2f) · horizon3ai · SIEM, EDR, Firewall · 2026-12-17
@@ -647,8 +815,35 @@ Review leads only. Check location, seniority and application status on each empl
 - **42** · [Technical Customer Support Specialist \(Tier 2\)](https://jobs.lever.co/jobgether/30e029e2-d478-406b-90f6-99bde9c7040a) · jobgether · Networking, Firewall · 2026-12-17
 - **35** · [GRC Pre-Sales Consultant / Solutions Engineer – EMEA](https://jobs.ashbyhq.com/vanta/d38e7474-2b44-415c-824a-3debb757c9af) · vanta · Linux, Cloud, Python · 2026-12-17
 - **35** · [Security Engineer \(Pre-Sales\) DFW Area](https://job-boards.greenhouse.io/tenableinc/jobs/5491081008) · tenableinc · Networking, Cloud, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/f16278d5-bd45-4a80-aea7-a5897c399a59) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/f1551212-12f4-4e86-a6dc-4b6bb7432594) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer - AMRS Based Shift](https://jobs.lever.co/jobgether/e4b950fa-c7fe-4037-9b46-d7068338bc44) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/deb57f20-5324-48eb-90be-0387a3545e8d) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/d56430b6-42f3-42a3-82de-3a6ee27bc89b) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/c6129693-9fb4-4d1c-980f-d8403266d845) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/bc7ce88c-5182-401b-ac28-ab08e4e9ad5d) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/b3111c3f-3949-4429-8abf-d476c51d1216) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/af33ba30-d41c-4d4b-943b-5a3b68e075ac) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer - AMRS Based Shift](https://jobs.lever.co/jobgether/af09c60e-cfb0-49c9-a41f-e00ff5a73772) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/ad087a58-c728-4375-8b17-0f5115e08f8b) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/a7813a65-ee23-4e43-a0e3-0023710d0e95) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/a18853c1-0575-4b3e-b7b0-7fe865ee0fbb) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/9aaab737-84f1-46da-aff4-636de4a32618) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/99c315fb-8ce3-476b-9fe0-832ad316ce61) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/98e98a6e-8379-419c-8c6b-6c7f0c162fbc) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/8e767cb7-2ef4-46ee-987b-ea0b8bebf0f5) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operations Center](https://jobs.lever.co/jobgether/7dc44449-ec30-469f-97f7-54f9601a7180) · jobgether · Linux, Networking, SIEM · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/7cb7ef34-74f5-49e9-8f92-bb8655d1c977) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/7bfcad0b-5a9e-4a14-b469-720a54d9d2af) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/422ac07e-6e68-4213-aaf8-49a51ea40f4f) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/2cb55558-148b-4ea4-9b94-7bef66c8c62a) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/249247ef-6868-4ae6-953a-74b03706a625) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/1d98f61a-a685-4069-8dad-53d441d7fe26) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/18d386a4-779a-49ff-bd84-5ba067eb28f8) · jobgether · Networking, Firewall, Python · 2026-12-17
+- **30** · [Network Operation Engineer](https://jobs.lever.co/jobgether/12e398ba-396b-4f71-971f-778add1cbe4c) · jobgether · Networking, Firewall, Python · 2026-12-17
 - **28** · [IT Help Desk Specialist](https://jobs.lever.co/jobgether/ff5ce12e-9ab0-4162-abcd-62454c40c184) · jobgether · Networking · 2026-12-18
 - **21** · [IT Helpdesk Specialist](https://jobs.ashbyhq.com/manychat/fab45bc0-dfb2-4535-8b00-51c2f7f95759) · manychat · Networking, Python, English · 2026-12-17
+- **14** · [Provider Network Operations Professional](https://jobs.lever.co/jobgether/4c395c3c-4b89-471e-a377-b3218ccd735a) · jobgether · infra · 2026-12-17
 - **6** · [Sales Engineer - Defense and Energy Industries](https://jobs.lever.co/jobgether/81981914-f23d-4d04-925e-136bb6f436be) · jobgether · support · 2026-12-18
 - **6** · [Customer Support Coordinator \(Hourly Rated, Work From Home\)](https://jobs.lever.co/lalamove/b495aa45-8985-442d-a634-774f5f0bf95e) · lalamove · support · 2026-12-17
 - **6** · [Customer Support Specialist, Freelance](https://jobs.lever.co/jobgether/f430aef7-804c-4e21-927d-b753e9fdf1bf) · jobgether · support · 2026-12-17
@@ -662,6 +857,7 @@ Review leads only. Check location, seniority and application status on each empl
 - **3** · [Team Manager - Help Desk](https://jobs.lever.co/jobgether/279fb34a-950b-42d7-a2bb-58e6c80d5688) · jobgether · Security+, Linux, Networking · 2026-12-18
 - **-5** · [Regional Director, PreSales Security Experts Named Enterprise &amp; Mid-Market Sales Engineering](https://jobs.lever.co/jobgether/df478aff-a884-48d4-a03b-53fd349fe4df) · jobgether · Networking, Firewall · 2026-12-17
 - **-5** · [Senior Sales Engineer, Identity Security](https://job-boards.greenhouse.io/keepersecurity/jobs/4534954009) · keepersecurity · Linux, Networking, Cloud · 2026-12-17
+- **-10** · [Sr. Manager Network Operations](https://jobs.lever.co/jobgether/205c568b-c8d9-4a0d-b714-c0e6c4682c3a) · jobgether · Networking, Firewall · 2026-12-17
 - **-24** · [Customer Support &amp; Automation Manager](https://jobs.lever.co/jobgether/ecba394c-9598-45c1-a4b4-e778293a193f) · jobgether · Networking · 2026-12-17
 - **-24** · [Head of Customer Support](https://jobs.lever.co/jobgether/88f9af9d-9fb4-4012-aaa2-1c78aa4a09e5) · jobgether · Networking · 2026-12-17
 - **-34** · [Technical Customer Support Team Lead](https://jobs.lever.co/jobgether/5b87a4a5-161f-4673-a19b-5dc6345fb25e) · jobgether · support · 2026-12-17

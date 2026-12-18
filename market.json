@@ -1,8 +1,6 @@
 {
- "alerts": [
-  "lever/bluelightconsulting:failed"
- ],
- "boards_ok": 100,
+ "alerts": [],
+ "boards_ok": 101,
  "boards_total": 101,
  "examples": {
   "Cloud": [
@@ -136,37 +134,36 @@
    }
   ]
  },
- "generated_at": "2026-12-18T16:13:09.827857+00:00",
+ "generated_at": "2026-12-18T16:20:48.035440+00:00",
  "junior_titles": 2,
- "sample": 644,
+ "sample": 842,
  "schema": 1,
  "scope": "Unique title-matched Brazil and remote/regional URLs. Mentions, not requirements or eligibility.",
- "senior_titles": 347,
+ "senior_titles": 355,
  "skills": {
-  "Cloud": 306,
+  "Cloud": 508,
   "EDR": 67,
   "English": 57,
   "Firewall": 109,
-  "IAM": 155,
+  "IAM": 154,
   "Incident response": 172,
-  "Linux": 134,
+  "Linux": 133,
   "MITRE ATT&CK": 37,
-  "Networking": 266,
+  "Networking": 265,
   "Python": 306,
   "SIEM": 94,
   "Security+": 25,
   "Windows Server": 43
  },
  "tiers": {
-  "hold": 44,
-  "priority": 27,
-  "review": 573
+  "hold": 74,
+  "priority": 18,
+  "review": 750
  },
  "top_boards": {
   "ashby/delinea": 10,
   "ashby/horizon3ai": 23,
   "ashby/payward": 26,
-  "ashby/pragmatike": 8,
   "ashby/trm-labs": 15,
   "greenhouse/alpaca": 14,
   "greenhouse/c6bank": 11,
@@ -174,14 +171,15 @@
   "greenhouse/sezzle": 36,
   "greenhouse/tenableinc": 9,
   "greenhouse/wgroup": 9,
-  "lever/jobgether": 315
+  "lever/bluelightconsulting": 203,
+  "lever/jobgether": 311
  },
  "tracks": {
   "defense": 43,
-  "infra": 101,
-  "infra_security": 127,
+  "infra": 303,
+  "infra_security": 126,
   "security": 215,
-  "support": 158
+  "support": 155
  },
- "with_description": 644
+ "with_description": 842
 }

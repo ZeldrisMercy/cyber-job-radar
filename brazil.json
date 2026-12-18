@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:13:09.827857+00:00",
+ "generated_at": "2026-12-18T16:20:48.035440+00:00",
  "items": [
   {
    "board": "ashby/manychat",
@@ -175,27 +175,6 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "security",
-    "systems",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 50,
-   "skills": [
-    "Networking",
-    "Python",
-    "MITRE ATT&CK"
-   ],
-   "tier": "priority",
-   "title": "Chief Java Software Engineer (Security Engineering)",
-   "track": "security",
-   "url": "https://jobs.lever.co/jobgether/62300e71-0be0-48a3-93b3-3a4dd682c53d"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
     "infra_security",
     "english",
     "systems",
@@ -262,48 +241,6 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra_security",
-    "systems",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 45,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "priority",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/838efc6a-629a-4c97-99ad-c21ed9cfa925"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 45,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "priority",
-   "title": "Network Operation Engineer - AMRS Based Shift",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/7e96ea89-38f3-4f54-ac18-f5c93e8b88a0"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
     "security",
     "english",
     "brazil_remote"
@@ -320,29 +257,6 @@
    "title": "Microsoft 365 Security Engineer – Intune & DLP Specialist",
    "track": "security",
    "url": "https://jobs.lever.co/jobgether/2796a665-a7c6-4ab2-8416-4059d6549657"
-  },
-  {
-   "board": "lever/ciandt",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra",
-    "english",
-    "systems",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 44,
-   "skills": [
-    "Networking",
-    "Cloud",
-    "Python",
-    "English"
-   ],
-   "tier": "priority",
-   "title": "[Job-33052] Master DevOps, Brazil",
-   "track": "infra",
-   "url": "https://jobs.lever.co/ciandt/ad10bf36-ce0c-4872-b2b0-c3f55258ca22"
   },
   {
    "board": "lever/jobgether",
@@ -429,53 +343,6 @@
    "url": "https://jobs.lever.co/jobgether/bcb4a9c8-6fee-4d7e-8926-9fc8f3bd8d64"
   },
   {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "english",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 40,
-   "skills": [
-    "SIEM",
-    "EDR",
-    "Incident response",
-    "Cloud",
-    "Python",
-    "MITRE ATT&CK",
-    "English"
-   ],
-   "tier": "priority",
-   "title": "Chief Security Cloud Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/2bc9b4d3-25a0-45fb-a03e-c01f8a79d586"
-  },
-  {
-   "board": "greenhouse/capco",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "english",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 40,
-   "skills": [
-    "Cloud",
-    "Python",
-    "IAM",
-    "English"
-   ],
-   "tier": "priority",
-   "title": "Arquiteto de Soluções AWS/Azure DevOps - COM INGLÊS | REMOTO",
-   "track": "infra_security",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8476363"
-  },
-  {
    "board": "greenhouse/capco",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -503,7 +370,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "defense",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 40,
@@ -514,7 +382,7 @@
     "Cloud",
     "IAM"
    ],
-   "tier": "priority",
+   "tier": "review",
    "title": "Cloud Security Specialist (GCP) | SECOPS",
    "track": "defense",
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4757910005"
@@ -540,13 +408,52 @@
    "url": "https://jobs.lever.co/jobgether/288d48c8-9dff-4139-b684-36bda18bf8e7"
   },
   {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote",
+    "metro"
+   ],
+   "remote_hint": true,
+   "score": 39,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote",
+    "metro"
+   ],
+   "remote_hint": true,
+   "score": 39,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386"
+  },
+  {
    "board": "lever/tryjeeves",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
     "infra",
     "systems",
-    "support_path"
+    "support_path",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 36,
@@ -565,7 +472,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 35,
@@ -608,7 +516,8 @@
    "reasons": [
     "defense",
     "mid",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 33,
@@ -631,7 +540,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "infra_security",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 30,
@@ -645,6 +555,474 @@
    "title": "Site Reliability Engineer (SRE)",
    "track": "infra_security",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5328422007"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/fd9a1660-68d6-4a45-b244-78c87a15ea5a"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/f972aa9c-0cb2-40f4-960a-d4aad6a99653"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/f850ffe0-3822-485d-ba73-8062d7fd1b5f"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/f230e200-81bf-4824-b8ba-9aed66078a37"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/ee7606cc-d455-4a91-ba4c-f53c503a286b"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/de40005b-0e71-4906-9896-22e1cad2a616"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/b2f784b2-6bf5-47a0-bc4c-2b7feca974c5"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/ad4a7d49-69be-44c8-a487-ea065bfa29f1"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/a2bc1d51-8fdb-4b4a-9dee-3e486aec1be5"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/8280a767-2ea4-446e-aaef-20da2ae3b756"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/7e9d423e-215d-4908-bea4-7f5b42b0bfa6"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/7e2920fc-39c3-4522-9a20-efaba92b9ea4"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/7cb43fe1-308c-4e34-afed-61a6f876c8b6"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/79b6d015-e6dc-48dc-a65d-984bceec9b27"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/6b114cd0-7be3-4008-be55-7aafb00ed030"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/683229e1-ed7c-435e-adff-0ca80fbd3bbc"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/65e4695c-168a-4660-9985-cb78bb8a8525"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/51443447-51fc-4cb6-9bf6-06df5e0f4f2d"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/471e8118-acfa-47cf-a78b-867eace3624c"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/322f1e59-0dad-4a82-907a-4774f7526f7f"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/28e2a859-10be-429b-ad56-4c58c1443655"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/27fa7a6d-d78f-4f38-95e8-4dd11b522a52"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/203d412d-7e66-417e-a197-d332146b84f7"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/109b46e0-3507-4e5f-8393-93724467805b"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Latin America, Remote",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/0da6f9ac-5b3c-4f77-8f9e-8b319a9b4fe9"
+  },
+  {
+   "board": "lever/bluelightconsulting",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer - Remote, Latin America",
+   "track": "infra",
+   "url": "https://jobs.lever.co/bluelightconsulting/03bf90fa-d5e0-4519-8062-8b71a363e5e3"
   },
   {
    "board": "ashby/articul8",
@@ -689,7 +1067,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "security"
+    "security",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 25,
@@ -706,7 +1085,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "security"
+    "security",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 25,
@@ -724,7 +1104,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "infra",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 24,
@@ -744,7 +1125,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "defense",
-    "mid"
+    "mid",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 23,
@@ -756,22 +1138,6 @@
    "title": "Microsoft Security Engineer Pleno | SECOPS",
    "track": "defense",
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4741483005"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 21,
-   "skills": [],
-   "tier": "review",
-   "title": "Legal Assistant | Legal & Litigation Support Specialist",
-   "track": "support",
-   "url": "https://jobs.lever.co/jobgether/055aa937-7e59-4889-b02a-925778df3523"
   },
   {
    "board": "greenhouse/knowbe4",
@@ -797,7 +1163,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra_security"
+    "infra_security",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 20,
@@ -863,7 +1230,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 14,
@@ -941,6 +1309,28 @@
    "title": "Senior Specialist, Cloud Engineer",
    "track": "infra_security",
    "url": "https://jobs.lever.co/jobgether/95432deb-7026-4958-a87a-4d1a20a139c8"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 10,
+   "skills": [
+    "Networking",
+    "Python",
+    "MITRE ATT&CK"
+   ],
+   "tier": "review",
+   "title": "Chief Java Software Engineer (Security Engineering)",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/62300e71-0be0-48a3-93b3-3a4dd682c53d"
   },
   {
    "board": "lever/jobgether",
@@ -1118,7 +1508,8 @@
    "reasons": [
     "support",
     "mid",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 9,
@@ -1138,7 +1529,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "support"
+    "support",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 6,
@@ -1153,7 +1545,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "support"
+    "support",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 6,
@@ -1168,7 +1561,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "support"
+    "support",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 6,
@@ -1183,7 +1577,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "support"
+    "support",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 6,
@@ -1196,26 +1591,12 @@
    "url": "https://job-boards.greenhouse.io/jusbrasil/jobs/6251349004"
   },
   {
-   "board": "greenhouse/gympass",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support"
-   ],
-   "remote_hint": false,
-   "score": 6,
-   "skills": [],
-   "tier": "review",
-   "title": "Analista de Suporte ao Cliente (CX) - Vaga Afirmativa para Pessoas com Deficiência",
-   "track": "support",
-   "url": "https://job-boards.greenhouse.io/gympass/jobs/8986574002"
-  },
-  {
    "board": "greenhouse/capco",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "support"
+    "support",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 6,
@@ -1391,6 +1772,30 @@
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/7993258003"
   },
   {
+   "board": "lever/ciandt",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "senior",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 4,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "Python",
+    "English"
+   ],
+   "tier": "review",
+   "title": "[Job-33052] Master DevOps, Brazil",
+   "track": "infra",
+   "url": "https://jobs.lever.co/ciandt/ad10bf36-ce0c-4872-b2b0-c3f55258ca22"
+  },
+  {
    "board": "lever/jobgether",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -1480,6 +1885,32 @@
    "url": "https://jobs.lever.co/jobgether/69e5892c-2ac2-44fe-9f02-1ff70399136e"
   },
   {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "english",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [
+    "SIEM",
+    "EDR",
+    "Incident response",
+    "Cloud",
+    "Python",
+    "MITRE ATT&CK",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Chief Security Cloud Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/2bc9b4d3-25a0-45fb-a03e-c01f8a79d586"
+  },
+  {
    "board": "ashby/nubank",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -1541,13 +1972,37 @@
    "url": "https://jobs.ashbyhq.com/breakmark/a956615e-024f-424c-81b4-abf4b9aac31a"
   },
   {
+   "board": "greenhouse/capco",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "english",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [
+    "Cloud",
+    "Python",
+    "IAM",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Arquiteto de Soluções AWS/Azure DevOps - COM INGLÊS | REMOTO",
+   "track": "infra_security",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8476363"
+  },
+  {
    "board": "greenhouse/c6bank",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
     "defense",
     "senior",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 0,
@@ -1614,7 +2069,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "support",
-    "mid"
+    "mid",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -1,
@@ -1633,7 +2089,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "support",
-    "mid"
+    "mid",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -1,
@@ -1675,7 +2132,8 @@
     "infra_security",
     "senior",
     "english",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -5,
@@ -1700,7 +2158,8 @@
     "infra_security",
     "senior",
     "english",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -5,
@@ -1723,7 +2182,8 @@
     "infra_security",
     "senior",
     "english",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -5,
@@ -1834,7 +2294,8 @@
    "reasons": [
     "security",
     "senior",
-    "english"
+    "english",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -10,
@@ -1857,7 +2318,8 @@
    "reasons": [
     "infra_security",
     "senior",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -10,
@@ -1893,29 +2355,13 @@
    "url": "https://jobs.lever.co/swile/da48a613-ddea-416e-9556-faaf8dba70c8"
   },
   {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra",
-    "senior",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": -11,
-   "skills": [],
-   "tier": "review",
-   "title": "Analista de Employer Branding Sênior - Redes Sociais",
-   "track": "infra",
-   "url": "https://jobs.lever.co/jobgether/16c5e619-8aa0-470e-b4f3-2cf7c415743e"
-  },
-  {
    "board": "greenhouse/wpp",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
-    "senior"
+    "senior",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -15,
@@ -1931,7 +2377,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
-    "senior"
+    "senior",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -15,
@@ -1950,7 +2397,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
-    "senior"
+    "senior",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -15,
@@ -1971,7 +2419,8 @@
    "reasons": [
     "infra",
     "senior",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -16,
@@ -1990,7 +2439,8 @@
    "reasons": [
     "infra",
     "senior",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -16,
@@ -2011,7 +2461,8 @@
    "reasons": [
     "infra",
     "senior",
-    "systems"
+    "systems",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -16,
@@ -2094,7 +2545,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "infra",
-    "senior"
+    "senior",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -26,
@@ -2112,7 +2564,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "support",
-    "senior"
+    "senior",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -34,
@@ -2131,7 +2584,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "support",
-    "senior"
+    "senior",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": -34,
@@ -2140,6 +2594,50 @@
    "title": "Senior Implementation Support Analyst",
    "track": "support",
    "url": "https://job-boards.greenhouse.io/getnet/jobs/4860649101"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "systems",
+    "brazil_remote",
+    "scope"
+   ],
+   "remote_hint": true,
+   "score": 45,
+   "skills": [
+    "Networking",
+    "Firewall",
+    "Python"
+   ],
+   "tier": "hold",
+   "title": "Network Operation Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/838efc6a-629a-4c97-99ad-c21ed9cfa925"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "systems",
+    "brazil_remote",
+    "scope"
+   ],
+   "remote_hint": true,
+   "score": 45,
+   "skills": [
+    "Networking",
+    "Firewall",
+    "Python"
+   ],
+   "tier": "hold",
+   "title": "Network Operation Engineer - AMRS Based Shift",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/7e96ea89-38f3-4f54-ac18-f5c93e8b88a0"
   },
   {
    "board": "lever/jobgether",
@@ -2204,7 +2702,8 @@
    "reasons": [
     "support",
     "systems",
-    "scope"
+    "scope",
+    "verify_location"
    ],
    "remote_hint": false,
    "score": 16,
