@@ -1,1607 +1,3500 @@
 {
- "generated_at": "2026-12-18T15:47:43.949831+00:00",
+ "generated_at": "2026-12-18T16:08:38.175995+00:00",
  "items": [
   {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Cyber Operations Lead",
+   "url": "https://jobs.lever.co/jobgether/fc08bf4e-0a1c-41eb-8ac6-0906aba58833"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior Network Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/f91db76c-2252-498d-ad0a-c6be8107c2ce"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Enterprise Presales Manager - Networking",
+   "url": "https://jobs.lever.co/jobgether/f41b7654-75bd-4f4e-afbc-cda84af52ecf"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior Security Operations Engineer",
+   "url": "https://jobs.lever.co/jobgether/f2420b6e-0c39-40aa-9bc5-81257181d76f"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Support Specialist (d/m/w)",
+   "url": "https://jobs.lever.co/jobgether/f1d5bfef-d0b1-4bac-9b74-a7dc9ad5ac65"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "SAP Security,GRC Consultant",
+   "url": "https://jobs.lever.co/jobgether/ed8384e2-e492-4f11-82db-f57e3b71ffeb"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Technical Support Representative (Contract)",
+   "url": "https://jobs.lever.co/jobgether/ec61fae2-d037-4bf2-a497-37730fb37a44"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "VP of Services, Customer Success & Support",
+   "url": "https://jobs.lever.co/jobgether/e8c3f851-b3ab-4fc2-bcca-24e6cb78def8"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Regional Account Manager - Central (Technical/Cybersecurity)",
+   "url": "https://jobs.lever.co/jobgether/e6f9b8b1-f765-409e-b227-253a793accbd"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Staff Cybersecurity Specialist (Incident Response)",
+   "url": "https://jobs.lever.co/jobgether/da79aa06-e5a4-4706-af99-4bb64873833d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Trainer/Support Specialist",
+   "url": "https://jobs.lever.co/jobgether/da3b658e-f9ab-4b54-8dbf-a3985cd44dce"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior Security Operations Engineer",
+   "url": "https://jobs.lever.co/jobgether/d2f666af-f84c-48a9-b49a-b9ebaddd2779"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "AWS Cloud Engineer",
+   "url": "https://jobs.lever.co/jobgether/caa49779-0934-421c-ad43-fd7196d49800"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Director of Incident Response & Adversary Pursuit",
+   "url": "https://jobs.lever.co/jobgether/c931cd9b-bf3c-489e-acad-89bb0b283536"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Principal Network Engineer",
+   "url": "https://jobs.lever.co/jobgether/c440d364-7b20-4a38-bba2-e656b5d45a69"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior Program Manager – Patient Support Programs",
+   "url": "https://jobs.lever.co/jobgether/c2ade99e-7220-4d0d-b0de-253d87fa5ebc"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Security Architect - DevSecOps and Exposure Management Presales",
+   "url": "https://jobs.lever.co/jobgether/bee1ffc2-e088-4423-b903-3c61112df08d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior HPC Networking Engineer",
+   "url": "https://jobs.lever.co/jobgether/beacb513-798c-493f-bf09-5b1bcd89b0dd"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Associate IT Support Specialist",
+   "url": "https://jobs.lever.co/jobgether/ba20a810-76e3-48be-8e84-c85c0a9af0a1"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior Product Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/b8ff0839-a205-4b22-b55c-c873648bbf4d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "VP of Services, Customer Success & Support",
+   "url": "https://jobs.lever.co/jobgether/b1ff4487-4c19-4eb2-aebb-54cdb94d591a"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Adoption Specialist - Infrastructure & Agentic",
+   "url": "https://jobs.lever.co/jobgether/b0ec7660-d65d-4e5e-aa9f-e3a31892981d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior Security Consultant - DevSecOps & Security Automation",
+   "url": "https://jobs.lever.co/jobgether/b06f52ec-fa88-4c08-8736-e68074a053ae"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Cybersecurity Analyst – AI & Automation (Embedded Specialist)",
+   "url": "https://jobs.lever.co/jobgether/adc31729-0794-41d4-93f0-0eeb2905a64c"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Auditor de Controles de Ciberseguridad",
+   "url": "https://jobs.lever.co/jobgether/94b5b2c6-6921-4a7f-ad79-ce1d61a51403"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Cloud / Infrastructure Engineer (Azure / AWS)",
+   "url": "https://jobs.lever.co/jobgether/90dd80c6-e631-445e-9dc7-ed8656488fda"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior Cyber Incident Response Analyst",
+   "url": "https://jobs.lever.co/jobgether/8ee92754-6204-4272-bef3-81bdb824d40d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior Security Engineer, Application Security",
+   "url": "https://jobs.lever.co/jobgether/8e6bcad2-bd24-400f-bc90-17a9521e2b8e"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Adoption Specialist - Infrastructure & Agentic",
+   "url": "https://jobs.lever.co/jobgether/89c4f22c-bd45-45e8-be9f-80ea23c3c19c"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior Network & Security Consultant (m/f/d)",
+   "url": "https://jobs.lever.co/jobgether/8307a5ff-52bf-4dde-a98f-cde091657c9e"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Connectivity & Network Engineer",
+   "url": "https://jobs.lever.co/jobgether/8293d72c-dba8-4270-af71-108edd13067e"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Sales Engineer - Defense and Energy Industries",
+   "url": "https://jobs.lever.co/jobgether/81981914-f23d-4d04-925e-136bb6f436be"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Vulnerability Management Engineer",
+   "url": "https://jobs.lever.co/jobgether/7fc82095-c940-4589-b2db-039dd467fa66"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "SAP GRC Functional Consultant",
+   "url": "https://jobs.lever.co/jobgether/7f6e4300-3f26-4b22-b53d-f76c92fffebd"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior Technical Support Engineer",
+   "url": "https://jobs.lever.co/jobgether/7e9929dc-b111-4ee4-9787-27b5e8dd87af"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Senior System/Cloud Engineer (Immediate Joiners Preferred)",
+   "url": "https://jobs.lever.co/jobgether/7e6da10c-ed4f-4eb2-b9f7-0d705d22713e"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Staff/Senior Staff Software Engineer, Agent Infrastructure",
+   "url": "https://jobs.lever.co/jobgether/7b1e98b7-65b9-499b-9762-e82469ab1ccb"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Systems Administrator Cloud / Networking",
+   "url": "https://jobs.lever.co/jobgether/7458f358-5e58-4083-b586-c76cc3bad76d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Governance, Risk, and Compliance (GRC) Analyst",
+   "url": "https://jobs.lever.co/jobgether/64d6e718-0b9d-4807-a669-06f991f286fd"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Principal Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/60c438dc-8514-4454-bb56-3d602d10d9f3"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Principal Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/5edfe028-956f-46a6-a425-f6be802deaf4"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Support Worker - York",
+   "url": "https://jobs.lever.co/jobgether/5bd60a7c-e94f-4d6b-aae5-fbd8b1b5d422"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Manager, Client Support",
+   "url": "https://jobs.lever.co/jobgether/5a6795df-814f-45da-a8c1-485b930fc3f8"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Security Architect – Sector Bancario",
+   "url": "https://jobs.lever.co/jobgether/53e5e719-d494-4551-9dd8-2f3fa58c4685"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Staff/Senior Staff Software Engineer, Agent Infrastructure",
+   "url": "https://jobs.lever.co/jobgether/53873491-1811-4bb7-87da-8d16a56a5374"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Strategic Network & Account Manager (m/w/d) Vaccines",
+   "url": "https://jobs.lever.co/jobgether/36d2aa74-aef8-4b03-b251-50d6fdf25a3b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Cybersecurity Analyst – AI & Automation (Embedded Specialist)",
+   "url": "https://jobs.lever.co/jobgether/2fd1b5c5-3315-4f60-830b-348d8f1ac91b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Product Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/2f5e85a7-8856-4cf7-8065-ba826c36056b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Project Manager - Infrastructure",
+   "url": "https://jobs.lever.co/jobgether/27c39063-806d-4012-9b01-97d111e5ba44"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Security Engineering Lead",
+   "url": "https://jobs.lever.co/jobgether/23131781-01b1-4d82-a49b-3aabb222546a"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Member of Technical Staff, Security",
+   "url": "https://jobs.lever.co/jobgether/1ced3060-45d2-4c23-be05-82f2feb9fc66"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Connectivity & Network Engineer",
+   "url": "https://jobs.lever.co/jobgether/18e4a811-d40c-4347-8930-cf3e460524e6"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Cloud Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/0d80c91b-2be9-4425-8b80-d4b66f7536c1"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Technical Product Support Specialist - Pumps and Plumbing",
+   "url": "https://jobs.lever.co/jobgether/061e04e7-ac0e-46f6-8ff7-4289d3519f7a"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Tier 2 Support Engineer (SoCal)",
+   "url": "https://jobs.lever.co/jobgether/03e7f48b-948c-4fe9-be81-5e447e95fc13"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-18",
+   "title": "Functional Support Analyst",
+   "url": "https://jobs.lever.co/jobgether/0108fbce-7006-407f-86c8-3bbb6601d263"
+  },
+  {
+   "board": "ashby/payward",
    "first_seen": "2026-12-18",
    "title": "AI Compute Infrastructure Engineer II",
    "url": "https://jobs.ashbyhq.com/Payward/601126a3-8077-4475-ad14-97541a3cfe28"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-18",
    "title": "AI Compute Infrastructure Engineer II",
    "url": "https://jobs.ashbyhq.com/Payward/3b8802fb-867e-4eb6-9d9f-848e514ed847"
   },
   {
+   "board": "greenhouse/aloyoga",
    "first_seen": "2026-12-18",
    "title": "Security Supervisor, DC- North East, MD",
    "url": "https://job-boards.greenhouse.io/aloyoga/jobs/6296556004"
   },
   {
+   "board": "lever/watchguard",
    "first_seen": "2026-12-17",
    "title": "Site Reliability Developer (python/java) / SRE",
    "url": "https://jobs.lever.co/watchguard/d0f4d7f2-df2a-48f6-b313-7305c9590870"
   },
   {
+   "board": "lever/tryjeeves",
    "first_seen": "2026-12-17",
    "title": "Application Security Engineer",
    "url": "https://jobs.lever.co/tryjeeves/f8ac1b50-36d4-4c2e-bb0e-35c74eb8a5d0"
   },
   {
+   "board": "lever/tryjeeves",
    "first_seen": "2026-12-17",
    "title": "IT Systems Administrator",
    "url": "https://jobs.lever.co/tryjeeves/9e601aea-d15a-4119-9722-3f6332035ba4"
   },
   {
+   "board": "lever/tryjeeves",
    "first_seen": "2026-12-17",
    "title": "IT Systems Administrator",
    "url": "https://jobs.lever.co/tryjeeves/64d3ba55-dcbc-448f-ae79-5f3e2e46f1c3"
   },
   {
+   "board": "lever/tryjeeves",
    "first_seen": "2026-12-17",
    "title": "Application Security Engineer",
    "url": "https://jobs.lever.co/tryjeeves/18f1b7a2-6ebb-43a0-a734-2a509e127376"
   },
   {
+   "board": "lever/tryjeeves",
    "first_seen": "2026-12-17",
    "title": "Application Security Engineer",
    "url": "https://jobs.lever.co/tryjeeves/11eba329-44f4-4a50-8cb5-76ca49134998"
   },
   {
+   "board": "lever/rfa-2",
    "first_seen": "2026-12-17",
    "title": "SOC Analyst",
    "url": "https://jobs.lever.co/rfa-2/78ccbcd0-a0e3-496e-8630-80d23c7f3bbe"
   },
   {
+   "board": "lever/rfa-2",
    "first_seen": "2026-12-17",
    "title": "Senior Network Engineer",
    "url": "https://jobs.lever.co/rfa-2/68ee12dc-d072-4697-ba8c-13d8b0404478"
   },
   {
+   "board": "lever/moonpay",
    "first_seen": "2026-12-17",
    "title": "SOC Analyst",
    "url": "https://jobs.lever.co/moonpay/afd16810-d0e7-49f9-9c17-c7b8eedaf361"
   },
   {
+   "board": "lever/moonpay",
    "first_seen": "2026-12-17",
    "title": "Information Security Engineer",
    "url": "https://jobs.lever.co/moonpay/202dec29-039f-4211-8d8e-4ce8e36511ab"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Network Consultant, Senior",
    "url": "https://jobs.lever.co/lvs1/d8492bb4-6c04-41bf-8eba-69c5df87a9e8"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Intermediate Network Consultant",
    "url": "https://jobs.lever.co/lvs1/d7b0fa58-b06f-4a26-ab0f-84d8edef7dea"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Security Architect",
    "url": "https://jobs.lever.co/lvs1/9c860ae2-a61f-41b2-9ad3-40fb47cf5724"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Technical Architect, Security",
    "url": "https://jobs.lever.co/lvs1/86cac4cd-f996-440e-bae2-6c2d9a497426"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Network Technical Architect",
    "url": "https://jobs.lever.co/lvs1/85c02509-746f-418b-b115-ffd66a6a38d3"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "SOC Analyst, Senior",
    "url": "https://jobs.lever.co/lvs1/80cd5dac-7e95-486c-a9b6-fd652325ac51"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Future Opportunity - SOC Team Lead",
    "url": "https://jobs.lever.co/lvs1/6a684a47-47d3-4b52-a839-cf520546e458"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Future Opportunity - SOC Analyst, Junior",
    "url": "https://jobs.lever.co/lvs1/4eca2b89-12d9-4d88-a213-138281278b96"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Senior Security Consultant",
    "url": "https://jobs.lever.co/lvs1/441edeca-378b-41b6-a22e-333d2520b578"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Security Consultant",
    "url": "https://jobs.lever.co/lvs1/41955c6c-98db-4a88-8098-8af41bcc753b"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Principal Architect, Security",
    "url": "https://jobs.lever.co/lvs1/3894e4db-8dfd-4c84-8c53-44ce3766a967"
   },
   {
+   "board": "lever/lvs1",
    "first_seen": "2026-12-17",
    "title": "Future Opportunity - SOC Analyst, Senior",
    "url": "https://jobs.lever.co/lvs1/06979ecd-1ea9-4cad-bfe1-6e71549178c3"
   },
   {
+   "board": "lever/lalamove",
    "first_seen": "2026-12-17",
    "title": "Information Security Specialist (Part time Internship)",
    "url": "https://jobs.lever.co/lalamove/de55266a-b824-46bf-ba5a-35f22f783a3d"
   },
   {
+   "board": "lever/lalamove",
    "first_seen": "2026-12-17",
    "title": "Driver Compensation & Customer Support Team Lead",
    "url": "https://jobs.lever.co/lalamove/d688c300-a608-4043-ac96-9ce1622216d4"
   },
   {
+   "board": "lever/lalamove",
    "first_seen": "2026-12-17",
    "title": "Customer Support Coordinator (Hourly Rated, Work From Home)",
    "url": "https://jobs.lever.co/lalamove/b495aa45-8985-442d-a634-774f5f0bf95e"
   },
   {
+   "board": "lever/lalamove",
    "first_seen": "2026-12-17",
    "title": "Driver Support Partner",
    "url": "https://jobs.lever.co/lalamove/845e298b-884d-43a4-a399-3b9142fc534c"
   },
   {
+   "board": "lever/lalamove",
    "first_seen": "2026-12-17",
    "title": "Lead, Information Security Operations(Insider Risk)",
    "url": "https://jobs.lever.co/lalamove/5725e2c1-0b42-4cf9-b3f9-b96ff6ce7f3c"
   },
   {
+   "board": "lever/lalamove",
    "first_seen": "2026-12-17",
    "title": "Driver Support Partner",
    "url": "https://jobs.lever.co/lalamove/44768093-a8d6-4f28-a3e7-99c3d3105c87"
   },
   {
+   "board": "lever/lalamove",
    "first_seen": "2026-12-17",
    "title": "Application Support Engineer",
    "url": "https://jobs.lever.co/lalamove/360e3fc0-ae94-4320-b082-be4a3e0a712a"
   },
   {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Engineer with Python",
+   "url": "https://jobs.lever.co/jobgether/ffe1f371-17e6-41c4-93c5-bb3fae689869"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Bilingual Removal Defense Attorney (English/Spanish)",
+   "url": "https://jobs.lever.co/jobgether/fe57f09b-51f2-453e-a561-659a9a76c105"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "GRC Specialist",
+   "url": "https://jobs.lever.co/jobgether/fdba5093-1b7b-4c87-8832-7250eae1bc1f"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Director, Product Marketing - Trust & Security",
+   "url": "https://jobs.lever.co/jobgether/fd725044-8d96-49ca-a3ff-6b1838b81940"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Lead Security Operations Engineer - Sr Dev Sec Ops Engineer II",
+   "url": "https://jobs.lever.co/jobgether/fc655271-6b99-405f-be6c-edcc83120aaf"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Cybersecurity Engineer",
+   "url": "https://jobs.lever.co/jobgether/fc57e6b5-b821-415e-976b-026a14992ec6"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Principal Cloud Engineer, GCP",
+   "url": "https://jobs.lever.co/jobgether/fac6a607-6a07-46f1-b2d3-8cda24c2e4c0"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Sr. Staff Security Engineer, Red Team",
+   "url": "https://jobs.lever.co/jobgether/fa6cd4c1-4e66-4525-a6d2-ba9b49ad359f"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Technical Support Manager",
+   "url": "https://jobs.lever.co/jobgether/fa5be623-b2f7-4dc0-99bb-7a5d597341f0"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Member of Technical Staff (Application Security Engineer)",
+   "url": "https://jobs.lever.co/jobgether/fa2814f5-dab8-419b-b301-74b33d3eda67"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Director, Site Reliability Engineering",
+   "url": "https://jobs.lever.co/jobgether/f9f924df-78d8-424c-adaa-784479660cfc"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Application Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/f743cb7d-e28c-43c6-b4f9-fdd4e5b1eaa6"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Site Reliability Engineer II",
+   "url": "https://jobs.lever.co/jobgether/f6a9088f-314c-4606-8004-98388032f2c3"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Mainframe Systems Engineer",
+   "url": "https://jobs.lever.co/jobgether/f69462cc-7ce8-4366-940f-65a18a723c62"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "DAE/SI Cyber Threat Analyst",
+   "url": "https://jobs.lever.co/jobgether/f5e4d9f6-775b-4e38-a370-b7f72ee6ec66"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior IT Infrastructure Project Manager – Active Directory / Windows Server Upgrade",
+   "url": "https://jobs.lever.co/jobgether/f54eb700-345d-4144-b578-65b991341363"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Information Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/f4b7ce92-b782-48d1-8433-694ca41582f3"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Customer Support Specialist, Freelance",
+   "url": "https://jobs.lever.co/jobgether/f430aef7-804c-4e21-927d-b753e9fdf1bf"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Customer Support Specialist, Freelance",
+   "url": "https://jobs.lever.co/jobgether/f189028d-a930-4e39-a26a-1c1a5034015d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/f16278d5-bd45-4a80-aea7-a5897c399a59"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/f1551212-12f4-4e86-a6dc-4b6bb7432594"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Director, Security & Alarm Marketing",
+   "url": "https://jobs.lever.co/jobgether/ed29eda4-6356-4b20-81bc-4a06833c7e89"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Customer Support & Automation Manager",
+   "url": "https://jobs.lever.co/jobgether/ecba394c-9598-45c1-a4b4-e778293a193f"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+   "url": "https://jobs.lever.co/jobgether/ec79dd2c-6f85-4b36-94b4-8dcafbf8b2b3"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Product Security Lead",
+   "url": "https://jobs.lever.co/jobgether/eaaaccae-b569-4e5f-a921-406180135214"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Head of Cyber Security",
+   "url": "https://jobs.lever.co/jobgether/ea4e93ec-1b0e-4080-8b69-ee27e21b9f06"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Technical Support Specialist",
+   "url": "https://jobs.lever.co/jobgether/e852336b-f0ed-4abe-8474-840ccdb81119"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Customer Support Specialist",
+   "url": "https://jobs.lever.co/jobgether/e7f0bc14-9188-4308-923f-9aa095b18be5"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior DevOps Engineer / SRE",
+   "url": "https://jobs.lever.co/jobgether/e6953a84-3f29-47a8-a2fa-68bf851658fd"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Founding Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/e5b17abc-6b1e-46c8-bba5-39bde6713d01"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer - AMRS Based Shift",
+   "url": "https://jobs.lever.co/jobgether/e4b950fa-c7fe-4037-9b46-d7068338bc44"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Fiber Network Technician",
+   "url": "https://jobs.lever.co/jobgether/e49a18c7-9534-4bd3-b6e0-1a390591998b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Expert Mainframe Systems Programmer – VSE",
+   "url": "https://jobs.lever.co/jobgether/e2b76541-b545-48c2-927d-de2e12491d2a"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Product Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/e0bf476c-f9fc-4a7f-9cba-c00c94edcc4d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Regional Director, PreSales Security Experts Named Enterprise & Mid-Market Sales Engineering",
+   "url": "https://jobs.lever.co/jobgether/df478aff-a884-48d4-a03b-53fd349fe4df"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/deb57f20-5324-48eb-90be-0387a3545e8d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Product Security Lead",
+   "url": "https://jobs.lever.co/jobgether/de77c5cb-31bc-4205-83e1-98a43246b804"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Staff Software Developer (IAM)",
+   "url": "https://jobs.lever.co/jobgether/dd3cf566-8fbe-4fa9-90d6-385e60fb53bb"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Incident Response Forensics Analyst",
+   "url": "https://jobs.lever.co/jobgether/dc5926fa-f7b5-40b5-9351-9f4b76a2b7e7"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network System Administrator",
+   "url": "https://jobs.lever.co/jobgether/dc28bc9e-1e88-483e-b85e-17962f84f066"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Technical Consultant - Enterprise Networking",
+   "url": "https://jobs.lever.co/jobgether/dbe6c634-056b-41dd-88ad-fa49df3f4293"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "E-commerce Support Rep",
+   "url": "https://jobs.lever.co/jobgether/dae8bbaf-0dfc-47a5-9552-d73889cf0017"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "IAM Senior Engineer Public Key Infrastructure (PKI)",
+   "url": "https://jobs.lever.co/jobgether/dae39bae-afeb-4890-8a8d-52fec4464b1b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior IT Infrastructure Project Manager – Active Directory / Windows Server Upgrade",
+   "url": "https://jobs.lever.co/jobgether/d6bce5cf-33ab-42c2-ad3a-567f2bc72309"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/d56430b6-42f3-42a3-82de-3a6ee27bc89b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Engineer with Python",
+   "url": "https://jobs.lever.co/jobgether/d0b8eeb3-7ad4-4686-bd10-9c382038dfb4"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Information System Security Officer (ISSO)",
+   "url": "https://jobs.lever.co/jobgether/cf0dba6d-06c9-4041-9fea-36e5592d009d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Member Support Specialist",
+   "url": "https://jobs.lever.co/jobgether/ce0de0ca-4b99-4e08-9c84-dca2ba64e7f9"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Security Analyst",
+   "url": "https://jobs.lever.co/jobgether/ccb3f2d1-9e84-4269-af0f-c9632834afd1"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Customer Support Specialist, Freelance",
+   "url": "https://jobs.lever.co/jobgether/cb1b6fce-3f52-42ef-85e4-570fceea11d8"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Director, IT Operations",
+   "url": "https://jobs.lever.co/jobgether/caed1dc4-5ac5-4e22-83f1-f05f98c11110"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+   "url": "https://jobs.lever.co/jobgether/c8153725-73f6-4630-919a-98a560de7b9e"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Product Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/c7bbc5bf-a18d-4417-b402-c01dcad14adc"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior IT Project Manager – Cloud & Infrastructure Operations",
+   "url": "https://jobs.lever.co/jobgether/c7539fbb-1350-4336-8524-9cf5bcc882af"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Incident Response Forensics Analyst",
+   "url": "https://jobs.lever.co/jobgether/c6b8d7b8-2c8e-4600-8cc3-e9ecd50155ed"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Level 2 & 3 Support Analyst",
+   "url": "https://jobs.lever.co/jobgether/c655a6cd-ebb9-4083-bd9a-048ccded0dde"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Staff FinOps Engineer, Infrastructure & AI",
+   "url": "https://jobs.lever.co/jobgether/c62db7ba-8e7a-4030-8c2e-da7dfdf90168"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/c6129693-9fb4-4d1c-980f-d8403266d845"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Client Support Specialist III",
+   "url": "https://jobs.lever.co/jobgether/c59173f5-0bc6-4f77-8781-5828ffa8dce0"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Engineer with Python",
+   "url": "https://jobs.lever.co/jobgether/c486f452-0de8-4fe0-a47d-f3c5f4f14b64"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "C/Linux Programmer Analyst",
+   "url": "https://jobs.lever.co/jobgether/c32a9e4c-e4f6-44b0-bc32-c2d7fbe2cdb7"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Business Application Specialist (Customer Success & Support)",
+   "url": "https://jobs.lever.co/jobgether/c322ee40-4712-471a-a124-ad8df8d3029b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Infrastructure Partnership Delivery Lead",
+   "url": "https://jobs.lever.co/jobgether/c2415416-5109-493f-97be-f3383cccd4ec"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Product Manager - Managed Security Services (Onboarding)",
+   "url": "https://jobs.lever.co/jobgether/bdea9afd-4c6c-4130-827a-eb77f0410329"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/bc7ce88c-5182-401b-ac28-ab08e4e9ad5d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior IT Infrastructure Project Manager – Active Directory / Windows Server Upgrade",
+   "url": "https://jobs.lever.co/jobgether/bc3f96a5-fa6f-4f2e-82aa-48b551ba0294"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Content & Customer Marketing Specialist in Cybersecurity",
+   "url": "https://jobs.lever.co/jobgether/bbeb70e9-ff11-4b7c-bc13-aa8911c83f8f"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Product Manager, IT Device Identification and Support",
+   "url": "https://jobs.lever.co/jobgether/ba098943-1a5c-4bcc-8e19-7538f8be871c"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Associate OT Security Analyst",
+   "url": "https://jobs.lever.co/jobgether/b7331f4c-878e-4f8c-ba5d-56b1c965d2da"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Staff Application Security Engineer, AI Security",
+   "url": "https://jobs.lever.co/jobgether/b59045f5-1fe3-4dc1-8550-efa48bf61b4f"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/b3111c3f-3949-4429-8abf-d476c51d1216"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Microsoft Security Sales Representative (Bilingual)",
+   "url": "https://jobs.lever.co/jobgether/b2249c8e-f973-4245-91d2-e9dfdff637c5"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/af33ba30-d41c-4d4b-943b-5a3b68e075ac"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer - AMRS Based Shift",
+   "url": "https://jobs.lever.co/jobgether/af09c60e-cfb0-49c9-a41f-e00ff5a73772"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Service Specialist, MPS Business Support",
+   "url": "https://jobs.lever.co/jobgether/aedec13c-c907-4b5f-b913-be5b13290a7c"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "WordPress and WooCommerce Technical Support Virtual Assistant",
+   "url": "https://jobs.lever.co/jobgether/ad210bfe-639d-4f6c-8336-4247de96bb42"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/ad087a58-c728-4375-8b17-0f5115e08f8b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Platform Engineer (SRE)",
+   "url": "https://jobs.lever.co/jobgether/aab850eb-0980-48ae-a990-a5618eef8d82"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Associate OT Security Analyst",
+   "url": "https://jobs.lever.co/jobgether/a91336d7-186f-43d4-bf03-77a2467a1bb1"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Customer Support Specialist, Freelance",
+   "url": "https://jobs.lever.co/jobgether/a818a089-3e44-4ee1-9881-1b4fb505ea63"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/a7813a65-ee23-4e43-a0e3-0023710d0e95"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Engineer with Python",
+   "url": "https://jobs.lever.co/jobgether/a3a613f4-68a3-4d64-82d5-ccd04f29b0a2"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Product Support Representative - DBX Agent Cloud",
+   "url": "https://jobs.lever.co/jobgether/a39f567b-ef60-48a1-97e7-8032159aead4"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Technical Support Engineer, Identity Security",
+   "url": "https://jobs.lever.co/jobgether/a377bb12-f720-4c57-9e99-46a08e1d9689"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Staff Security Engineer - Cloud & Security Operations",
+   "url": "https://jobs.lever.co/jobgether/a309f112-8e41-4ac7-8c14-807706abb42e"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Internal IT Support Engineer II",
+   "url": "https://jobs.lever.co/jobgether/a2b2b3b1-f3da-487f-987a-6f93655803e5"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Founding Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/a1fcdf2e-15aa-4882-a3e9-9b44dd627a94"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/a18853c1-0575-4b3e-b7b0-7fe865ee0fbb"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Lead, Azure Cloud Engineer",
+   "url": "https://jobs.lever.co/jobgether/a0903207-649c-4f11-b54d-ff5ec270b4f3"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "DevSecOps / Python Engineer",
+   "url": "https://jobs.lever.co/jobgether/a06ae630-c974-41d2-ac96-ffed0c15f002"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Director, Incident Management",
+   "url": "https://jobs.lever.co/jobgether/9e296fbb-0820-4c4f-9b92-ca484490b22e"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Cyber Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/9d9a9c8d-6aae-4f60-9c41-f1e577a4a324"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network and Systems Team Lead",
+   "url": "https://jobs.lever.co/jobgether/9bb66841-2cd7-49e3-ac33-b5fe9d9b7ba8"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Customer Support Specialist, Freelance",
+   "url": "https://jobs.lever.co/jobgether/9ba55787-1365-428f-8b94-fd4de90aa2db"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/9aaab737-84f1-46da-aff4-636de4a32618"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/99c315fb-8ce3-476b-9fe0-832ad316ce61"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/98e98a6e-8379-419c-8c6b-6c7f0c162fbc"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Staff FinOps Engineer, Infrastructure & AI",
+   "url": "https://jobs.lever.co/jobgether/9842e9a4-5585-489d-bdae-46781e18e640"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Manager Information Security Engineering",
+   "url": "https://jobs.lever.co/jobgether/96c66d92-a8b1-4ebd-9618-987d1415cd9f"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Security Engineer I - CIAM",
+   "url": "https://jobs.lever.co/jobgether/9435b481-8a3f-407d-9011-15cd86f57e40"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Manager, Threat Intelligence Enablement",
+   "url": "https://jobs.lever.co/jobgether/8ff1b078-ec98-4db2-84bc-ef5a1840fa3b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/8e767cb7-2ef4-46ee-987b-ea0b8bebf0f5"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "IT Security Analyst – GRC",
+   "url": "https://jobs.lever.co/jobgether/8e6ef52d-7fc8-4c1c-9e42-23555b61f701"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Identity and Access Management (IAM) Engineer (GOV) - Tempus",
+   "url": "https://jobs.lever.co/jobgether/8df51269-c105-41d8-89e8-3bf3b9cd19f8"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Engineer - Cyber Security",
+   "url": "https://jobs.lever.co/jobgether/8dc6a0c9-6c81-4043-88bf-7b56c3553cfa"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Sr. Staff Technical Program Manager, Infrastructure",
+   "url": "https://jobs.lever.co/jobgether/8d12dc04-5a37-4d0a-9c1b-ded92ed49f9c"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Head of Customer Support",
+   "url": "https://jobs.lever.co/jobgether/88f9af9d-9fb4-4012-aaa2-1c78aa4a09e5"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Player Support Agent (Korean)",
+   "url": "https://jobs.lever.co/jobgether/879d0b51-26da-46db-ab16-941636d8cd14"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Creator Support Associate",
+   "url": "https://jobs.lever.co/jobgether/81aa6e18-642d-40ad-a8d2-2ce20e3541e9"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Cybersecurity Analyst – TPRM - Contract Security Review",
+   "url": "https://jobs.lever.co/jobgether/7ff507b3-fe4e-4433-8dfe-13a4938fabdb"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Staff Security Engineer, AI Software Security Tooling",
+   "url": "https://jobs.lever.co/jobgether/7eeb3e94-cdb7-436b-a473-9faf6bf884ae"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+   "url": "https://jobs.lever.co/jobgether/7eeb2461-80ca-4988-ae44-721417a52ad1"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Founding Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/7ec09de1-435c-41cf-9451-05efea5d1204"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Customer Support Specialist (SaaS + Event Marketplace Platform)",
+   "url": "https://jobs.lever.co/jobgether/7eb313e9-5c02-4a97-af37-482fd2d92053"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Lead AI Ops Engineer - Infrastructure",
+   "url": "https://jobs.lever.co/jobgether/7e414e47-6c91-4dc8-942b-ebcdbae2a0d1"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Supervisor, Access and Patient Support",
+   "url": "https://jobs.lever.co/jobgether/7e24b5b4-31be-4fc0-b536-fdc716059899"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operations Center",
+   "url": "https://jobs.lever.co/jobgether/7dc44449-ec30-469f-97f7-54f9601a7180"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Engineer with Python",
+   "url": "https://jobs.lever.co/jobgether/7cf1edf5-5a58-4be8-a3d7-760b8ef57d78"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/7cb7ef34-74f5-49e9-8f92-bb8655d1c977"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Power Apps Systems Administrator / Engineer IV",
+   "url": "https://jobs.lever.co/jobgether/7c555e76-6add-40e6-aa11-3eaa0a9c93cc"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Governance, Risk, and Compliance (GRC) Lead",
+   "url": "https://jobs.lever.co/jobgether/7c36e413-882c-476c-82a3-7f09d7d012e6"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/7bfcad0b-5a9e-4a14-b469-720a54d9d2af"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Director, Security & Alarm Marketing",
+   "url": "https://jobs.lever.co/jobgether/78b920fe-af03-4b41-ae2d-e38dd0f965bc"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior IT Infrastructure Project Manager – Active Directory / Windows Server Upgrade",
+   "url": "https://jobs.lever.co/jobgether/7856cf6b-c101-4e38-9e8c-bc02d6f67464"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Specialist, Cloud Engineer",
+   "url": "https://jobs.lever.co/jobgether/75f9fd75-a664-4c66-883f-d301accb18fa"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "IAM Governance Specialist",
+   "url": "https://jobs.lever.co/jobgether/747614d0-3b94-409f-8cb7-31343533c38b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Staff Security Operations Engineer, Detection & Response",
+   "url": "https://jobs.lever.co/jobgether/730f44b8-f06c-46b6-8456-a85034d86286"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+   "url": "https://jobs.lever.co/jobgether/70490b7b-92db-45a1-ac4e-3f82e11969c9"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Cybersecurity GRC Risk Analyst",
+   "url": "https://jobs.lever.co/jobgether/703e305f-81fb-48d6-aa60-0181c59a4bc5"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Staff Software Developer (IAM)",
+   "url": "https://jobs.lever.co/jobgether/6fce7a10-b7a8-4778-a2b5-6152841355b5"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Director of Information Security",
+   "url": "https://jobs.lever.co/jobgether/6f09bf03-3ce1-44d4-b6cb-25c705681e65"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "RESL Support Lead- Mandarin/Cantonese- Markham/Richmond Hill",
+   "url": "https://jobs.lever.co/jobgether/6edf2b45-a3d4-4b1f-8d1a-660e81ecda9b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Engineer with Python",
+   "url": "https://jobs.lever.co/jobgether/6ed176cf-b92e-4fd1-9660-7a601399ebec"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "HR Systems Administrator, Hourly & Warehouse Operations",
+   "url": "https://jobs.lever.co/jobgether/6d7d1921-ac66-4fdd-bae7-574219cfcb51"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+   "url": "https://jobs.lever.co/jobgether/6b7a168e-83f0-4f50-afdd-2c43ad90e434"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Endpoint Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/6b66497a-2ecb-4d52-ada5-e2a1781a4fe9"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior IT Infrastructure Project Manager – Active Directory / Windows Server Upgrade",
+   "url": "https://jobs.lever.co/jobgether/6b620754-406a-48ee-882d-a7c9329290cf"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Automation & DevOps Engineer",
+   "url": "https://jobs.lever.co/jobgether/6763672a-9128-45e9-8a67-ea909e6e33c3"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Network Infrastructure Engineer",
+   "url": "https://jobs.lever.co/jobgether/6556fec5-974d-4ab4-83bb-395ff1ffeece"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Platform Professional Services Senior Consultant - NGSIEM",
+   "url": "https://jobs.lever.co/jobgether/6365c474-0502-4ff3-93e1-3904c31ce778"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Client Support & Implementation Manager",
+   "url": "https://jobs.lever.co/jobgether/631ba00e-70e1-4be1-a8ad-6a9e7e312c8f"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Threat Intelligence Analyst",
+   "url": "https://jobs.lever.co/jobgether/60b00721-01e2-41a2-92b6-b8da6b9cfd96"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "DevSecOps Engineer",
+   "url": "https://jobs.lever.co/jobgether/5efb5d41-54e9-4372-88e1-65565c2b3300"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Technical Customer Support Team Lead",
+   "url": "https://jobs.lever.co/jobgether/5b87a4a5-161f-4673-a19b-5dc6345fb25e"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "VP, Head of Security",
+   "url": "https://jobs.lever.co/jobgether/5abea869-52ac-4396-a875-47049e53007b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Information Security Manager (m/f/x)",
+   "url": "https://jobs.lever.co/jobgether/59f1201a-85a8-4291-a592-0f5958b112ce"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior/Staff Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/58c40b8c-0c17-4dda-a5f5-c7a8c12225dc"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Director, Business Development - Patient Support Services",
+   "url": "https://jobs.lever.co/jobgether/58516876-9ac6-46ea-b2d5-e48712fbf24b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Soc Team Leader",
+   "url": "https://jobs.lever.co/jobgether/57a07468-660f-45e2-b747-8e5dbb79fc39"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Technical Support Analyst",
+   "url": "https://jobs.lever.co/jobgether/53e3ad2b-7b9e-4013-a934-345f5a1a49e0"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Production Support Engineer – Enterprise Cryptography Platforms",
+   "url": "https://jobs.lever.co/jobgether/53e02250-4bba-462d-80d9-6adbc68115a2"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Principal Site Reliability Engineer",
+   "url": "https://jobs.lever.co/jobgether/52255678-5bad-4e21-b15e-eed54f67ab89"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Provider Network Operations Professional",
+   "url": "https://jobs.lever.co/jobgether/4c395c3c-4b89-471e-a377-b3218ccd735a"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior IT Infrastructure Project Manager – Active Directory / Windows Server Upgrade",
+   "url": "https://jobs.lever.co/jobgether/4a56a9d7-c95c-47bc-8313-bc6166a81d0e"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Security Program Team Lead",
+   "url": "https://jobs.lever.co/jobgether/4a40c78e-a634-4936-9e44-e224eb7953b3"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Incident Response Analyst – DFIR Team Lead",
+   "url": "https://jobs.lever.co/jobgether/47453984-1862-40e7-a36f-d5a87c03fa08"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Networking Software Engineer",
+   "url": "https://jobs.lever.co/jobgether/47152cf9-32f3-44f5-884a-d751f3bc1079"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Cloud & Infrastructure Architect",
+   "url": "https://jobs.lever.co/jobgether/463c8305-72e4-44d0-8b12-aef3ca51c8c4"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "CrowdStrike Next-Gen SIEM Associate Consultant",
+   "url": "https://jobs.lever.co/jobgether/43584cd1-33cf-4161-95a6-505de09ab607"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Privacy Analyst, AI Support",
+   "url": "https://jobs.lever.co/jobgether/42ecaff0-8715-4a55-89de-577e638dfbbe"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/422ac07e-6e68-4213-aaf8-49a51ea40f4f"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/40f068a1-293b-466f-b68e-fec8a150008a"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Business Support Executive",
+   "url": "https://jobs.lever.co/jobgether/3e936f10-6f6c-4c09-883a-f93fead6bcca"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "L3 Senior System Administrator (Infrastructure & Security Operations)",
+   "url": "https://jobs.lever.co/jobgether/3e6932b7-27ed-4c60-a380-63726b0c40d3"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Analyste associé(e) du soutien aux operations/ Associate Operations Support Analyst",
+   "url": "https://jobs.lever.co/jobgether/3899d51e-7a25-4408-b74a-8e43eb902cd3"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Information System Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/35d0b53c-fdcb-4847-9167-5bf15bfc79b3"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Cyber Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/339e83dc-df6b-4294-9488-f6ee15ff11bf"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Incident Response Engagement Manager (all genders)",
+   "url": "https://jobs.lever.co/jobgether/3343430e-2985-41b2-8593-c8f84c7e4778"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Manager, IAM Program",
+   "url": "https://jobs.lever.co/jobgether/3302bd84-52b5-4f00-b95d-e184228988cb"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Product Manager - Managed Security Services (Onboarding)",
+   "url": "https://jobs.lever.co/jobgether/32f50a51-0b37-419d-a25d-575ebbdc60cb"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Sr. Network Engineer",
+   "url": "https://jobs.lever.co/jobgether/32b008c6-9818-42fe-8411-fb5053c7df75"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Staff IAM Engineer",
+   "url": "https://jobs.lever.co/jobgether/31ef066e-94ac-448b-b7c3-37ba624fa388"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Lead Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/31260f64-98ef-4d0a-8385-bbd2345694d9"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Technical Customer Support Specialist (Tier 2)",
+   "url": "https://jobs.lever.co/jobgether/30e029e2-d478-406b-90f6-99bde9c7040a"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/2cb55558-148b-4ea4-9b94-7bef66c8c62a"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Legal Assistant | Legal & Litigation Support Specialist",
+   "url": "https://jobs.lever.co/jobgether/2c60ccbb-f059-42e1-8c4a-c13bbb74e3b9"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "System Administrator",
+   "url": "https://jobs.lever.co/jobgether/2adb77dd-6193-4297-aa4c-f9f42079ee21"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Engineer with Python",
+   "url": "https://jobs.lever.co/jobgether/2795d961-0f40-40bc-a639-4a3e07176609"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Application Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/24cbe852-ce1c-4eff-a7d0-8870a5b55c83"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Support Account Manager",
+   "url": "https://jobs.lever.co/jobgether/24b1c341-a504-4899-a5b6-c250ff0e63af"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/249247ef-6868-4ae6-953a-74b03706a625"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Chief Information Security Officer (CISO)",
+   "url": "https://jobs.lever.co/jobgether/235dc331-8dd3-4093-997e-a13d08aac85b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Engineer",
+   "url": "https://jobs.lever.co/jobgether/220be6d1-6d2a-4e3d-9f6b-a961dc7545b9"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Administrative Coordinator, Network Services",
+   "url": "https://jobs.lever.co/jobgether/21fe28b0-f903-40de-8972-c4d15a46caad"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Offensive Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/206f9b09-0e24-483b-9be9-6e3c9eb4ea9b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Sr. Manager Network Operations",
+   "url": "https://jobs.lever.co/jobgether/205c568b-c8d9-4a0d-b714-c0e6c4682c3a"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+   "url": "https://jobs.lever.co/jobgether/1fd0bb70-c1ab-4fa3-a2a1-6e6b2d716085"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/1d98f61a-a685-4069-8dad-53d441d7fe26"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Support Technician V",
+   "url": "https://jobs.lever.co/jobgether/1a5925d7-5b4f-4a9d-a130-5a42cc170158"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Cybersecurity Analyst II - (TPRM) Incident Response & CTEM",
+   "url": "https://jobs.lever.co/jobgether/19dd431a-a642-4c02-9525-ffdebcc8713d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Lead Cloud Infrastructure Architect",
+   "url": "https://jobs.lever.co/jobgether/18eaf030-43a3-4038-bb58-a37a41b302b1"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/18d386a4-779a-49ff-bd84-5ba067eb28f8"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Platform Professional Services Consultant - NG SIEM",
+   "url": "https://jobs.lever.co/jobgether/16eb8e27-fc60-429d-9b24-07892cfe5849"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Principal, Security Architect",
+   "url": "https://jobs.lever.co/jobgether/1569f028-d754-4791-8bca-d0a1de6b6823"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Engineering Manager - Cloud & Infrastructure",
+   "url": "https://jobs.lever.co/jobgether/150572a0-01dd-4dbb-88b6-0d99bc453b31"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Application Support Analyst II",
+   "url": "https://jobs.lever.co/jobgether/1422cd70-df83-4cc4-9300-689ad8a82294"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Network Operation Engineer",
+   "url": "https://jobs.lever.co/jobgether/12e398ba-396b-4f71-971f-778add1cbe4c"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Security Architect Senior Consultant",
+   "url": "https://jobs.lever.co/jobgether/12a55d73-46a7-493c-8375-5bebc0898c83"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Security Design Consultant",
+   "url": "https://jobs.lever.co/jobgether/0db3c58d-b26e-4978-840b-05410832fa9e"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior IT Infrastructure Project Manager – Active Directory / Windows Server Upgrade",
+   "url": "https://jobs.lever.co/jobgether/0d6459de-17dc-4296-8b7b-dec9514dc9a6"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "IT Support Analyst",
+   "url": "https://jobs.lever.co/jobgether/0b36b609-0c41-4124-b41c-a0fcf3144749"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "IT & Security Lead",
+   "url": "https://jobs.lever.co/jobgether/0a563e72-8196-462f-bf01-3140dfe0520b"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Founding Security Engineer",
+   "url": "https://jobs.lever.co/jobgether/09c10542-9a00-4509-9c1e-088dce98b0cf"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+   "url": "https://jobs.lever.co/jobgether/05324705-b14e-4d72-b919-9e91aa8d240d"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Azure Cloud Engineer",
+   "url": "https://jobs.lever.co/jobgether/03e74f6d-4d83-4a53-81e2-2f2902f63ab0"
+  },
+  {
+   "board": "lever/jobgether",
+   "first_seen": "2026-12-17",
+   "title": "Associate Technical Support l",
+   "url": "https://jobs.lever.co/jobgether/03d395f6-1d5f-4859-a342-3e9022fc9717"
+  },
+  {
+   "board": "lever/despegar",
    "first_seen": "2026-12-17",
    "title": "GRC Manager",
    "url": "https://jobs.lever.co/despegar/a2104341-07b5-41e8-9753-91ed66406016"
   },
   {
+   "board": "lever/despegar",
    "first_seen": "2026-12-17",
    "title": "Technician II - Support",
    "url": "https://jobs.lever.co/despegar/8e14db41-bce7-47e4-8615-e4f81d5ace6d"
   },
   {
+   "board": "lever/coins",
    "first_seen": "2026-12-17",
    "title": "General Opportunity – Join Coins.ph Talent Network",
    "url": "https://jobs.lever.co/coins/de3da238-92b4-4d4c-8274-d093b44dd1f3"
   },
   {
+   "board": "lever/coins",
    "first_seen": "2026-12-17",
    "title": "AI Security Engineer (Offensive & Defensive)",
    "url": "https://jobs.lever.co/coins/d1ae5824-741f-4e97-a1bd-86ada42eea66"
   },
   {
+   "board": "lever/coins",
    "first_seen": "2026-12-17",
    "title": "SOC Analyst",
    "url": "https://jobs.lever.co/coins/c18fb9ba-06aa-41ff-8173-716078a223b4"
   },
   {
+   "board": "lever/coins",
    "first_seen": "2026-12-17",
    "title": "Security Engineer",
    "url": "https://jobs.lever.co/coins/99f3bd62-c02c-46d8-9c09-daaa495073f8"
   },
   {
+   "board": "lever/coins",
    "first_seen": "2026-12-17",
    "title": "Cloud Security Engineer",
    "url": "https://jobs.lever.co/coins/89561243-f095-4264-a1f4-71484727f3fd"
   },
   {
+   "board": "lever/coins",
    "first_seen": "2026-12-17",
    "title": "Security Operations Manager",
    "url": "https://jobs.lever.co/coins/3b776b36-2184-4cd8-a7b4-fa7d61cba7cf"
   },
   {
+   "board": "lever/coins",
    "first_seen": "2026-12-17",
    "title": "Security Assurance Analyst",
    "url": "https://jobs.lever.co/coins/0fb85e73-f6a9-4abd-a2ee-f385f679302c"
   },
   {
+   "board": "lever/certik",
    "first_seen": "2026-12-17",
    "title": "IT Operations Specialist",
    "url": "https://jobs.lever.co/certik/5191720e-c026-4f53-b58a-094e0ec049f6"
   },
   {
+   "board": "ashby/vanta",
    "first_seen": "2026-12-17",
    "title": "GRC Pre-Sales Consultant / Solutions Engineer – EMEA",
    "url": "https://jobs.ashbyhq.com/vanta/d38e7474-2b44-415c-824a-3debb757c9af"
   },
   {
+   "board": "ashby/vanta",
    "first_seen": "2026-12-17",
    "title": "GRC Pre-Sales Consultant / Solutions Engineer – EMEA",
    "url": "https://jobs.ashbyhq.com/vanta/70a8c96d-ab5d-4e3e-9ff3-7f45a3147be4"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Staff Infrastructure Engineer",
    "url": "https://jobs.ashbyhq.com/trm-labs/f7a0d7fa-3b51-4bf6-9b3b-dc6a10879123"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
    "url": "https://jobs.ashbyhq.com/trm-labs/f5e7509e-ac58-43c9-a65d-54be4d9e44ad"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Senior / Staff Threat Intelligence Analyst, Hacks",
    "url": "https://jobs.ashbyhq.com/trm-labs/db211fc3-b7d2-4834-a696-99b03baf9ad1"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Business Development Executive, US Defense",
    "url": "https://jobs.ashbyhq.com/trm-labs/cb29f0f0-cd09-4c0a-a33d-8de3670a663d"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Strategic Finance Lead, R&D and AI Infrastructure",
    "url": "https://jobs.ashbyhq.com/trm-labs/c887dc78-8009-47a6-809c-3e75148a70b6"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Threat Intelligence Analyst, All Source",
    "url": "https://jobs.ashbyhq.com/trm-labs/b7601354-1524-4f27-b167-b29528a8f27e"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Senior Product Security Engineer - AppSec",
    "url": "https://jobs.ashbyhq.com/trm-labs/9baef3fe-045c-4ba0-ba17-05257111505c"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Threat Intelligence Analyst, Money Laundering Networks",
    "url": "https://jobs.ashbyhq.com/trm-labs/7d323d8a-c53e-449c-ad0d-b727854e84ac"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Account Director, Defense",
    "url": "https://jobs.ashbyhq.com/trm-labs/52117eb8-a8c0-45d5-ad74-fe31a347a15b"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Account Director, National Security",
    "url": "https://jobs.ashbyhq.com/trm-labs/35c47911-2fdf-4c36-b5bd-5c037195017c"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Senior Software Engineer, Data Infrastructure (RDBMS)",
    "url": "https://jobs.ashbyhq.com/trm-labs/33af3036-a865-44cd-a609-76f91d3c203d"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Senior / Staff Threat Intelligence Engagement Lead (Critical Infrastructure)",
    "url": "https://jobs.ashbyhq.com/trm-labs/27e3cc81-2162-426c-81d2-b5184c4f6bca"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Senior Infrastructure Engineer",
    "url": "https://jobs.ashbyhq.com/trm-labs/223d83e0-50d4-4d96-b9d9-dd0dbf4cc3b0"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "GRC Engineer",
    "url": "https://jobs.ashbyhq.com/trm-labs/16fba123-ff74-4fd0-b01d-2db1aa451fb7"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Senior Product Security Engineer - Cloud",
    "url": "https://jobs.ashbyhq.com/trm-labs/1167ee73-5d20-40c0-9f0d-cdf6f1e8988f"
   },
   {
+   "board": "ashby/trm-labs",
    "first_seen": "2026-12-17",
    "title": "Enterprise Security Engineer",
    "url": "https://jobs.ashbyhq.com/trm-labs/0ffc845c-4194-4c86-a175-1d49e20aa29d"
   },
   {
+   "board": "ashby/tessera-labs",
    "first_seen": "2026-12-17",
    "title": "IT Support Specialist",
    "url": "https://jobs.ashbyhq.com/tessera-labs/ec359189-bc24-4abd-8a59-fe22db8f3746"
   },
   {
+   "board": "ashby/skiffra",
    "first_seen": "2026-12-17",
    "title": "Analyste SOC / SOC Analyst",
    "url": "https://jobs.ashbyhq.com/skiffra/f8fe2b1e-9b15-4d13-859b-ebc31c287170"
   },
   {
+   "board": "ashby/semperis",
    "first_seen": "2026-12-17",
    "title": "Product Support Engineer",
    "url": "https://jobs.ashbyhq.com/semperis/ab374b87-8b60-4ede-a6b6-13c6289acab4"
   },
   {
+   "board": "ashby/semperis",
    "first_seen": "2026-12-17",
    "title": "Director, Security Operations",
    "url": "https://jobs.ashbyhq.com/semperis/3491def1-f0a7-4e51-83e1-8501602738e2"
   },
   {
+   "board": "ashby/sardine",
    "first_seen": "2026-12-17",
    "title": "Application Security Engineer",
    "url": "https://jobs.ashbyhq.com/sardine/e4e52261-16bf-4285-aced-636fa7f6c28d"
   },
   {
+   "board": "ashby/sardine",
    "first_seen": "2026-12-17",
    "title": "Support Engineer Europe",
    "url": "https://jobs.ashbyhq.com/sardine/cd94c5a4-6ad8-469a-b4cd-6ac5368800bd"
   },
   {
+   "board": "ashby/sardine",
    "first_seen": "2026-12-17",
    "title": "Support Engineering Manager",
    "url": "https://jobs.ashbyhq.com/sardine/b9119961-806c-40d9-a38f-b9df69ecf684"
   },
   {
+   "board": "ashby/sardine",
    "first_seen": "2026-12-17",
    "title": "Support Engineer",
    "url": "https://jobs.ashbyhq.com/sardine/9755bee1-3e57-4de0-905d-c6f2c144ca57"
   },
   {
+   "board": "ashby/sardine",
    "first_seen": "2026-12-17",
    "title": "Support Engineer",
    "url": "https://jobs.ashbyhq.com/sardine/6f2e7d74-5e18-4c5d-acac-0735ccb8e0be"
   },
   {
+   "board": "ashby/reap",
    "first_seen": "2026-12-17",
    "title": "Head of Security, APAC",
    "url": "https://jobs.ashbyhq.com/reap/95532750-c381-4a7b-8878-8c05757ef4d5"
   },
   {
+   "board": "ashby/pragmatike",
    "first_seen": "2026-12-17",
    "title": "AI Infrastructure Hardware Engineer",
    "url": "https://jobs.ashbyhq.com/pragmatike/e33ac146-4a12-453f-a882-1a77e1348cf8"
   },
   {
+   "board": "ashby/pragmatike",
    "first_seen": "2026-12-17",
    "title": "Security Operation Analyst (Cyber Defense Operation)",
    "url": "https://jobs.ashbyhq.com/pragmatike/c4277b0d-9744-47b9-88e8-9d355ee70254"
   },
   {
+   "board": "ashby/pragmatike",
    "first_seen": "2026-12-17",
    "title": "AI Infrastructure Hardware Engineer",
    "url": "https://jobs.ashbyhq.com/pragmatike/b9cb193e-f300-4c42-8d1d-67479258a156"
   },
   {
+   "board": "ashby/pragmatike",
    "first_seen": "2026-12-17",
    "title": "Golang Engineer (Cloud/AI Infra)",
    "url": "https://jobs.ashbyhq.com/pragmatike/0de6029f-c892-40ba-a4a7-20ab9a5867d5"
   },
   {
+   "board": "ashby/pragmatike",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (MAAS)",
    "url": "https://jobs.ashbyhq.com/pragmatike/09ec06b3-d681-49f3-8662-177bc0af9370"
   },
   {
+   "board": "ashby/paymentology",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer",
    "url": "https://jobs.ashbyhq.com/paymentology/ce7089c4-d8f6-4263-88e1-c3c028032fb9"
   },
   {
+   "board": "ashby/paymentology",
    "first_seen": "2026-12-17",
    "title": "Staff Site Reliability Engineer",
    "url": "https://jobs.ashbyhq.com/paymentology/99235a89-db06-456d-84f9-015c42272d0a"
   },
   {
+   "board": "ashby/nubank",
    "first_seen": "2026-12-17",
    "title": "Senior Staff TPM - Core Infrastructure & Platform Evolution",
    "url": "https://jobs.ashbyhq.com/nubank/a72c2f51-65f4-404d-883a-8c91ede13880"
   },
   {
+   "board": "ashby/motorway",
    "first_seen": "2026-12-17",
    "title": "Senior Platform Security Engineer",
    "url": "https://jobs.ashbyhq.com/motorway/ce7f6d75-2c14-46a3-92fb-8afe4265c3f0"
   },
   {
+   "board": "ashby/motorway",
    "first_seen": "2026-12-17",
    "title": "Seller Support Specialist",
    "url": "https://jobs.ashbyhq.com/motorway/b02c0948-ad8e-4740-918b-18f1c31565ab"
   },
   {
+   "board": "ashby/motorway",
    "first_seen": "2026-12-17",
    "title": "SOC Analyst",
    "url": "https://jobs.ashbyhq.com/motorway/473d7990-74ab-4d50-8551-0debfc92d1a5"
   },
   {
+   "board": "ashby/manychat",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer",
    "url": "https://jobs.ashbyhq.com/manychat/fb08038b-03cc-4fe0-889b-76509f5cd4f6"
   },
   {
+   "board": "ashby/manychat",
    "first_seen": "2026-12-17",
    "title": "GRC Specialist",
    "url": "https://jobs.ashbyhq.com/manychat/f6c858ab-b5e1-4221-90c8-994851a82faf"
   },
   {
+   "board": "ashby/manychat",
    "first_seen": "2026-12-17",
    "title": "GRC Specialist",
    "url": "https://jobs.ashbyhq.com/manychat/994f6465-f909-4284-9799-90747a13598e"
   },
   {
+   "board": "ashby/manychat",
    "first_seen": "2026-12-17",
    "title": "Security Operations Analyst",
    "url": "https://jobs.ashbyhq.com/manychat/7be2ef69-4c1b-4f1e-83e6-9b26d462e19d"
   },
   {
+   "board": "ashby/manychat",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer",
    "url": "https://jobs.ashbyhq.com/manychat/49b34a93-704d-4578-aec7-2e46a491e325"
   },
   {
+   "board": "ashby/litellm",
    "first_seen": "2026-12-17",
    "title": "Security Operations / Detection + Response Engineer",
    "url": "https://jobs.ashbyhq.com/litellm/d1adbb67-7b1f-4daf-9863-d1c72069ba47"
   },
   {
+   "board": "ashby/litellm",
    "first_seen": "2026-12-17",
    "title": "Security Engineer",
    "url": "https://jobs.ashbyhq.com/litellm/93705fde-0daa-49ce-94be-4551d3ac662d"
   },
   {
+   "board": "ashby/litellm",
    "first_seen": "2026-12-17",
    "title": "Head of CS and Support",
    "url": "https://jobs.ashbyhq.com/litellm/4333fd43-9715-4f78-bd2e-3349c708c5a6"
   },
   {
+   "board": "ashby/litellm",
    "first_seen": "2026-12-17",
    "title": "Senior Support Engineer, EMEA and APAC",
    "url": "https://jobs.ashbyhq.com/litellm/41941f09-c92e-4305-9c2e-afcd660cdedf"
   },
   {
+   "board": "ashby/horizon3ai",
    "first_seen": "2026-12-17",
    "title": "Director, Product Marketing, Precision Defense",
    "url": "https://jobs.ashbyhq.com/horizon3ai/e0086040-f36f-4cbe-9f16-02cb0f65f10c"
   },
   {
+   "board": "ashby/horizon3ai",
    "first_seen": "2026-12-17",
    "title": "Senior Technical Support Engineer, Australia",
    "url": "https://jobs.ashbyhq.com/horizon3ai/c6b53d21-bc99-42f7-a592-d12f6f244ed2"
   },
   {
+   "board": "ashby/horizon3ai",
    "first_seen": "2026-12-17",
    "title": "IT Analyst, APJ",
    "url": "https://jobs.ashbyhq.com/horizon3ai/b4b1c163-3e73-4ff3-96b5-9570fafbf1b3"
   },
   {
+   "board": "ashby/horizon3ai",
    "first_seen": "2026-12-17",
    "title": "Staff Product Manager, Threat Hunting Experience",
    "url": "https://jobs.ashbyhq.com/horizon3ai/9981ea4d-1182-4458-a634-190ce0deacc9"
   },
   {
+   "board": "ashby/horizon3ai",
    "first_seen": "2026-12-17",
    "title": "Principal Product Manager, Blue Team Agents",
    "url": "https://jobs.ashbyhq.com/horizon3ai/5fb6e5a5-f123-42cb-b356-2daf6bcb6f70"
   },
   {
+   "board": "ashby/horizon3ai",
    "first_seen": "2026-12-17",
    "title": "Staff Product Manager, Firewall",
    "url": "https://jobs.ashbyhq.com/horizon3ai/5fae69c6-6ffd-4a0c-8fd3-381a185d9bf6"
   },
   {
+   "board": "ashby/horizon3ai",
    "first_seen": "2026-12-17",
    "title": "Senior Technical Support Engineer, EMEA",
    "url": "https://jobs.ashbyhq.com/horizon3ai/0371c81c-9330-4202-af9f-38226cdb8c8c"
   },
   {
+   "board": "ashby/hirehangar",
    "first_seen": "2026-12-17",
    "title": "Senior Customer Support / Customer Experience Manager (E-commerce)",
    "url": "https://jobs.ashbyhq.com/hirehangar/fada526e-6567-49bb-97bc-20a07685167a"
   },
   {
+   "board": "ashby/hirehangar",
    "first_seen": "2026-12-17",
    "title": "Windows Endpoint Security Developer",
    "url": "https://jobs.ashbyhq.com/hirehangar/d512bb18-424b-4312-9c6c-e303d4b6c477"
   },
   {
+   "board": "ashby/hirehangar",
    "first_seen": "2026-12-17",
    "title": "MSP Technical Support Specialist",
    "url": "https://jobs.ashbyhq.com/hirehangar/bf14e7e8-88d2-4433-bbb5-ab174888de55"
   },
   {
+   "board": "ashby/hirehangar",
    "first_seen": "2026-12-17",
    "title": "MSP Senior Technical Support",
    "url": "https://jobs.ashbyhq.com/hirehangar/a722f86e-ceef-470d-a941-de00394fddc3"
   },
   {
+   "board": "ashby/hirehangar",
    "first_seen": "2026-12-17",
    "title": "LLM Infrastructure Engineer",
    "url": "https://jobs.ashbyhq.com/hirehangar/83dc7a2b-12f7-4416-a570-c52eeeeded1b"
   },
   {
+   "board": "ashby/hirehangar",
    "first_seen": "2026-12-17",
    "title": "Virtual Assistant (Marketing Support)",
    "url": "https://jobs.ashbyhq.com/hirehangar/6d120842-6126-407d-810a-98de64a4f885"
   },
   {
+   "board": "ashby/hirehangar",
    "first_seen": "2026-12-17",
    "title": "Sales Development Representative (Tech, SaaS, Cybersecurity)",
    "url": "https://jobs.ashbyhq.com/hirehangar/46945005-a95d-4043-ad63-5d5a6cabc809"
   },
   {
+   "board": "ashby/hirehangar",
    "first_seen": "2026-12-17",
    "title": "Customer Support Specialist – AI Assisted",
    "url": "https://jobs.ashbyhq.com/hirehangar/4347853d-ba5e-44f0-99fd-5837aa8813af"
   },
   {
+   "board": "ashby/gt-hq",
    "first_seen": "2026-12-17",
    "title": "SOC Team Lead | Cybersecurity Project",
    "url": "https://jobs.ashbyhq.com/gt-hq/85717430-5857-46f7-830d-48db24f8f394"
   },
   {
+   "board": "ashby/delinea",
    "first_seen": "2026-12-17",
    "title": "Technical Program Manager, Product Security",
    "url": "https://jobs.ashbyhq.com/delinea/f05ee157-86c2-46d6-8358-dbb54195fbb9"
   },
   {
+   "board": "ashby/delinea",
    "first_seen": "2026-12-17",
    "title": "GRC Analyst",
    "url": "https://jobs.ashbyhq.com/delinea/bbc6bd58-97b0-4f0e-9fb8-f8047c4bf06e"
   },
   {
+   "board": "ashby/delinea",
    "first_seen": "2026-12-17",
    "title": "Senior Cloud Engineer - Governance",
    "url": "https://jobs.ashbyhq.com/delinea/35e407f3-9715-48e0-9aa3-2f6e598cd7eb"
   },
   {
+   "board": "ashby/delinea",
    "first_seen": "2026-12-17",
    "title": "Senior Systems Administrator",
    "url": "https://jobs.ashbyhq.com/delinea/1d913237-2a28-4525-8ad0-749c5e871710"
   },
   {
+   "board": "ashby/breakmark",
    "first_seen": "2026-12-17",
    "title": "Head de Despliegue de Infraestructura de Data Center",
    "url": "https://jobs.ashbyhq.com/breakmark/6d5f6488-5c40-4827-8a7b-fc138d04189d"
   },
   {
+   "board": "ashby/breakmark",
    "first_seen": "2026-12-17",
    "title": "Head of Network Engineering",
    "url": "https://jobs.ashbyhq.com/breakmark/5f0002e9-a665-4de3-aced-e8dddc4164b8"
   },
   {
+   "board": "ashby/apex-technology-inc",
    "first_seen": "2026-12-17",
    "title": "Security Operations Center Analyst",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/fea6ee0e-c3c2-4428-9b40-6ad1aa8214f6"
   },
   {
+   "board": "ashby/apex-technology-inc",
    "first_seen": "2026-12-17",
    "title": "Site Reliability Engineer",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/f228117c-377b-448c-a119-f6ab7a803bf1"
   },
   {
+   "board": "ashby/apex-technology-inc",
    "first_seen": "2026-12-17",
    "title": "Director of Cybersecurity",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/d8902d6b-4bf3-4e44-949e-395f10c77a5d"
   },
   {
+   "board": "ashby/apex-technology-inc",
    "first_seen": "2026-12-17",
    "title": "Information Systems Security Officer (ISSO)",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/8f60acdc-fd93-4ddb-95ef-1a8c549acfc1"
   },
   {
+   "board": "ashby/apex-technology-inc",
    "first_seen": "2026-12-17",
    "title": "Mission Security Engineer",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/8baf633d-8e83-4ef1-9d3c-0f52fd1b6540"
   },
   {
+   "board": "ashby/apex-technology-inc",
    "first_seen": "2026-12-17",
    "title": "Senior Infrastructure Engineer",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/51c45191-dbdf-4387-8b24-02e084f9031c"
   },
   {
+   "board": "ashby/apex-technology-inc",
    "first_seen": "2026-12-17",
    "title": "Red Team Engineer, Product Security",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/427328cd-63e9-4086-bee9-98c866a5c215"
   },
   {
+   "board": "ashby/apex-technology-inc",
    "first_seen": "2026-12-17",
    "title": "Software Engineering, Flight Software Security (Summer 2027)",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915"
   },
   {
+   "board": "ashby/apex-technology-inc",
    "first_seen": "2026-12-17",
    "title": "IT Support Analyst",
    "url": "https://jobs.ashbyhq.com/apex-technology-inc/2a4b18df-25b1-4aba-8b33-af85656c4c65"
   },
   {
+   "board": "ashby/tigerdata",
    "first_seen": "2026-12-17",
    "title": "Database Support Engineer - Spain",
    "url": "https://jobs.ashbyhq.com/TigerData/ad4d08bc-1f76-4901-918a-2eb19e619acd"
   },
   {
+   "board": "ashby/snyk",
    "first_seen": "2026-12-17",
    "title": "Senior Security Researcher",
    "url": "https://jobs.ashbyhq.com/Snyk/846693b2-f3c5-4b8c-a15f-02909b09a408"
   },
   {
+   "board": "ashby/snyk",
    "first_seen": "2026-12-17",
    "title": "Senior Cloud Product Security Engineer",
    "url": "https://jobs.ashbyhq.com/Snyk/507a3707-d6bd-48c4-800f-429ecf40769e"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Senior Software Engineer – AI Infrastructure - Intelligence & Personalisation",
    "url": "https://jobs.ashbyhq.com/Payward/ef4b731a-ae75-4e60-a9df-96eaf5aa31eb"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Staff Software Engineer – AI Infrastructure - Intelligence & Personalisation",
    "url": "https://jobs.ashbyhq.com/Payward/ecbab262-1f21-4194-9a50-bb8cd754e043"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Senior Software Engineer – AI Infrastructure",
    "url": "https://jobs.ashbyhq.com/Payward/d62250a9-363c-43b0-b3de-958e3cc9f97b"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Sr. Security Risk Management Analyst",
    "url": "https://jobs.ashbyhq.com/Payward/c64e0a79-c3a9-4c12-b378-68cd79d3d932"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Software Engineer II – AI Infrastructure - Intelligence & Personalisation",
    "url": "https://jobs.ashbyhq.com/Payward/bf670e02-0821-41c2-a37d-462703e96329"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Senior Product Manager - Social Networking",
    "url": "https://jobs.ashbyhq.com/Payward/b5a4e035-2b39-458e-ba88-bf5eaef4399e"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Staff Security Architect",
    "url": "https://jobs.ashbyhq.com/Payward/ad27e3b9-35ce-4f61-81c8-21cd136340b2"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer - xStocks",
    "url": "https://jobs.ashbyhq.com/Payward/a6df5ed6-8dfc-460f-bc74-06129163e858"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Software Engineer II – AI Infrastructure - Intelligence & Personalisation",
    "url": "https://jobs.ashbyhq.com/Payward/95e848cd-3306-4dcb-8755-0fa2b04538f1"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Senior Software Engineer – AI Infrastructure - Intelligence & Personalisation",
    "url": "https://jobs.ashbyhq.com/Payward/887e8ea6-cfa4-45c2-ad53-c212faa569e0"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Staff Software Engineer – AI Infrastructure",
    "url": "https://jobs.ashbyhq.com/Payward/80b71cc1-a20c-4726-a75a-73d768026af1"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Security GRC Analyst, Mergers & Acquisitions",
    "url": "https://jobs.ashbyhq.com/Payward/6a03ce0d-a47c-409b-bc97-d408fa6effb3"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Senior Product Manager - Social Networking",
    "url": "https://jobs.ashbyhq.com/Payward/6366cb5d-6d5b-4768-a2e7-9941b4dd5100"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Security GRC Analyst, Mergers & Acquisitions",
    "url": "https://jobs.ashbyhq.com/Payward/541054d4-67d7-459d-8818-987154af85cd"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Software Engineer II – AI Infrastructure",
    "url": "https://jobs.ashbyhq.com/Payward/3e8c17e7-511f-4cdb-ad13-577185d05032"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Staff Security Architect",
    "url": "https://jobs.ashbyhq.com/Payward/2bad131b-78ad-4266-8c18-7b035a11937d"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Senior Software Engineer – AI Infrastructure",
    "url": "https://jobs.ashbyhq.com/Payward/1ef252be-b664-42eb-abc5-6b02b54114ff"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Staff Software Engineer – AI Infrastructure - Intelligence & Personalisation",
    "url": "https://jobs.ashbyhq.com/Payward/0f1f44f8-8785-4165-84ed-d89f24ccafe0"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Staff Software Engineer – AI Infrastructure",
    "url": "https://jobs.ashbyhq.com/Payward/0d1175f7-2a65-4389-a2a2-bc3a4a53450e"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Software Engineer II – AI Infrastructure",
    "url": "https://jobs.ashbyhq.com/Payward/0cffa26a-8f66-4767-8301-044548701942"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Senior AI Compute Infrastructure Engineer",
    "url": "https://jobs.ashbyhq.com/Payward/055adaf0-a15b-40f3-89ab-dc5ab4fa719e"
   },
   {
+   "board": "ashby/payward",
    "first_seen": "2026-12-17",
    "title": "Sr. Security Risk Management Analyst",
    "url": "https://jobs.ashbyhq.com/Payward/026f97dc-e750-4dd8-9e40-f1a99614fae9"
   },
   {
+   "board": "ashby/arq",
    "first_seen": "2026-12-17",
    "title": "Application Security Engineer",
    "url": "https://jobs.ashbyhq.com/ARQ/d441ad0b-c3aa-4c3a-93b1-298207cd2b1a"
   },
   {
+   "board": "ashby/arq",
    "first_seen": "2026-12-17",
    "title": "Security Engineer | Generalist",
    "url": "https://jobs.ashbyhq.com/ARQ/c16c740c-05c2-4c12-b6bc-03e469052f45"
   },
   {
+   "board": "ashby/arq",
    "first_seen": "2026-12-17",
    "title": "Senior Software Engineer | Security Platform",
    "url": "https://jobs.ashbyhq.com/ARQ/995ad6af-71b2-43e3-959a-a8c79760f204"
   },
   {
+   "board": "ashby/arq",
    "first_seen": "2026-12-17",
    "title": "Senior Detection Engineer | SecOps",
    "url": "https://jobs.ashbyhq.com/ARQ/3f714ba2-e37a-471f-aa20-fe86c22d65d4"
   },
   {
+   "board": "ashby/arq",
    "first_seen": "2026-12-17",
    "title": "Information Security Engineer | GRC",
    "url": "https://jobs.ashbyhq.com/ARQ/2d55ea53-40da-4614-af22-df756e649255"
   },
   {
+   "board": "greenhouse/yubico",
    "first_seen": "2026-12-17",
    "title": "Sales Director – UK (Cybersecurity)",
    "url": "https://job-boards.greenhouse.io/yubico/jobs/4488751009"
   },
   {
+   "board": "greenhouse/yubico",
    "first_seen": "2026-12-17",
    "title": "IT Support & Services Manager",
    "url": "https://job-boards.greenhouse.io/yubico/jobs/4324173009"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "Technology GRC Analyst",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8949647002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "IAM Engineer - SSO",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8946938002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "Digital & System Admin – Procurement & REWS",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8921143002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "Google Service Support Engineer",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8910599002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "Senior SRE",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8878676002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "Incident Manager",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8875148002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "Business Security Services Senior Manager, WPP Production",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8867692002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "Senior Security Incident Responder",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8826822002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "PAM Senior Engineer",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8820212002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "PAM Architect",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8820201002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "Head of Security Incident Management",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8820171002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "Security Threat Hunting Specialist",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8783566002"
   },
   {
+   "board": "greenhouse/wpp",
    "first_seen": "2026-12-17",
    "title": "Cyber Security Architect",
    "url": "https://job-boards.greenhouse.io/wpp/jobs/8507858002"
   },
   {
+   "board": "greenhouse/wgroup",
    "first_seen": "2026-12-17",
    "title": "IAM Manager EU",
    "url": "https://job-boards.greenhouse.io/wgroup/jobs/5044675101"
   },
   {
+   "board": "greenhouse/wgroup",
    "first_seen": "2026-12-17",
    "title": "IT Security Operations Manager EU",
    "url": "https://job-boards.greenhouse.io/wgroup/jobs/5044657101"
   },
   {
+   "board": "greenhouse/wgroup",
    "first_seen": "2026-12-17",
    "title": "IAM/PAM Governance Specialist",
    "url": "https://job-boards.greenhouse.io/wgroup/jobs/5012012101"
   },
   {
+   "board": "greenhouse/volexity",
    "first_seen": "2026-12-17",
    "title": "Infrastructure and Platform Engineer",
    "url": "https://job-boards.greenhouse.io/volexity/jobs/4556902009"
   },
   {
+   "board": "greenhouse/volexity",
    "first_seen": "2026-12-17",
    "title": "Senior Infrastructure and Platform Engineer",
    "url": "https://job-boards.greenhouse.io/volexity/jobs/4556866009"
   },
   {
+   "board": "greenhouse/volexity",
    "first_seen": "2026-12-17",
    "title": "IT Systems and Support Specialist",
    "url": "https://job-boards.greenhouse.io/volexity/jobs/4556730009"
   },
   {
+   "board": "greenhouse/volexity",
    "first_seen": "2026-12-17",
    "title": "Support Engineer",
    "url": "https://job-boards.greenhouse.io/volexity/jobs/4328838009"
   },
   {
+   "board": "greenhouse/volexity",
    "first_seen": "2026-12-17",
    "title": "Incident Response and Forensic Analyst",
    "url": "https://job-boards.greenhouse.io/volexity/jobs/4320640009"
   },
   {
+   "board": "greenhouse/tenableinc",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer (PreSales) - DoD / IC",
    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5507195008"
   },
   {
+   "board": "greenhouse/tenableinc",
    "first_seen": "2026-12-17",
    "title": "Security Engineer (PreSales)",
    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5504997008"
   },
   {
+   "board": "greenhouse/tenableinc",
    "first_seen": "2026-12-17",
    "title": "Security Engineer",
    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5503741008"
   },
   {
+   "board": "greenhouse/tenableinc",
    "first_seen": "2026-12-17",
    "title": "IT Support Engineer (Hybrid - Columbia MD)",
    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5480632008"
   },
   {
+   "board": "greenhouse/tenableinc",
    "first_seen": "2026-12-17",
    "title": "AI Information Security Engineer",
    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5468272008"
   },
   {
+   "board": "greenhouse/tenableinc",
    "first_seen": "2026-12-17",
    "title": "Senior Security Researcher - Cloud Security",
    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5463193008"
   },
   {
+   "board": "greenhouse/tenableinc",
    "first_seen": "2026-12-17",
    "title": "Information Security Analyst",
    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5460006008"
   },
   {
+   "board": "greenhouse/tenableinc",
    "first_seen": "2026-12-17",
    "title": "Technical Support Engineer - Future Opportunities - Columbia MD/Hybrid",
    "url": "https://job-boards.greenhouse.io/tenableinc/jobs/4805413008"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Customer Support Manager",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8236547003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Manager, Tier 2 Support",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8164478003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Manager, Tier 2 Support",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8164477003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Manager, Tier 2 Support",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8164458003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Manager, Tier 2 Support",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8164447003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Manager, Tier 2 Support",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8054514003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer, Network & Zero Trust",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8032216003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Senior Software Engineer, Security Platform",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031671003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Senior Software Engineer, Security Platform",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031663003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer, Network & Zero Trust",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031628003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer, Detection & Response",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031618003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer, Detection & Response",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031217003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Principal Infrastructure Engineer",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/7994196003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Principal Infrastructure Engineer",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/7993257003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "IT Operations Intern",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/7907182003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/7611783003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "IT Operations Intern",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/7504352003"
   },
   {
+   "board": "greenhouse/sezzle",
    "first_seen": "2026-12-17",
    "title": "Colombia Customer Support Team Lead",
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/6608597003"
   },
   {
+   "board": "greenhouse/pronto",
    "first_seen": "2026-12-17",
    "title": "Software Engineer - Networking",
    "url": "https://job-boards.greenhouse.io/pronto/jobs/8982045002"
   },
   {
+   "board": "greenhouse/pronto",
    "first_seen": "2026-12-17",
    "title": "Staff Engineer, Infrastructure – HPC & AI Compute",
    "url": "https://job-boards.greenhouse.io/pronto/jobs/8885777002"
   },
   {
+   "board": "greenhouse/knowbe4",
    "first_seen": "2026-12-17",
    "title": "Cybersecurity Threat Researcher (Position located in Cape Town, South Africa)",
    "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8968603002"
   },
   {
+   "board": "greenhouse/keepersecurity",
    "first_seen": "2026-12-17",
    "title": "IT Support Specialist",
    "url": "https://job-boards.greenhouse.io/keepersecurity/jobs/4418202009"
   },
   {
+   "board": "greenhouse/jusbrasil",
    "first_seen": "2026-12-17",
    "title": "Analista de TI",
    "url": "https://job-boards.greenhouse.io/jusbrasil/jobs/6251349004"
   },
   {
+   "board": "greenhouse/gitlab",
    "first_seen": "2026-12-17",
    "title": "Staff Software Engineer, Security Platform: Authentication",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002"
   },
   {
+   "board": "greenhouse/gitlab",
    "first_seen": "2026-12-17",
    "title": "Senior Assigned Support Engineer-(Designated / Premier Support)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8918853002"
   },
   {
+   "board": "greenhouse/gitlab",
    "first_seen": "2026-12-17",
    "title": "Threat Research Engineer",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002"
   },
   {
+   "board": "greenhouse/gitlab",
    "first_seen": "2026-12-17",
    "title": "Senior Support Engineer",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692874002"
   },
   {
+   "board": "greenhouse/gitlab",
    "first_seen": "2026-12-17",
    "title": "Staff Software Engineer, Security Foundations",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002"
   },
   {
+   "board": "greenhouse/flexport",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer, Detection & Response",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8490147"
   },
   {
+   "board": "greenhouse/flexport",
    "first_seen": "2026-12-17",
    "title": "Staff Security Engineer, Product Security",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8490144"
   },
   {
+   "board": "greenhouse/flexport",
    "first_seen": "2026-12-17",
    "title": "Security Engineer, Product Security",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8490141"
   },
   {
+   "board": "greenhouse/flexport",
    "first_seen": "2026-12-17",
    "title": "Security Engineer, Corporate Security",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8489274"
   },
   {
+   "board": "greenhouse/flexport",
    "first_seen": "2026-12-17",
    "title": "Omnichannel Customer Support Program Manager",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8384368"
   },
   {
+   "board": "greenhouse/flexport",
    "first_seen": "2026-12-17",
    "title": "Integration Support Engineer",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8260171"
   },
   {
+   "board": "greenhouse/flexport",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer, Detection & Response",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8258547"
   },
   {
+   "board": "greenhouse/fivesky",
    "first_seen": "2026-12-17",
    "title": "Senior Cloud Engineer",
    "url": "https://job-boards.greenhouse.io/fivesky/jobs/8900514002"
   },
   {
+   "board": "greenhouse/fivesky",
    "first_seen": "2026-12-17",
    "title": "SOC Analyst - L3",
    "url": "https://job-boards.greenhouse.io/fivesky/jobs/8233950002"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Site Reliability Engineer (SRE)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5328422007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (SRE)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5327465007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (SRE)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5327463007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (SRE)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5304158007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (SRE)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5304157007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Cybersecurity Technical Lead",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5303693007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior AI SRE Engineer",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5283058007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "AI SRE Engineer",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5271083007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (SRE)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5266047007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (SRE)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5266046007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (SRE)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5266045007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Lead Cybersecurity Specialist",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5262451007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (SRE) – Application Observability & Readiness (Azure)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5252574007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (SRE) – Application Observability & Readiness (Azure)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5252570007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Site Reliability Engineer (SRE) – Application Observability & Readiness (Azure)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5252556007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Cybersecurity Specialist",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5227712007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Cybersecurity Engineer",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5205364007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "L2/L3 Support Engineer",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5201109007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "OCI cloud engineer",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5197283007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "IAM Controls & Compliance Specialist",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5195430007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "IAM Governance Analyst",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5195427007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Security Engineer Analyst",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5195426007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Network Engineer - L3",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5195416007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior SRE Engineer",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5191076007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Support Team Lead",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5191064007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Principal Digital Security Architect",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5170351007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior API Security Engineer",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5170347007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Senior Mobile Security Engineer (Android/iOS)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5170337007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Lead Application Security Engineer",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5170333007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Incident and Problem Management Support",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5170321007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Cloud Engineer (AWS)",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5170060007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Oracle EBS Support",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5156536007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "L2 Java Support",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5156496007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Linux with Lotus notes",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5145034007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "DB2 DBA Supporting Application",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5145028007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Mainframe Backup Administrator",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5144990007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Network Security Operations Engineer",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5127350007"
   },
   {
+   "board": "greenhouse/encora10",
    "first_seen": "2026-12-17",
    "title": "Líder en Ciberseguridad",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5103552007"
   },
   {
+   "board": "greenhouse/elo",
    "first_seen": "2026-12-17",
    "title": "Analista de Segurança da Informação Sênior | Blue Team (WAF e Zero Trust)",
    "url": "https://job-boards.greenhouse.io/elo/jobs/4403946009"
   },
   {
+   "board": "greenhouse/clara",
    "first_seen": "2026-12-17",
    "title": "Invoicing and Operations Analyst - AI Support (Analista de Facturación y Operaciones - Soporte IA) - Mexico City (Hybrid)",
    "url": "https://job-boards.greenhouse.io/clara/jobs/5292963007"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Client Engagement Support / Migration Manager",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8476093"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Client Engagement Support / Migration Manager",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8476092"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Client Engagement Support / Migration Manager",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8476054"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Client Engagement Support / Migration Manager",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8476051"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Client Engagement Support / Migration Manager",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8476050"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Cloud Security Test Automation Engineer",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8474290"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Operational Resilience, Third Party Risk and Cyber Resilience - Senior Consultant",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8433606"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Operational Resilience, Third Party Risk and Cyber Resilience - Principal Consultant",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8433591"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Delivery Lead, AI & Cybersecurity",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8421285"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Consultant, Cybersecurity Project Management",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8417161"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Consultant, AI Security & Governance",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8417140"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Principal Consultant (Senior Manager) - Operational Resilience & Cyber",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8416705"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Principal Consultant (Senior Manager) - Operational Resilience & Cyber",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8416704"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Managing Principal (Director) - Operational Resilience & Cyber",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8416668"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Management Consultant - Operational Resilience & Cyber",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8416636"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Management Consultant - Operational Resilience & Cyber",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8416635"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Cybersecurity Vulnerability Management Lead",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8410941"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Infrastructure Manager (m/w/d) for AI Ops Implementation",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8405376"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Infrastructure Manager (m/w/d) for AI Ops Implementation",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8405375"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Infrastructure Manager (m/w/d) for AI Ops Implementation",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8405374"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Security Architect",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8399819"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "ATP - Prod support",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8398484"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Infrastructure Manager (m/f/d) for AI Ops Implementation",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8395617"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Infrastructure Manager (m/w/d) for AI Ops Implementation",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8395616"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "TWS Support Specialist",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8395290"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Software Engineer, Implementation & Support",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8384329"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Software Engineer, Implementation & Support",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8384322"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Data Privacy & Security – Senior Manager",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8354964"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Security Risk Consultant (Middle East)",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8337133"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Security Engineer",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8333547"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Data Privacy & Information Security Consultant",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8303475"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Cloud & Cyber Security – Info Sec Specialist - TD'26",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8284781"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Cloud & Cyber Security – Info Sec Specialist",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8284773"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "AI Security Consultant (Qatar location)",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8273861"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Security/ Threat & Risk Consultant (Qatar location)",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8273843"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "AI Security Engineer",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8265693"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Business Analyst, Security Remediation",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8265658"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "(Senior) Consultant* – Operational & Cyber Resilience",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8242370"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "(Senior) Consultant* – Operational & Cyber Resilience",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8242369"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "(Senior) Consultant* – Operational & Cyber Resilience",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8242368"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "(Senior) Consultant* – Operational & Cyber Resilience",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8242341"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Security Risk Consultant",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8222596"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Security Engineer",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8213764"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Principal Security Engineer",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8213763"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Application Security Engineer",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8186647"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Managing Principal, Cybersecurity and AI",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8176740"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Cybersecurity consultant",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8163872"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Network Security Consultant",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8156784"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Cryptography & Key Management Security Engineer",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8127447"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Senior Data Governance - Data Governance Specialist - SC - CDO - Data Support (pipeline)",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8021023"
   },
   {
+   "board": "greenhouse/capco",
    "first_seen": "2026-12-17",
    "title": "Principal Consultant (Senior Manager) - Cyber",
    "url": "https://job-boards.greenhouse.io/capco/jobs/7826138"
   },
   {
+   "board": "greenhouse/aspenviewtech",
    "first_seen": "2026-12-17",
    "title": "Site Reliability Engineer",
    "url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4550046009"
   },
   {
+   "board": "greenhouse/aspenviewtech",
    "first_seen": "2026-12-17",
    "title": "Security Operations and GRC Analyst",
    "url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4549143009"
   },
   {
+   "board": "greenhouse/aspenviewtech",
    "first_seen": "2026-12-17",
    "title": "Cloud Security Engineer (Azure)",
    "url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4549112009"
   },
   {
+   "board": "greenhouse/aspenviewtech",
    "first_seen": "2026-12-17",
    "title": "Senior Software Engineer – Cloud & Network Integration",
    "url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4461126009"
   },
   {
+   "board": "greenhouse/aloyoga",
    "first_seen": "2026-12-17",
    "title": "SOC Analyst",
    "url": "https://job-boards.greenhouse.io/aloyoga/jobs/6281137004"
   },
   {
+   "board": "greenhouse/aloyoga",
    "first_seen": "2026-12-17",
    "title": "Detection Engineer",
    "url": "https://job-boards.greenhouse.io/aloyoga/jobs/6281135004"
   },
   {
+   "board": "greenhouse/aloyoga",
    "first_seen": "2026-12-17",
    "title": "Manager, Security Operations Center (SOC)",
    "url": "https://job-boards.greenhouse.io/aloyoga/jobs/6281027004"
   },
   {
+   "board": "greenhouse/aloyoga",
    "first_seen": "2026-12-17",
    "title": "Cybersecurity Engineer - Identity & Access Management",
    "url": "https://job-boards.greenhouse.io/aloyoga/jobs/6279327004"
   },
   {
+   "board": "greenhouse/aloyoga",
    "first_seen": "2026-12-17",
    "title": "DevSecOps Engineer",
    "url": "https://job-boards.greenhouse.io/aloyoga/jobs/6279325004"
   },
   {
+   "board": "greenhouse/aloyoga",
    "first_seen": "2026-12-17",
    "title": "Security Operations Analyst",
    "url": "https://job-boards.greenhouse.io/aloyoga/jobs/6253711004"
   },
   {
+   "board": "greenhouse/aloyoga",
    "first_seen": "2026-12-17",
    "title": "Security Supervisor, DC- Memphis",
    "url": "https://job-boards.greenhouse.io/aloyoga/jobs/6241458004"

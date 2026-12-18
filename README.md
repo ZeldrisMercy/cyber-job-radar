@@ -1,6 +1,6 @@
 # Cyber Job Radar
 
-Updated 2026-12-18 15:47 UTC · 100/101 boards returned listings
+Updated 2026-12-18 16:08 UTC · 101/101 boards returned listings
 
 Review leads only. Check location, seniority and application status on each employer page. Dates show first observation in UTC.
 
@@ -8,22 +8,34 @@ Review leads only. Check location, seniority and application status on each empl
 
 ## Brazil
 
-56 title matches
+94 title matches
 
 - [Security Operations Analyst](https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894) · manychat · 2026-12-17
+- [ANALISTA DE CIBERSEGURANÇA](https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651) · jobgether · 2026-12-18
 - [Application Security Engineer](https://jobs.lever.co/tryjeeves/650736f8-85d2-4da8-adab-a5f59d4e8300) · tryjeeves · 2026-12-17
+- [Chief Java Software Engineer \(Security Engineering\)](https://jobs.lever.co/jobgether/62300e71-0be0-48a3-93b3-3a4dd682c53d) · jobgether · 2026-12-17
+- [Chief Security Cloud Engineer](https://jobs.lever.co/jobgether/2bc9b4d3-25a0-45fb-a03e-c01f8a79d586) · jobgether · 2026-12-17
 - [Cloud Security Engineer Pleno \(GCP\) \| Splunk SecOps](https://job-boards.greenhouse.io/c6bank/jobs/4757924005) · c6bank · 2026-12-17
 - [Cloud Security Specialist \(GCP\) \| SECOPS](https://job-boards.greenhouse.io/c6bank/jobs/4757910005) · c6bank · 2026-12-17
 - [CYBER SECURITY ANALYST II \| GRC TI MG](https://job-boards.greenhouse.io/inter/jobs/4760821005) · inter · 2026-12-17
+- [Cybersecurity Analytics Automation Engineer](https://jobs.lever.co/jobgether/f1a9e5bd-6214-4b39-aeb3-6c79c20bb255) · jobgether · 2026-12-18
 - [Cybersecurity Engineer](https://jobs.ashbyhq.com/tako/27d5d3dc-1053-41ad-aef0-587de2d645bb) · tako · 2026-12-17
 - [Grupo QuintoAndar \| Analista de Segurança Corporativa](https://job-boards.greenhouse.io/quintoandar/jobs/4472985009) · quintoandar · 2026-12-17
 - [Grupo QuintoAndar \| Information Security Specialist - IAM](https://job-boards.greenhouse.io/quintoandar/jobs/4452400009) · quintoandar · 2026-12-17
+- [Microsoft 365 Security Engineer – Intune &amp; DLP Specialist](https://jobs.lever.co/jobgether/2796a665-a7c6-4ab2-8416-4059d6549657) · jobgether · 2026-12-17
 - [Microsoft Security Engineer Pleno \| SECOPS](https://job-boards.greenhouse.io/c6bank/jobs/4741483005) · c6bank · 2026-12-17
+- [SAP S/4 HANA Security BASIS Consultant](https://jobs.lever.co/jobgether/7b0ae31f-3619-44e2-9d52-156cea2314e5) · jobgether · 2026-12-18
+- [\(Fluent English\) L2 Technical Support Consultant](https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91) · jobgether · 2026-12-17
 - [Analista de Suporte - Serviços Financeiros \| Vaga exclusiva para Pessoa com Deficiência](https://job-boards.greenhouse.io/xpinc/jobs/8790772002) · xpinc · 2026-12-17
 - [Analista de Suporte ao Cliente \(CX\) - Vaga Afirmativa para Pessoas com Deficiência](https://job-boards.greenhouse.io/gympass/jobs/8986574002) · gympass · 2026-12-17
 - [AWS Cloud Engineer](https://jobs.lever.co/oowlish/7ff8e1ee-4256-4f5b-a6a9-745072f5931c) · oowlish · 2026-12-17
+- [AWS Cloud Engineer](https://jobs.lever.co/jobgether/04af50c0-f653-4a61-86df-6c80bde8aef5) · jobgether · 2026-12-17
 - [Azure Cloud Engineer](https://jobs.lever.co/oowlish/e288861b-4713-4420-a429-74e355677da0) · oowlish · 2026-12-17
+- [Azure Cloud Engineer](https://jobs.lever.co/jobgether/67f87de7-3d5d-41df-bbe4-22a4b5476bb0) · jobgether · 2026-12-17
 - [Business Support Analyst \(Helpdesk &amp; IT\)](https://jobs.ashbyhq.com/Skydropx/0216d992-1247-4746-aca3-f0af88e50fd0) · Skydropx · 2026-12-17
+- [Customer Support Specialist](https://jobs.lever.co/jobgether/1b78c3a3-9186-4baa-89c1-38fe1a3b74f5) · jobgether · 2026-12-17
+- [Customer Support Specialist, Freelance](https://jobs.lever.co/jobgether/efcbd975-3023-4055-a765-e19e74bf0736) · jobgether · 2026-12-17
+- [DevSecOps Engineer](https://jobs.lever.co/jobgether/bcb4a9c8-6fee-4d7e-8926-9fc8f3bd8d64) · jobgether · 2026-12-17
 - [Especialista de Infraestrutura - Network Engineer \| Infrastructure Serv](https://job-boards.greenhouse.io/c6bank/jobs/4713767005) · c6bank · 2026-12-17
 - [Especialista em Engenharia de Plataforma com foco em GCP \| SRE Experience](https://job-boards.greenhouse.io/c6bank/jobs/4739905005) · c6bank · 2026-12-17
 - [Infrastructure Engineer \(Brazil\)](https://jobs.ashbyhq.com/articul8/bcab484a-1557-4656-b464-02cca66a32ed) · articul8 · 2026-12-17
@@ -33,46 +45,73 @@ Review leads only. Check location, seniority and application status on each empl
 - [Intermediate Support Analyst](https://job-boards.greenhouse.io/abinbev/jobs/8690831002) · abinbev · 2026-12-17
 - [IT Core Support \(Position located in São Paulo\) \(Fluent in English\)](https://job-boards.greenhouse.io/knowbe4/jobs/8986914002) · knowbe4 · 2026-12-17
 - [IT Systems Administrator](https://jobs.lever.co/tryjeeves/feed47d4-1207-47bc-ab7b-ae6bdd863859) · tryjeeves · 2026-12-17
+- [Legal Assistant \| Legal &amp; Litigation Support Specialist](https://jobs.lever.co/jobgether/055aa937-7e59-4889-b02a-925778df3523) · jobgether · 2026-12-17
+- [Network Build &amp; Deployment Engineer](https://jobs.lever.co/jobgether/faec0059-160d-4c3a-a930-3b0f37ae7124) · jobgether · 2026-12-17
+- [Network Operation Engineer](https://jobs.lever.co/jobgether/838efc6a-629a-4c97-99ad-c21ed9cfa925) · jobgether · 2026-12-17
+- [Network Operation Engineer - AMRS Based Shift](https://jobs.lever.co/jobgether/7e96ea89-38f3-4f54-ac18-f5c93e8b88a0) · jobgether · 2026-12-17
 - [Quality Assurance \(Support\)](https://jobs.ashbyhq.com/Skydropx/a64baf24-01cc-4744-a1e7-6187d03358a7) · Skydropx · 2026-12-17
+- [Service Desk Incident Coordinator](https://jobs.lever.co/jobgether/5e537c19-36e8-4459-8e63-3d470ff9ce6f) · jobgether · 2026-12-17
 - [Snr. Site Reliability Engineer \(Remote in Brazil\)](https://job-boards.greenhouse.io/knowbe4/jobs/8857067002) · knowbe4 · 2026-12-17
 - [SRE \| Developer Platform / Polymer](https://job-boards.greenhouse.io/c6bank/jobs/4712712005) · c6bank · 2026-12-17
 - [SRE \| Site Reliability Engineering](https://job-boards.greenhouse.io/c6bank/jobs/4732405005) · c6bank · 2026-12-17
+- [Technical Support Engineer - Bilingual English/Portuguese](https://jobs.lever.co/jobgether/8ff63f8a-83a2-41f7-9331-f5a919a83967) · jobgether · 2026-12-17
 - [Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo \(Remote\)](https://job-boards.greenhouse.io/tenableinc/jobs/5511752008) · tenableinc · 2026-12-17
+- [Technical Support Engineer I](https://jobs.lever.co/jobgether/13089357-d77f-46f0-8387-ebb891bcdec4) · jobgether · 2026-12-18
 - [Senior Security Engineer, Detection &amp; Response](https://job-boards.greenhouse.io/sezzle/jobs/8031469003) · sezzle · 2026-12-17
 - [AI Security Manager](https://jobs.ashbyhq.com/nubank/4cd7c49f-9ba9-4eef-a712-3fd8ce2ddf26) · nubank · 2026-12-17
+- [Analista de Segurança da Informação Sr - DevSecOps, Vulnerabilidades e Riscos](https://jobs.lever.co/jobgether/a5f09aaf-6bdf-4025-8055-eb0284e3a354) · jobgether · 2026-12-17
+- [Analista de Segurança da Informação Sr - IAM e PAM](https://jobs.lever.co/jobgether/69e5892c-2ac2-44fe-9f02-1ff70399136e) · jobgether · 2026-12-17
+- [Analista Segurança Sênior Pessoa com Deficiência](https://jobs.lever.co/jobgether/d301ff6c-8afb-45cd-97d0-6d87deead86f) · jobgether · 2026-12-17
+- [Gestão de Identidade e Acesso \(IAM\) - Sênior](https://jobs.lever.co/jobgether/c943b742-6d9f-45d1-b356-002b294db61b) · jobgether · 2026-12-17
 - [Grupo QuintoAndar \| Senior Offensive Security Engineer](https://job-boards.greenhouse.io/quintoandar/jobs/4467682009) · quintoandar · 2026-12-17
 - [Grupo QuintoAndar \| Senior Security Engineer - Endpoint Security](https://job-boards.greenhouse.io/quintoandar/jobs/4471377009) · quintoandar · 2026-12-17
 - [Head of Security \(CISO\)](https://jobs.ashbyhq.com/breakmark/a956615e-024f-424c-81b4-abf4b9aac31a) · breakmark · 2026-12-17
+- [Lead Java Software Engineer \(Security Engineering\)](https://jobs.lever.co/jobgether/b41fb347-8e41-45c8-b626-bf8386648034) · jobgether · 2026-12-17
+- [Lead Security Cloud Engineer](https://jobs.lever.co/jobgether/a42957a6-2b2f-4d64-a9d5-75ba3fad65a4) · jobgether · 2026-12-17
 - [Lead Security Engineer - GRC](https://jobs.ashbyhq.com/nubank/b4338f62-1814-4650-a873-40fb4aefc5cf) · nubank · 2026-12-17
 - [Lead Security Engineer - On-Premises and CloudNetwork](https://jobs.ashbyhq.com/nubank/c08caec2-8a70-4e2a-9dc7-ba1cef20a9f5) · nubank · 2026-12-17
 - [Lead Security Engineer - Runtime Security](https://jobs.ashbyhq.com/nubank/ba3afe5b-f45a-4765-8ba6-5f6b5ba1b574) · nubank · 2026-12-17
 - [Member of Technical Staff \| Security](https://jobs.ashbyhq.com/avra/5a031e53-7805-4d5e-a07a-edf0cf51bd85) · avra · 2026-12-17
+- [Principal, Security Architect](https://jobs.lever.co/jobgether/a0979b28-c5ef-4c6d-b580-8d2787aee7be) · jobgether · 2026-12-17
+- [Red Team Engagement Manager, Information Security](https://jobs.lever.co/jobgether/205b6fa7-1f54-44b5-bf16-fc769081d035) · jobgether · 2026-12-18
+- [Security Program Team Lead](https://jobs.lever.co/jobgether/3d225667-02aa-4ced-b13b-5ccbeabec180) · jobgether · 2026-12-17
+- [Senior F5 WAF Security Consultant – Bilingual](https://jobs.lever.co/jobgether/7fa5f56b-8d2b-414f-89a8-cf1b8d652bab) · jobgether · 2026-12-17
+- [Senior Java Software Engineer \(Security Engineering\)](https://jobs.lever.co/jobgether/588e021b-6d2e-4419-95dc-3e1ff0a698fa) · jobgether · 2026-12-17
 - [Senior Security Engineer, Network &amp; Zero Trust](https://job-boards.greenhouse.io/sezzle/jobs/8032194003) · sezzle · 2026-12-17
 - [Senior Software Engineer, Security Platform](https://job-boards.greenhouse.io/sezzle/jobs/8031669003) · sezzle · 2026-12-17
 - [Sr Cyber Engineer \| Atom Security - Squads](https://job-boards.greenhouse.io/c6bank/jobs/4699233005) · c6bank · 2026-12-17
 - [Sênior Cloud Security Engineer \(AWS\) \| SECOPS](https://job-boards.greenhouse.io/c6bank/jobs/4757873005) · c6bank · 2026-12-17
 - [Technical Security Governance Lead - Exposure Management](https://job-boards.greenhouse.io/wpp/jobs/8949620002) · wpp · 2026-12-17
+- [Analista de Employer Branding Sênior - Redes Sociais](https://jobs.lever.co/jobgether/16c5e619-8aa0-470e-b4f3-2cf7c415743e) · jobgether · 2026-12-17
 - [Analista de Infraestrutura \(SysOps/DevOps/SRE\) Sr.](https://jobs.lever.co/base-flowa/2636715f-867f-4426-9744-d6b9fce201df) · base-flowa · 2026-12-17
 - [Analista de Infraestrutura Sênior \| Infrastructure Serv](https://job-boards.greenhouse.io/c6bank/jobs/4713765005) · c6bank · 2026-12-17
+- [Consultor Senior en Gestión de Vulnerabilidades](https://jobs.lever.co/jobgether/4ceac44f-cd49-4749-86df-f8722b0a943d) · jobgether · 2026-12-18
 - [Grupo QuintoAndar \| Senior Site Reliability Engineer](https://job-boards.greenhouse.io/quintoandar/jobs/4249527009) · quintoandar · 2026-12-17
 - [Manager, Tier 2 Support](https://job-boards.greenhouse.io/sezzle/jobs/8164464003) · sezzle · 2026-12-17
+- [Pessoa Analista de Infraestrutura Sr](https://jobs.lever.co/jobgether/b4e9c889-d80a-418a-bf4c-3d89906a973a) · jobgether · 2026-12-17
+- [Pessoa SRE Sênior \(Site Reliability Engineer\)](https://jobs.lever.co/jobgether/b9662eb1-e177-41b3-9421-464e4a821af7) · jobgether · 2026-12-18
 - [Principal Infrastructure Engineer](https://job-boards.greenhouse.io/sezzle/jobs/7993258003) · sezzle · 2026-12-17
+- [Senior Cloud Infrastructure Engineer](https://jobs.lever.co/jobgether/1fe3124d-739d-434c-ba2e-61adc222d6d8) · jobgether · 2026-12-17
 - [Senior Implementation Support Analyst](https://job-boards.greenhouse.io/getnet/jobs/4860649101) · getnet · 2026-12-17
 - [Senior Manager - Insider Threat Defense](https://jobs.ashbyhq.com/nubank/c004572e-3438-4200-a86d-1c3b64acb6ac) · nubank · 2026-12-17
 - [Senior Network Engineer - Campinas/SP](https://job-boards.greenhouse.io/agibank/jobs/5510675008) · agibank · 2026-12-17
 - [Senior Site Reliability Engineer](https://job-boards.greenhouse.io/sezzle/jobs/7612267003) · sezzle · 2026-12-17
 - [Senior Site Reliability Engineer \(SRE\)](https://jobs.lever.co/swile/da48a613-ddea-416e-9556-faaf8dba70c8) · swile · 2026-12-17
 - [Senior Site Reliability Engineer \(SRE\) – Application Observability &amp; Readiness \(Azure\)](https://job-boards.greenhouse.io/encora10/jobs/5250992007) · encora10 · 2026-12-17
+- [Senior Site Reliability Engineer - Public Cloud](https://jobs.lever.co/jobgether/a1be7543-6c60-4b33-bbbd-4317120096e7) · jobgether · 2026-12-17
+- [Senior Specialist, Cloud Engineer](https://jobs.lever.co/jobgether/95432deb-7026-4958-a87a-4d1a20a139c8) · jobgether · 2026-12-17
+- [Sr Staff Technical Incident Manager](https://jobs.lever.co/jobgether/b8850dfa-521d-40ca-99b3-f3b308ddb785) · jobgether · 2026-12-17
 - [Staff Corporate Network Engineer \| CorpIT](https://job-boards.greenhouse.io/gympass/jobs/8949998002) · gympass · 2026-12-17
 - [Staff Site Reliability Engineer \(Remote in Brazil\)](https://job-boards.greenhouse.io/knowbe4/jobs/8857082002) · knowbe4 · 2026-12-17
 - [Staff Site Reliability Engineer - Dev Platform](https://jobs.ashbyhq.com/Payward/e24e55c7-a5dc-40c5-ac58-bd09284ca87e) · Payward · 2026-12-17
 
 ## Remote and regional
 
-157 title matches
+160 title matches
 
 - [Intermediate Security Engineer, Security Incident Response Team \(SIRT\)](https://job-boards.greenhouse.io/gitlab/jobs/8950027002) · gitlab · 2026-12-17
 - [Security Operations Engineer](https://job-boards.greenhouse.io/alpaca/jobs/6241652004) · alpaca · 2026-12-17
+- [SOC Analyst - Global Security Operations](https://jobs.lever.co/jobgether/2ed2ffc2-d5d0-4806-aa35-0352c1b0bfa0) · jobgether · 2026-12-17
 - [Incident Response / DFIR](https://job-boards.greenhouse.io/aspenviewtech/jobs/4559147009) · aspenviewtech · 2026-12-17
 - [SOC Analyst](https://jobs.ashbyhq.com/consensys/6151a76b-400a-450d-b6ab-f1494ec2ee4b) · consensys · 2026-12-17
 - [SOC Analyst](https://job-boards.greenhouse.io/volexity/jobs/4323123009) · volexity · 2026-12-17
@@ -86,6 +125,7 @@ Review leads only. Check location, seniority and application status on each empl
 - [Blockchain Security Expert Intern - AI Track](https://jobs.lever.co/certik/1f446b66-1fae-4c31-9352-cde86e254754) · certik · 2026-12-17
 - [Cloud Security Engineer](https://jobs.ashbyhq.com/horizon3ai/2ee80b22-b450-48fb-b401-cd9cd7f28422) · horizon3ai · 2026-12-17
 - [Digital Assets Security Engineer](https://job-boards.greenhouse.io/alpaca/jobs/6267351004) · alpaca · 2026-12-17
+- [Global Situation Monitoring &amp; Travel Security Manger \(m/f/d\)](https://jobs.lever.co/jobgether/e4f08176-db12-4b88-a6c3-591f70c49d4b) · jobgether · 2026-12-17
 - [IT Risk Cybersecurity Specialist](https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8725888002) · ifoodcarreiras · 2026-12-17
 - [IT Security Engineer](https://job-boards.greenhouse.io/alpaca/jobs/6241653004) · alpaca · 2026-12-17
 - [Offensive Security Engineer](https://jobs.ashbyhq.com/delinea/5f80003c-8338-4ec6-b35f-76b6ae5be4c0) · delinea · 2026-12-17
@@ -142,6 +182,7 @@ Review leads only. Check location, seniority and application status on each empl
 - [Senior SOC Analyst – Incident Response \(Night Shift\)](https://job-boards.greenhouse.io/aspenviewtech/jobs/4544344009) · aspenviewtech · 2026-12-17
 - [SOC Team Lead](https://job-boards.greenhouse.io/wgroup/jobs/5044758101) · wgroup · 2026-12-17
 - [Analista de segurança cibernética sênior](https://jobs.lever.co/flashapp/a25d2ade-52b7-4213-a82e-394707accf79) · flashapp · 2026-12-17
+- [Chief Information Security Officer &amp; Global Head of IT](https://jobs.lever.co/jobgether/60fbcb6e-2425-4886-bdab-7b94445f837f) · jobgether · 2026-12-17
 - [Director, Global Government Affairs \(SLED\) - Cybersecurity](https://job-boards.greenhouse.io/tenableinc/jobs/5467527008) · tenableinc · 2026-12-17
 - [Engineering Manager, Cyber Range](https://jobs.ashbyhq.com/horizon3ai/ab21d220-e830-4309-9839-4a0aa361a9eb) · horizon3ai · 2026-12-17
 - [Federal Security Engineering Manager](https://jobs.ashbyhq.com/horizon3ai/022ed7f3-6e3d-471f-8b57-c210e3b550ca) · horizon3ai · 2026-12-17
