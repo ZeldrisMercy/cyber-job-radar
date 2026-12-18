@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:20:48.035440+00:00",
+ "generated_at": "2026-12-18T16:35:45.461182+00:00",
  "items": [
   {
    "board": "ashby/manychat",
@@ -215,6 +215,28 @@
    "title": "CYBER SECURITY ANALYST II | GRC TI MG",
    "track": "security",
    "url": "https://job-boards.greenhouse.io/inter/jobs/4760821005"
+  },
+  {
+   "board": "ashby/hostinger",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra_security",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 45,
+   "skills": [
+    "Linux",
+    "Incident response",
+    "Firewall",
+    "Python"
+   ],
+   "tier": "priority",
+   "title": "Linux System Administrator | Based in Brazil",
+   "track": "infra_security",
+   "url": "https://jobs.ashbyhq.com/hostinger/0277bc89-131f-4448-8e50-9df426f59b9e"
   },
   {
    "board": "lever/jobgether",

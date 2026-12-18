@@ -1,0 +1,29 @@
+{
+ "generated_at": "2026-12-18T16:35:45.461182+00:00",
+ "local_day": "2026-12-18",
+ "schema": 1,
+ "status": "planned_only",
+ "targets": {
+  "empregare": [
+   "sicoob.empregare.com"
+  ],
+  "gupy": [
+   "grupoboticario.gupy.io",
+   "sicredi.gupy.io",
+   "juntoseguros.gupy.io",
+   "cxpbrasil.gupy.io"
+  ],
+  "inhire": [
+   "loggi.inhire.app",
+   "zummit.inhire.app"
+  ],
+  "pandape": [
+   "sondait.pandape.infojobs.com.br",
+   "minsaitbrasil.pandape.infojobs.com.br"
+  ],
+  "solides": [
+   "grupofacil.vagas.solides.com.br",
+   "securityfirst.vagas.solides.com.br"
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:20:48.035440+00:00",
+ "generated_at": "2026-12-18T16:35:45.461182+00:00",
  "items": [
   {
    "board": "ashby/manychat",
@@ -215,6 +215,28 @@
    "title": "CYBER SECURITY ANALYST II | GRC TI MG",
    "track": "security",
    "url": "https://job-boards.greenhouse.io/inter/jobs/4760821005"
+  },
+  {
+   "board": "ashby/hostinger",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra_security",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 45,
+   "skills": [
+    "Linux",
+    "Incident response",
+    "Firewall",
+    "Python"
+   ],
+   "tier": "priority",
+   "title": "Linux System Administrator | Based in Brazil",
+   "track": "infra_security",
+   "url": "https://jobs.ashbyhq.com/hostinger/0277bc89-131f-4448-8e50-9df426f59b9e"
   },
   {
    "board": "lever/jobgether",
@@ -1099,6 +1121,44 @@
    "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4452400009"
   },
   {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 24,
+   "skills": [
+    "Linux"
+   ],
+   "tier": "review",
+   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8375350"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 24,
+   "skills": [
+    "Linux"
+   ],
+   "tier": "review",
+   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8375337"
+  },
+  {
    "board": "lever/watchguard",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -1179,6 +1239,97 @@
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4732405005"
   },
   {
+   "board": "ashby/ppro",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "support_path",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 18,
+   "skills": [],
+   "tier": "review",
+   "title": "IT Colleague Support Engineer - 3 Days/Week Onsite",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/ppro/8e4cf1cd-f06b-44ae-a0fb-fd8c4660b94b"
+  },
+  {
+   "board": "greenhouse/atoms",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 16,
+   "skills": [
+    "Networking",
+    "EDR"
+   ],
+   "tier": "review",
+   "title": "IT Operations Specialist",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/atoms/jobs/8827821002"
+  },
+  {
+   "board": "ashby/wursta",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "defense",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 15,
+   "skills": [
+    "Networking",
+    "SIEM",
+    "EDR",
+    "Incident response",
+    "Firewall",
+    "Cloud",
+    "Python",
+    "IAM",
+    "MITRE ATT&CK"
+   ],
+   "tier": "review",
+   "title": "Lead Security Operations Analyst",
+   "track": "defense",
+   "url": "https://jobs.ashbyhq.com/wursta/00945a1f-67df-4a91-9624-0194ff962254"
+  },
+  {
+   "board": "greenhouse/caylent",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "senior",
+    "security_plus",
+    "english",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 15,
+   "skills": [
+    "Security+",
+    "Networking",
+    "Cloud",
+    "Python",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Senior Security Engineer",
+   "track": "security",
+   "url": "https://job-boards.greenhouse.io/caylent/jobs/6203645004"
+  },
+  {
    "board": "lever/jobgether",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -1224,6 +1375,60 @@
    "title": "Senior F5 WAF Security Consultant – Bilingual",
    "track": "security",
    "url": "https://jobs.lever.co/jobgether/7fa5f56b-8d2b-414f-89a8-cf1b8d652bab"
+  },
+  {
+   "board": "greenhouse/precisionmedicinegroup",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "mid",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 14,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Project Support Specialist II (LATAM)",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6239030004"
+  },
+  {
+   "board": "greenhouse/pfm",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "mid",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 14,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Project Support Specialist II (LATAM)",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/pfm/jobs/6239035004"
+  },
+  {
+   "board": "greenhouse/braze",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 14,
+   "skills": [],
+   "tier": "review",
+   "title": "Financial Systems Administrator",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8395804"
   },
   {
    "board": "greenhouse/c6bank",
@@ -1525,6 +1730,38 @@
    "url": "https://job-boards.greenhouse.io/bees/jobs/8938241002"
   },
   {
+   "board": "greenhouse/figureai",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 6,
+   "skills": [],
+   "tier": "review",
+   "title": "IT Operations Specialist (SP)",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4702538006"
+  },
+  {
+   "board": "greenhouse/braze",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 6,
+   "skills": [],
+   "tier": "review",
+   "title": "Technical Support Specialist",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8313344"
+  },
+  {
    "board": "ashby/skydropx",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -1626,6 +1863,52 @@
    "title": "Red Team Engagement Manager, Information Security",
    "track": "security",
    "url": "https://jobs.lever.co/jobgether/205b6fa7-1f54-44b5-bf16-fc769081d035"
+  },
+  {
+   "board": "ashby/ppro",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "defense",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 5,
+   "skills": [
+    "SIEM",
+    "EDR",
+    "Incident response",
+    "Cloud",
+    "MITRE ATT&CK"
+   ],
+   "tier": "review",
+   "title": "Senior Security Operations Engineer",
+   "track": "defense",
+   "url": "https://jobs.ashbyhq.com/ppro/ac7f0f59-228a-46a9-8e88-3675e097c58d"
+  },
+  {
+   "board": "greenhouse/cision",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 5,
+   "skills": [
+    "Networking",
+    "Incident response",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Principal DevOps Engineer",
+   "track": "infra_security",
+   "url": "https://job-boards.greenhouse.io/cision/jobs/5081465101"
   },
   {
    "board": "lever/jobgether",
@@ -1794,6 +2077,43 @@
    "title": "[Job-33052] Master DevOps, Brazil",
    "track": "infra",
    "url": "https://jobs.lever.co/ciandt/ad10bf36-ce0c-4872-b2b0-c3f55258ca22"
+  },
+  {
+   "board": "ashby/sierra-studio",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [
+    "Incident response",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Senior Security Engineer",
+   "track": "security",
+   "url": "https://jobs.ashbyhq.com/sierra-studio/754a732c-dd80-4ea2-832e-2bd1d088306b"
+  },
+  {
+   "board": "ashby/ff9aed0a-282f-436c-9e4b-9dfb235f822c",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [],
+   "tier": "review",
+   "title": "Sr Business Security Partner",
+   "track": "security",
+   "url": "https://jobs.ashbyhq.com/ff9aed0a-282f-436c-9e4b-9dfb235f822c/b8a68d2a-b527-4136-94cf-f19347996d53"
   },
   {
    "board": "lever/jobgether",
@@ -2199,6 +2519,24 @@
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4713765005"
   },
   {
+   "board": "ashby/ppro",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "senior",
+    "support_path",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -7,
+   "skills": [],
+   "tier": "review",
+   "title": "Senior IT Support Engineer",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/ppro/34ceecea-0d83-492e-8a96-a57d2af9d0d9"
+  },
+  {
    "board": "lever/jobgether",
    "description_used": true,
    "first_seen": "2026-12-18",
@@ -2286,6 +2624,85 @@
    "title": "Staff Site Reliability Engineer - Dev Platform",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/Payward/e24e55c7-a5dc-40c5-ac58-bd09284ca87e"
+  },
+  {
+   "board": "greenhouse/ebanx",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "senior",
+    "english",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -10,
+   "skills": [
+    "Incident response",
+    "Cloud",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Information Security Governance Manager",
+   "track": "security",
+   "url": "https://job-boards.greenhouse.io/ebanx/jobs/7772733003"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "defense",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -10,
+   "skills": [],
+   "tier": "review",
+   "title": "Senior Security Operations Engineer",
+   "track": "defense",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8374757"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "defense",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -10,
+   "skills": [],
+   "tier": "review",
+   "title": "Senior Security Operations Engineer",
+   "track": "defense",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8374743"
+  },
+  {
+   "board": "greenhouse/braze",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "senior",
+    "english",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -10,
+   "skills": [
+    "SIEM",
+    "EDR",
+    "IAM",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Senior Security Engineer, Enterprise Security",
+   "track": "security",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/7963381"
   },
   {
    "board": "greenhouse/quintoandar",
@@ -2411,6 +2828,86 @@
    "title": "Sr Cyber Engineer | Atom Security - Squads",
    "track": "security",
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4699233005"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "senior",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -16,
+   "skills": [
+    "Linux"
+   ],
+   "tier": "review",
+   "title": "Linux Platform Integration - Ubuntu Systems Senior Engineer",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8375560"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "senior",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -16,
+   "skills": [
+    "Linux"
+   ],
+   "tier": "review",
+   "title": "Linux Platform Integration - Ubuntu Systems Senior Engineer",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8375552"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "senior",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -16,
+   "skills": [
+    "Linux"
+   ],
+   "tier": "review",
+   "title": "Embedded Linux Senior Software Engineer - Optimisation",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8375172"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "senior",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -16,
+   "skills": [
+    "Linux"
+   ],
+   "tier": "review",
+   "title": "Embedded Linux Senior Software Engineer - Optimisation",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8375160"
   },
   {
    "board": "greenhouse/sezzle",
@@ -2540,6 +3037,64 @@
    "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857082002"
   },
   {
+   "board": "ashby/trustly",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -20,
+   "skills": [
+    "Incident response",
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Manager (Brazil, 12-month fixed term FTE)",
+   "track": "infra_security",
+   "url": "https://jobs.ashbyhq.com/trustly/232f4bd3-db30-478f-b8c7-d3f2f99cc203"
+  },
+  {
+   "board": "greenhouse/braze",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "senior",
+    "support_path",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -22,
+   "skills": [],
+   "tier": "review",
+   "title": "Support Engagement Lead",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8439061"
+  },
+  {
+   "board": "greenhouse/braze",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "senior",
+    "support_path",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -22,
+   "skills": [
+    "Incident response"
+   ],
+   "tier": "review",
+   "title": "Incident Manager II",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8337918"
+  },
+  {
    "board": "greenhouse/encora10",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -2557,6 +3112,74 @@
    "title": "Senior Site Reliability Engineer (SRE) – Application Observability & Readiness (Azure)",
    "track": "infra",
    "url": "https://job-boards.greenhouse.io/encora10/jobs/5250992007"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -34,
+   "skills": [],
+   "tier": "review",
+   "title": "Senior Site Reliability Engineer",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8373984"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -34,
+   "skills": [],
+   "tier": "review",
+   "title": "Senior Site Reliability Engineer",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8373963"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -34,
+   "skills": [],
+   "tier": "review",
+   "title": "Senior Site Reliability / Gitops Engineer",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8373806"
+  },
+  {
+   "board": "greenhouse/canonical_managed_posts",
+   "description_used": false,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -34,
+   "skills": [],
+   "tier": "review",
+   "title": "Senior Site Reliability / Gitops Engineer",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8373791"
   },
   {
    "board": "greenhouse/quintoandar",
@@ -2677,6 +3300,43 @@
    "title": "Customer Support Specialist",
    "track": "support",
    "url": "https://jobs.lever.co/jobgether/1b78c3a3-9186-4baa-89c1-38fe1a3b74f5"
+  },
+  {
+   "board": "ashby/reonic",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "english",
+    "brazil_remote",
+    "scope"
+   ],
+   "remote_hint": true,
+   "score": 26,
+   "skills": [
+    "English"
+   ],
+   "tier": "hold",
+   "title": "Customer Support Specialist - Spanish-Speaking Markets (AI x Greentech) (m/f/d)",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/reonic/bc6b458a-ac85-4695-a29c-0b660221f045"
+  },
+  {
+   "board": "ashby/ff9aed0a-282f-436c-9e4b-9dfb235f822c",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "brazil_remote",
+    "scope"
+   ],
+   "remote_hint": true,
+   "score": 21,
+   "skills": [],
+   "tier": "hold",
+   "title": "Customer Support Associate",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/ff9aed0a-282f-436c-9e4b-9dfb235f822c/e02b8c04-9622-4837-b4d3-1150fab3447e"
   },
   {
    "board": "lever/jobgether",

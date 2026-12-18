@@ -1,7 +1,7 @@
 {
  "alerts": [],
- "boards_ok": 101,
- "boards_total": 101,
+ "boards_ok": 260,
+ "boards_total": 260,
  "examples": {
   "Cloud": [
    {
@@ -39,8 +39,8 @@
     "url": "https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91"
    },
    {
-    "board": "greenhouse/c6bank",
-    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4757910005"
+    "board": "ashby/hostinger",
+    "url": "https://jobs.ashbyhq.com/hostinger/0277bc89-131f-4448-8e50-9df426f59b9e"
    }
   ],
   "IAM": [
@@ -69,8 +69,8 @@
     "url": "https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91"
    },
    {
-    "board": "greenhouse/sezzle",
-    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031469003"
+    "board": "ashby/hostinger",
+    "url": "https://jobs.ashbyhq.com/hostinger/0277bc89-131f-4448-8e50-9df426f59b9e"
    }
   ],
   "MITRE ATT&CK": [
@@ -134,52 +134,52 @@
    }
   ]
  },
- "generated_at": "2026-12-18T16:20:48.035440+00:00",
- "junior_titles": 2,
- "sample": 842,
+ "generated_at": "2026-12-18T16:35:45.461182+00:00",
+ "junior_titles": 4,
+ "sample": 1431,
  "schema": 1,
  "scope": "Unique title-matched Brazil and remote/regional URLs. Mentions, not requirements or eligibility.",
- "senior_titles": 355,
+ "senior_titles": 620,
  "skills": {
-  "Cloud": 508,
-  "EDR": 67,
-  "English": 57,
-  "Firewall": 109,
-  "IAM": 154,
-  "Incident response": 172,
-  "Linux": 133,
-  "MITRE ATT&CK": 37,
-  "Networking": 265,
-  "Python": 306,
-  "SIEM": 94,
-  "Security+": 25,
-  "Windows Server": 43
+  "Cloud": 665,
+  "EDR": 116,
+  "English": 160,
+  "Firewall": 152,
+  "IAM": 215,
+  "Incident response": 323,
+  "Linux": 245,
+  "MITRE ATT&CK": 74,
+  "Networking": 420,
+  "Python": 476,
+  "SIEM": 153,
+  "Security+": 32,
+  "Windows Server": 48
  },
  "tiers": {
-  "hold": 74,
-  "priority": 18,
-  "review": 750
+  "hold": 108,
+  "priority": 19,
+  "review": 1304
  },
  "top_boards": {
-  "ashby/delinea": 10,
+  "ashby/clickhouse": 29,
   "ashby/horizon3ai": 23,
+  "ashby/openai": 93,
   "ashby/payward": 26,
-  "ashby/trm-labs": 15,
-  "greenhouse/alpaca": 14,
-  "greenhouse/c6bank": 11,
+  "ashby/sophos": 49,
+  "greenhouse/canonical": 39,
   "greenhouse/gitlab": 20,
   "greenhouse/sezzle": 36,
-  "greenhouse/tenableinc": 9,
-  "greenhouse/wgroup": 9,
+  "greenhouse/zscaler": 23,
   "lever/bluelightconsulting": 203,
-  "lever/jobgether": 311
+  "lever/jobgether": 312,
+  "lever/weloglobal": 106
  },
  "tracks": {
-  "defense": 43,
-  "infra": 303,
-  "infra_security": 126,
-  "security": 215,
-  "support": 155
+  "defense": 83,
+  "infra": 509,
+  "infra_security": 182,
+  "security": 356,
+  "support": 301
  },
- "with_description": 842
+ "with_description": 1417
 }
