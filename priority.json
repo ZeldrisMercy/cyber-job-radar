@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:35:45.461182+00:00",
+ "generated_at": "2026-12-18T21:10:08.507356+00:00",
  "items": [
   {
    "board": "ashby/manychat",
@@ -257,28 +257,6 @@
    "title": "Network Build & Deployment Engineer",
    "track": "infra_security",
    "url": "https://jobs.lever.co/jobgether/faec0059-160d-4c3a-a930-3b0f37ae7124"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "security",
-    "english",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 45,
-   "skills": [
-    "SIEM",
-    "EDR",
-    "IAM",
-    "English"
-   ],
-   "tier": "priority",
-   "title": "Microsoft 365 Security Engineer – Intune & DLP Specialist",
-   "track": "security",
-   "url": "https://jobs.lever.co/jobgether/2796a665-a7c6-4ab2-8416-4059d6549657"
   },
   {
    "board": "lever/jobgether",

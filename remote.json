@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:35:45.461182+00:00",
+ "generated_at": "2026-12-18T21:10:08.507356+00:00",
  "items": [
   {
    "board": "greenhouse/aspenviewtech",
@@ -100,31 +100,6 @@
    "url": "https://jobs.ashbyhq.com/manychat/7be2ef69-4c1b-4f1e-83e6-9b26d462e19d"
   },
   {
-   "board": "ashby/luxor",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "security",
-    "security_plus",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 50,
-   "skills": [
-    "Security+",
-    "Networking",
-    "SIEM",
-    "Incident response",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "review",
-   "title": "Corporate Security Engineer",
-   "track": "security",
-   "url": "https://jobs.ashbyhq.com/luxor/f55f1a24-2673-4272-95eb-640abee8935a"
-  },
-  {
    "board": "lever/jobgether",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -150,31 +125,6 @@
    "title": "DAE/SI Cyber Threat Analyst",
    "track": "security",
    "url": "https://jobs.lever.co/jobgether/f5e4d9f6-775b-4e38-a370-b7f72ee6ec66"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "security",
-    "security_plus",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 50,
-   "skills": [
-    "Security+",
-    "Networking",
-    "Incident response",
-    "Cloud",
-    "Python",
-    "IAM"
-   ],
-   "tier": "review",
-   "title": "DevSecOps / Python Engineer",
-   "track": "security",
-   "url": "https://jobs.lever.co/jobgether/a06ae630-c974-41d2-ac96-ffed0c15f002"
   },
   {
    "board": "lever/jobgether",
@@ -739,30 +689,6 @@
   {
    "board": "lever/jobgether",
    "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "defense",
-    "mid",
-    "security_plus",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 38,
-   "skills": [
-    "Security+",
-    "SIEM",
-    "EDR",
-    "Incident response",
-    "MITRE ATT&CK"
-   ],
-   "tier": "review",
-   "title": "Cybersecurity Analyst II - (TPRM) Incident Response & CTEM",
-   "track": "defense",
-   "url": "https://jobs.lever.co/jobgether/19dd431a-a642-4c02-9525-ffdebcc8713d"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
     "security",
@@ -1082,32 +1008,6 @@
    "title": "Full Stack Engineer (Web,Frontend Oriented) — AI Facial Recognition, Identity & Security (Fully Remote)",
    "track": "security",
    "url": "https://job-boards.greenhouse.io/binance/jobs/5007086101"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "security",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 35,
-   "skills": [
-    "Linux",
-    "SIEM",
-    "EDR",
-    "Incident response",
-    "Firewall",
-    "Cloud",
-    "Python",
-    "MITRE ATT&CK"
-   ],
-   "tier": "review",
-   "title": "Cybersecurity Engineer",
-   "track": "security",
-   "url": "https://jobs.lever.co/jobgether/fc57e6b5-b821-415e-976b-026a14992ec6"
   },
   {
    "board": "lever/jobgether",
@@ -2205,26 +2105,6 @@
    "remote_hint": true,
    "score": 28,
    "skills": [
-    "Networking"
-   ],
-   "tier": "review",
-   "title": "Support Technician V",
-   "track": "support",
-   "url": "https://jobs.lever.co/jobgether/1a5925d7-5b4f-4a9d-a130-5a42cc170158"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "systems",
-    "support_path",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 28,
-   "skills": [
     "Networking",
     "Cloud",
     "Windows Server"
@@ -2233,28 +2113,6 @@
    "title": "IT Support Analyst",
    "track": "support",
    "url": "https://jobs.lever.co/jobgether/0b36b609-0c41-4124-b41c-a0fcf3144749"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "systems",
-    "support_path",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 28,
-   "skills": [
-    "Linux",
-    "Networking",
-    "Cloud"
-   ],
-   "tier": "review",
-   "title": "Associate Technical Support l",
-   "track": "support",
-   "url": "https://jobs.lever.co/jobgether/03d395f6-1d5f-4859-a342-3e9022fc9717"
   },
   {
    "board": "ashby/semperis",
@@ -2375,6 +2233,22 @@
    "score": 25,
    "skills": [],
    "tier": "review",
+   "title": "Founding Security Engineer",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/eb810e0f-8e56-4365-9fad-141ed1ee63e4"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 25,
+   "skills": [],
+   "tier": "review",
    "title": "Auditor de Controles de Ciberseguridad",
    "track": "security",
    "url": "https://jobs.lever.co/jobgether/94b5b2c6-6921-4a7f-ad79-ce1d61a51403"
@@ -2418,6 +2292,22 @@
    "title": "Cloud Security Engineer",
    "track": "security",
    "url": "https://jobs.lever.co/jobgether/0d80c91b-2be9-4425-8b80-d4b66f7536c1"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 25,
+   "skills": [],
+   "tier": "review",
+   "title": "Founding Security Engineer",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/0578123f-73a2-4e28-b57d-839681d8e149"
   },
   {
    "board": "lever/insiderone",
@@ -2731,6 +2621,24 @@
    "title": "Forward Deployed Engineer (FDE), Cyber - Tokyo",
    "track": "security",
    "url": "https://jobs.ashbyhq.com/openai/77a73c98-cdc9-4cc2-9cf8-ec49ef952856"
+  },
+  {
+   "board": "ashby/openai",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 25,
+   "skills": [
+    "Incident response"
+   ],
+   "tier": "review",
+   "title": "Contractor Special Security Officer (CSSO) / Local Facility Security Officer (FSO)",
+   "track": "security",
+   "url": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379"
   },
   {
    "board": "ashby/openai",
@@ -7442,25 +7350,6 @@
    "remote_hint": true,
    "score": 16,
    "skills": [
-    "Networking"
-   ],
-   "tier": "review",
-   "title": "Service Specialist, MPS Business Support",
-   "track": "support",
-   "url": "https://jobs.lever.co/jobgether/aedec13c-c907-4b5f-b913-be5b13290a7c"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 16,
-   "skills": [
     "Linux",
     "Incident response",
     "Cloud",
@@ -7882,6 +7771,25 @@
    "remote_hint": true,
    "score": 14,
    "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer",
+   "track": "infra",
+   "url": "https://jobs.lever.co/jobgether/bff7a7e7-84df-4742-aecb-a002702195d9"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 14,
+   "skills": [
     "Python"
    ],
    "tier": "review",
@@ -7906,6 +7814,25 @@
    "title": "Adoption Specialist - Infrastructure & Agentic",
    "track": "infra",
    "url": "https://jobs.lever.co/jobgether/89c4f22c-bd45-45e8-be9f-80ea23c3c19c"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 14,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer",
+   "track": "infra",
+   "url": "https://jobs.lever.co/jobgether/71e7115e-7edf-4a30-9263-5e7d380e5869"
   },
   {
    "board": "ashby/verint",
@@ -8160,6 +8087,38 @@
    "url": "https://job-boards.greenhouse.io/valtech/jobs/5001777101"
   },
   {
+   "board": "greenhouse/twilio",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 14,
+   "skills": [],
+   "tier": "review",
+   "title": "Software Engineer (L2) Supernetwork",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494651"
+  },
+  {
+   "board": "greenhouse/twilio",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 14,
+   "skills": [],
+   "tier": "review",
+   "title": "Software Engineer Supernetwork",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494647"
+  },
+  {
    "board": "greenhouse/binance",
    "description_used": true,
    "first_seen": "2026-12-18",
@@ -8235,45 +8194,11 @@
    ],
    "remote_hint": true,
    "score": 14,
-   "skills": [
-    "Cloud"
-   ],
-   "tier": "review",
-   "title": "Power Apps Systems Administrator / Engineer IV",
-   "track": "infra",
-   "url": "https://jobs.lever.co/jobgether/7c555e76-6add-40e6-aa11-3eaa0a9c93cc"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 14,
    "skills": [],
    "tier": "review",
    "title": "HR Systems Administrator, Hourly & Warehouse Operations",
    "track": "infra",
    "url": "https://jobs.lever.co/jobgether/6d7d1921-ac66-4fdd-bae7-574219cfcb51"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 14,
-   "skills": [],
-   "tier": "review",
-   "title": "Administrative Coordinator, Network Services",
-   "track": "infra",
-   "url": "https://jobs.lever.co/jobgether/21fe28b0-f903-40de-8972-c4d15a46caad"
   },
   {
    "board": "lever/bluelightconsulting",
@@ -11643,22 +11568,6 @@
    "score": 6,
    "skills": [],
    "tier": "review",
-   "title": "Vice President Global Support",
-   "track": "support",
-   "url": "https://jobs.ashbyhq.com/verint/95fa1b2f-5dbe-411b-a94e-c7f01a39dda7"
-  },
-  {
-   "board": "ashby/verint",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "support",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 6,
-   "skills": [],
-   "tier": "review",
    "title": "Salesforce Support Representative",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/verint/741d5be5-995e-4170-993d-33bb1042f23f"
@@ -11884,6 +11793,22 @@
    "title": "AI Support Engineer - Tokyo",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/openai/f520fee9-859b-41e4-9f0b-ae03da7fca88"
+  },
+  {
+   "board": "ashby/openai",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 6,
+   "skills": [],
+   "tier": "review",
+   "title": "Threat Investigator (Violent Activities)",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638"
   },
   {
    "board": "ashby/openai",
@@ -12179,6 +12104,24 @@
    "title": "Technical Support Engineer 2",
    "track": "support",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8486142"
+  },
+  {
+   "board": "greenhouse/twilio",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 6,
+   "skills": [
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Technical Support Engineer 3",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8484656"
   },
   {
    "board": "greenhouse/twilio",
@@ -13010,27 +12953,6 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "security",
-    "senior",
-    "security_plus",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 0,
-   "skills": [
-    "Security+",
-    "IAM"
-   ],
-   "tier": "review",
-   "title": "Senior Cybersecurity Analyst – TPRM - Contract Security Review",
-   "track": "security",
-   "url": "https://jobs.lever.co/jobgether/7ff507b3-fe4e-4433-8dfe-13a4938fabdb"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
     "defense",
     "senior",
     "systems",
@@ -13393,29 +13315,6 @@
    "title": "Senior Devops Engineer",
    "track": "infra_security",
    "url": "https://jobs.lever.co/coderio/84be1e04-51ce-453f-b4e0-ae26e46c4f05"
-  },
-  {
-   "board": "ashby/chainalysis-careers",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "security",
-    "senior",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -5,
-   "skills": [
-    "Networking",
-    "SIEM",
-    "Incident response",
-    "Cloud"
-   ],
-   "tier": "review",
-   "title": "Senior Security Engineer, Zscaler & Insider Risk",
-   "track": "security",
-   "url": "https://jobs.ashbyhq.com/chainalysis-careers/0b6e5246-f039-4393-b4f9-16e869e34945"
   },
   {
    "board": "ashby/airwallex",
@@ -14883,29 +14782,6 @@
    "remote_hint": true,
    "score": -10,
    "skills": [
-    "SIEM",
-    "Incident response",
-    "Cloud",
-    "Python",
-    "MITRE ATT&CK"
-   ],
-   "tier": "review",
-   "title": "Senior Incident Response Consultant 2",
-   "track": "defense",
-   "url": "https://jobs.ashbyhq.com/sophos/91d7dd3e-ecc1-4a26-abea-53e26444de47"
-  },
-  {
-   "board": "ashby/sophos",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "defense",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -10,
-   "skills": [
     "Incident response",
     "Cloud",
     "MITRE ATT&CK"
@@ -15919,29 +15795,6 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra_security",
-    "senior",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -10,
-   "skills": [
-    "Linux",
-    "Networking",
-    "Cloud",
-    "IAM"
-   ],
-   "tier": "review",
-   "title": "Lead Cloud Infrastructure Architect",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/18eaf030-43a3-4038-bb58-a37a41b302b1"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
     "security",
     "senior",
     "english",
@@ -16211,31 +16064,6 @@
    "title": "Senior DevOps Engineer",
    "track": "infra_security",
    "url": "https://job-boards.greenhouse.io/wgroup/jobs/5010948101"
-  },
-  {
-   "board": "greenhouse/turing",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "senior",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -10,
-   "skills": [
-    "Networking",
-    "Incident response",
-    "Firewall",
-    "Cloud",
-    "Python",
-    "IAM"
-   ],
-   "tier": "review",
-   "title": "Senior DevOps & Infrastructure Engineer",
-   "track": "infra_security",
-   "url": "https://job-boards.greenhouse.io/turing/jobs/6218247004"
   },
   {
    "board": "greenhouse/sezzle",
@@ -18132,28 +17960,6 @@
    ],
    "remote_hint": true,
    "score": -15,
-   "skills": [
-    "Firewall",
-    "Cloud",
-    "Python",
-    "IAM"
-   ],
-   "tier": "review",
-   "title": "Senior Application Security Engineer",
-   "track": "security",
-   "url": "https://jobs.lever.co/jobgether/f743cb7d-e28c-43c6-b4f9-fdd4e5b1eaa6"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "security",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -15,
    "skills": [],
    "tier": "review",
    "title": "Senior Director, Security & Alarm Marketing",
@@ -18424,26 +18230,6 @@
    "score": -15,
    "skills": [
     "Incident response",
-    "IAM"
-   ],
-   "tier": "review",
-   "title": "Chief Information Security Officer & Global Head of IT",
-   "track": "security",
-   "url": "https://jobs.lever.co/jobgether/60fbcb6e-2425-4886-bdab-7b94445f837f"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "security",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -15,
-   "skills": [
-    "Incident response",
     "Cloud",
     "IAM"
    ],
@@ -18510,26 +18296,6 @@
    "title": "Staff IAM Engineer",
    "track": "security",
    "url": "https://jobs.lever.co/jobgether/31ef066e-94ac-448b-b7c3-37ba624fa388"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "security",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -15,
-   "skills": [
-    "Incident response",
-    "IAM"
-   ],
-   "tier": "review",
-   "title": "Chief Information Security Officer (CISO)",
-   "track": "security",
-   "url": "https://jobs.lever.co/jobgether/235dc331-8dd3-4093-997e-a13d08aac85b"
   },
   {
    "board": "lever/jobgether",
@@ -19736,29 +19502,6 @@
    "remote_hint": true,
    "score": -16,
    "skills": [
-    "Linux",
-    "Networking",
-    "Cloud",
-    "Python"
-   ],
-   "tier": "review",
-   "title": "Senior DevOps Engineer",
-   "track": "infra",
-   "url": "https://jobs.lever.co/jobgether/7485907a-bfe6-4c42-9591-388b774553f6"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra",
-    "senior",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -16,
-   "skills": [
     "Networking",
     "Python"
    ],
@@ -20455,6 +20198,27 @@
    "url": "https://jobs.ashbyhq.com/kong/68655cc7-790e-4f8c-882f-5b00f04d1bab"
   },
   {
+   "board": "ashby/delinea",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": -20,
+   "skills": [
+    "Cloud",
+    "Python",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Senior Cloud Engineer - Governance",
+   "track": "infra_security",
+   "url": "https://jobs.ashbyhq.com/delinea/dc91bf3a-0a63-44fe-a92c-c5d4ad1fa7bf"
+  },
+  {
    "board": "ashby/amplitude",
    "description_used": true,
    "first_seen": "2026-12-18",
@@ -20590,24 +20354,6 @@
    "title": "Support Delivery Lead",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/openai/34fdab9b-0b07-44ae-a924-b700afdcde1d"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "senior",
-    "support_path",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -22,
-   "skills": [],
-   "tier": "review",
-   "title": "Client Support Specialist III",
-   "track": "support",
-   "url": "https://jobs.lever.co/jobgether/c59173f5-0bc6-4f77-8781-5828ffa8dce0"
   },
   {
    "board": "lever/jobgether",
@@ -21447,6 +21193,25 @@
    "url": "https://jobs.lever.co/jobgether/27c39063-806d-4012-9b01-97d111e5ba44"
   },
   {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": -26,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Pathologist Network Manager",
+   "track": "infra",
+   "url": "https://jobs.lever.co/jobgether/1cf2bd48-e920-43a1-b61f-27a84511e670"
+  },
+  {
    "board": "lever/coderio",
    "description_used": false,
    "first_seen": "2026-12-18",
@@ -21602,23 +21367,6 @@
    "title": "Community Programs Manager, Champion Network",
    "track": "infra",
    "url": "https://jobs.ashbyhq.com/openai/1dddc3d3-00d5-4b19-a321-a8d00720f543"
-  },
-  {
-   "board": "ashby/openai",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "infra",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -26,
-   "skills": [],
-   "tier": "review",
-   "title": "Senior Counsel, Commercial (Infrastructure)",
-   "track": "infra",
-   "url": "https://jobs.ashbyhq.com/openai/01a6da0a-ae9c-43c2-8134-56109ea3d439"
   },
   {
    "board": "ashby/lemfi",
@@ -21939,25 +21687,6 @@
    "title": "Staff FinOps Engineer, Infrastructure & AI",
    "track": "infra",
    "url": "https://jobs.lever.co/jobgether/9842e9a4-5585-489d-bdae-46781e18e640"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -26,
-   "skills": [
-    "Cloud"
-   ],
-   "tier": "review",
-   "title": "Sr. Staff Technical Program Manager, Infrastructure",
-   "track": "infra",
-   "url": "https://jobs.lever.co/jobgether/8d12dc04-5a37-4d0a-9c1b-ded92ed49f9c"
   },
   {
    "board": "lever/jobgether",
@@ -22433,6 +22162,25 @@
    "title": "Senior Site Reliability Engineer - (Canada-Remote)",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/clickhouse/d1339d58-daaf-4ac6-9c48-87b0361be11d"
+  },
+  {
+   "board": "ashby/clickhouse",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": -34,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Senior Technical Support Engineer - Singapore",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/clickhouse/b14a26ad-26e6-4d8b-be1a-b00517da3b41"
   },
   {
    "board": "ashby/clickhouse",
@@ -22930,23 +22678,6 @@
    "url": "https://jobs.ashbyhq.com/horizon3ai/0b1181c8-3848-4267-9917-fb2d5a34ed0f"
   },
   {
-   "board": "ashby/delinea",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -34,
-   "skills": [],
-   "tier": "review",
-   "title": "Manager, Vulnerability Management",
-   "track": "support",
-   "url": "https://jobs.ashbyhq.com/delinea/8240b66e-6c70-4469-b053-1a3dc4c7923a"
-  },
-  {
    "board": "greenhouse/sezzle",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -23179,185 +22910,9 @@
     "Python"
    ],
    "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/f16278d5-bd45-4a80-aea7-a5897c399a59"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/f1551212-12f4-4e86-a6dc-4b6bb7432594"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
    "title": "Network Operation Engineer - AMRS Based Shift",
    "track": "infra_security",
    "url": "https://jobs.lever.co/jobgether/e4b950fa-c7fe-4037-9b46-d7068338bc44"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/deb57f20-5324-48eb-90be-0387a3545e8d"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/d56430b6-42f3-42a3-82de-3a6ee27bc89b"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/c6129693-9fb4-4d1c-980f-d8403266d845"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/bc7ce88c-5182-401b-ac28-ab08e4e9ad5d"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/b3111c3f-3949-4429-8abf-d476c51d1216"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/af33ba30-d41c-4d4b-943b-5a3b68e075ac"
   },
   {
    "board": "lever/jobgether",
@@ -23394,160 +22949,6 @@
    "remote_hint": true,
    "score": 30,
    "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/ad087a58-c728-4375-8b17-0f5115e08f8b"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/a7813a65-ee23-4e43-a0e3-0023710d0e95"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/a18853c1-0575-4b3e-b7b0-7fe865ee0fbb"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/9aaab737-84f1-46da-aff4-636de4a32618"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/99c315fb-8ce3-476b-9fe0-832ad316ce61"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/98e98a6e-8379-419c-8c6b-6c7f0c162fbc"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/8e767cb7-2ef4-46ee-987b-ea0b8bebf0f5"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
     "Linux",
     "Networking",
     "SIEM",
@@ -23559,182 +22960,6 @@
    "title": "Network Operations Center",
    "track": "infra_security",
    "url": "https://jobs.lever.co/jobgether/7dc44449-ec30-469f-97f7-54f9601a7180"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/7cb7ef34-74f5-49e9-8f92-bb8655d1c977"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/7bfcad0b-5a9e-4a14-b469-720a54d9d2af"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/422ac07e-6e68-4213-aaf8-49a51ea40f4f"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/2cb55558-148b-4ea4-9b94-7bef66c8c62a"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/249247ef-6868-4ae6-953a-74b03706a625"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/1d98f61a-a685-4069-8dad-53d441d7fe26"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/18d386a4-779a-49ff-bd84-5ba067eb28f8"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 30,
-   "skills": [
-    "Networking",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Network Operation Engineer",
-   "track": "infra_security",
-   "url": "https://jobs.lever.co/jobgether/12e398ba-396b-4f71-971f-778add1cbe4c"
   },
   {
    "board": "lever/jobgether",
@@ -23854,23 +23079,6 @@
   {
    "board": "lever/jobgether",
    "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 14,
-   "skills": [],
-   "tier": "hold",
-   "title": "Provider Network Operations Professional",
-   "track": "infra",
-   "url": "https://jobs.lever.co/jobgether/4c395c3c-4b89-471e-a377-b3218ccd735a"
-  },
-  {
-   "board": "lever/jobgether",
-   "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
     "support",
@@ -23901,23 +23109,6 @@
    "title": "Customer Support Specialist",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/the-global-talent-co/2acea040-c859-4974-8a03-b765c141eb8b"
-  },
-  {
-   "board": "ashby/puzzle-tech",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "support",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 6,
-   "skills": [],
-   "tier": "hold",
-   "title": "Help Desk & Advanced Setup Team Specialist - Remote Honduras",
-   "track": "support",
-   "url": "https://jobs.ashbyhq.com/puzzle-tech/ac453fca-ef50-45c5-a35d-53930cf50683"
   },
   {
    "board": "ashby/highlightta",
@@ -24150,27 +23341,6 @@
    "title": "Team Manager - Help Desk",
    "track": "support",
    "url": "https://jobs.lever.co/jobgether/279fb34a-950b-42d7-a2bb-58e6c80d5688"
-  },
-  {
-   "board": "greenhouse/zscaler",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "security",
-    "senior",
-    "systems",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -5,
-   "skills": [
-    "Networking"
-   ],
-   "tier": "hold",
-   "title": "Principal Specialist Sales Engineer, Data Security - Federal / Fed Civ",
-   "track": "security",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279588007"
   },
   {
    "board": "greenhouse/zscaler",
@@ -24424,26 +23594,6 @@
    "title": "Customer Support Team Lead",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/ppro/6b3e3c32-80cd-4a5c-9b94-3692842a78a3"
-  },
-  {
-   "board": "ashby/clickhouse",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "support",
-    "senior",
-    "scope",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -34,
-   "skills": [
-    "Cloud"
-   ],
-   "tier": "hold",
-   "title": "Senior Technical Customer Support Engineer - Singapore",
-   "track": "support",
-   "url": "https://jobs.ashbyhq.com/clickhouse/b14a26ad-26e6-4d8b-be1a-b00517da3b41"
   },
   {
    "board": "lever/jobgether",
@@ -24987,28 +24137,6 @@
    "title": "Senior Backend Engineer, Core DevOps: Artifact Central",
    "track": "infra_security",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002"
-  },
-  {
-   "board": "greenhouse/gitlab",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "senior",
-    "systems",
-    "foreign_only",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -84,
-   "skills": [
-    "Linux",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Manager, Support Engineering (AMER)",
-   "track": "support",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877510002"
   },
   {
    "board": "greenhouse/gitlab",

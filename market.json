@@ -1,6 +1,8 @@
 {
- "alerts": [],
- "boards_ok": 260,
+ "alerts": [
+  "ashby/luxor:empty"
+ ],
+ "boards_ok": 259,
  "boards_total": 260,
  "examples": {
   "Cloud": [
@@ -134,52 +136,52 @@
    }
   ]
  },
- "generated_at": "2026-12-18T16:35:45.461182+00:00",
+ "generated_at": "2026-12-18T21:10:08.507356+00:00",
  "junior_titles": 4,
- "sample": 1431,
+ "sample": 1384,
  "schema": 1,
  "scope": "Unique title-matched Brazil and remote/regional URLs. Mentions, not requirements or eligibility.",
- "senior_titles": 620,
+ "senior_titles": 603,
  "skills": {
-  "Cloud": 665,
-  "EDR": 116,
-  "English": 160,
-  "Firewall": 152,
-  "IAM": 215,
-  "Incident response": 323,
-  "Linux": 245,
-  "MITRE ATT&CK": 74,
-  "Networking": 420,
-  "Python": 476,
-  "SIEM": 153,
-  "Security+": 32,
+  "Cloud": 652,
+  "EDR": 111,
+  "English": 155,
+  "Firewall": 124,
+  "IAM": 206,
+  "Incident response": 311,
+  "Linux": 240,
+  "MITRE ATT&CK": 69,
+  "Networking": 385,
+  "Python": 443,
+  "SIEM": 145,
+  "Security+": 28,
   "Windows Server": 48
  },
  "tiers": {
-  "hold": 108,
-  "priority": 19,
-  "review": 1304
+  "hold": 79,
+  "priority": 18,
+  "review": 1287
  },
  "top_boards": {
   "ashby/clickhouse": 29,
   "ashby/horizon3ai": 23,
-  "ashby/openai": 93,
+  "ashby/openai": 94,
   "ashby/payward": 26,
-  "ashby/sophos": 49,
+  "ashby/sophos": 48,
   "greenhouse/canonical": 39,
-  "greenhouse/gitlab": 20,
+  "greenhouse/gitlab": 19,
   "greenhouse/sezzle": 36,
-  "greenhouse/zscaler": 23,
+  "greenhouse/zscaler": 22,
   "lever/bluelightconsulting": 203,
-  "lever/jobgether": 312,
+  "lever/jobgether": 270,
   "lever/weloglobal": 106
  },
  "tracks": {
-  "defense": 83,
+  "defense": 81,
   "infra": 509,
-  "infra_security": 182,
-  "security": 356,
-  "support": 301
+  "infra_security": 154,
+  "security": 347,
+  "support": 293
  },
- "with_description": 1417
+ "with_description": 1370
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:35:45.461182+00:00",
+ "generated_at": "2026-12-18T21:10:08.507356+00:00",
  "items": [
   {
    "board": "lever/lvs1",
@@ -3552,6 +3552,26 @@
    "remote_hint": false,
    "score": 24,
    "skills": [
+    "Networking",
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Founding Cloud Infrastructure Engineer",
+   "track": "infra",
+   "url": "https://jobs.ashbyhq.com/Clera/d9b2454b-33aa-41de-b184-3f1948a3d4c6"
+  },
+  {
+   "board": "ashby/clera",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 24,
+   "skills": [
     "Linux"
    ],
    "tier": "review",
@@ -6366,27 +6386,6 @@
    "url": "https://jobs.ashbyhq.com/consensys/8277b0f7-ead4-4d51-82a8-135c21d336ae"
   },
   {
-   "board": "greenhouse/pronto",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": 24,
-   "skills": [
-    "Linux",
-    "Networking",
-    "Python"
-   ],
-   "tier": "review",
-   "title": "Software Engineer - Networking",
-   "track": "infra",
-   "url": "https://job-boards.greenhouse.io/pronto/jobs/8982045002"
-  },
-  {
    "board": "greenhouse/encora10",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -7499,24 +7498,6 @@
    ],
    "remote_hint": false,
    "score": 14,
-   "skills": [
-    "Cloud"
-   ],
-   "tier": "review",
-   "title": "Founding Engineer, Infrastructure",
-   "track": "infra",
-   "url": "https://jobs.ashbyhq.com/Clera/aed82c6d-3de1-45a2-927b-374397f35d8a"
-  },
-  {
-   "board": "ashby/clera",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "infra",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": 14,
    "skills": [],
    "tier": "review",
    "title": "Founding Infrastructure Engineer",
@@ -8129,24 +8110,6 @@
    ],
    "remote_hint": false,
    "score": 6,
-   "skills": [
-    "Python"
-   ],
-   "tier": "review",
-   "title": "AI Support Engineer - San Francisco (Weekend Shift)",
-   "track": "support",
-   "url": "https://jobs.ashbyhq.com/openai/99f823a1-66ec-44bd-ba30-d3645aa49d74"
-  },
-  {
-   "board": "ashby/openai",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "support",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": 6,
    "skills": [],
    "tier": "review",
    "title": "Strategy & Operations Programs, Support",
@@ -8188,6 +8151,24 @@
    "title": "AI Support Engineer - Tokyo (Korean Speaking)",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/openai/3dcfbfbf-9ac2-46fe-8cce-4e2660d98be4"
+  },
+  {
+   "board": "ashby/openai",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 6,
+   "skills": [
+    "Python"
+   ],
+   "tier": "review",
+   "title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd"
   },
   {
    "board": "ashby/openai",
@@ -11024,29 +11005,6 @@
    "title": "Senior Engineering Manager, Cloudflare Network Interconnect",
    "track": "infra_security",
    "url": "https://job-boards.greenhouse.io/cloudflare/jobs/8083701"
-  },
-  {
-   "board": "greenhouse/cloudflare",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "infra_security",
-    "senior",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": -10,
-   "skills": [
-    "Linux",
-    "Networking",
-    "Incident response",
-    "Python"
-   ],
-   "tier": "review",
-   "title": "Senior Network Engineer",
-   "track": "infra_security",
-   "url": "https://job-boards.greenhouse.io/cloudflare/jobs/7992903"
   },
   {
    "board": "greenhouse/cloudflare",
@@ -28543,23 +28501,6 @@
    ],
    "remote_hint": false,
    "score": -34,
-   "skills": [],
-   "tier": "review",
-   "title": "[EU] ICT Incident Manager",
-   "track": "support",
-   "url": "https://job-boards.greenhouse.io/bybit/jobs/4970498101"
-  },
-  {
-   "board": "greenhouse/bybit",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "support",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": -34,
    "skills": [
     "Cloud"
    ],
@@ -28682,54 +28623,12 @@
    "remote_hint": false,
    "score": -34,
    "skills": [
-    "SIEM",
-    "Cloud",
-    "Python"
-   ],
-   "tier": "review",
-   "title": "Sr. Site Reliability Engineer I",
-   "track": "support",
-   "url": "https://job-boards.greenhouse.io/axon/jobs/7815534003"
-  },
-  {
-   "board": "greenhouse/axon",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "support",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": -34,
-   "skills": [
     "Cloud"
    ],
    "tier": "review",
    "title": "Senior Site Reliability Engineer I",
    "track": "support",
    "url": "https://job-boards.greenhouse.io/axon/jobs/7798749003"
-  },
-  {
-   "board": "greenhouse/axon",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "support",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": -34,
-   "skills": [
-    "SIEM",
-    "Cloud",
-    "Python"
-   ],
-   "tier": "review",
-   "title": "Sr. Site Reliability Engineer I",
-   "track": "support",
-   "url": "https://job-boards.greenhouse.io/axon/jobs/7742807003"
   },
   {
    "board": "greenhouse/axon",
