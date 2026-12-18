@@ -1,569 +1,2244 @@
 {
- "generated_at": "2026-12-18T16:08:38.175995+00:00",
+ "generated_at": "2026-12-18T16:13:09.827857+00:00",
  "items": [
   {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-18",
-   "title": "Cybersecurity Analytics Automation Engineer",
-   "url": "https://jobs.lever.co/jobgether/f1a9e5bd-6214-4b39-aeb3-6c79c20bb255"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-18",
-   "title": "Pessoa SRE Sênior (Site Reliability Engineer)",
-   "url": "https://jobs.lever.co/jobgether/b9662eb1-e177-41b3-9421-464e4a821af7"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-18",
-   "title": "ANALISTA DE CIBERSEGURANÇA",
-   "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-18",
-   "title": "SAP S/4 HANA Security BASIS Consultant",
-   "url": "https://jobs.lever.co/jobgether/7b0ae31f-3619-44e2-9d52-156cea2314e5"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-18",
-   "title": "Consultor Senior en Gestión de Vulnerabilidades",
-   "url": "https://jobs.lever.co/jobgether/4ceac44f-cd49-4749-86df-f8722b0a943d"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-18",
-   "title": "Red Team Engagement Manager, Information Security",
-   "url": "https://jobs.lever.co/jobgether/205b6fa7-1f54-44b5-bf16-fc769081d035"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-18",
-   "title": "Technical Support Engineer I",
-   "url": "https://jobs.lever.co/jobgether/13089357-d77f-46f0-8387-ebb891bcdec4"
-  },
-  {
-   "board": "lever/tryjeeves",
+   "board": "ashby/manychat",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "IT Systems Administrator",
-   "url": "https://jobs.lever.co/tryjeeves/feed47d4-1207-47bc-ab7b-ae6bdd863859"
-  },
-  {
-   "board": "lever/tryjeeves",
-   "first_seen": "2026-12-17",
-   "title": "Application Security Engineer",
-   "url": "https://jobs.lever.co/tryjeeves/650736f8-85d2-4da8-adab-a5f59d4e8300"
-  },
-  {
-   "board": "lever/swile",
-   "first_seen": "2026-12-17",
-   "title": "Senior Site Reliability Engineer (SRE)",
-   "url": "https://jobs.lever.co/swile/da48a613-ddea-416e-9556-faaf8dba70c8"
-  },
-  {
-   "board": "lever/oowlish",
-   "first_seen": "2026-12-17",
-   "title": "Azure Cloud Engineer",
-   "url": "https://jobs.lever.co/oowlish/e288861b-4713-4420-a429-74e355677da0"
-  },
-  {
-   "board": "lever/oowlish",
-   "first_seen": "2026-12-17",
-   "title": "AWS Cloud Engineer",
-   "url": "https://jobs.lever.co/oowlish/7ff8e1ee-4256-4f5b-a6a9-745072f5931c"
+   "reasons": [
+    "defense",
+    "security_plus",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 70,
+   "skills": [
+    "Security+",
+    "Networking",
+    "SIEM",
+    "EDR",
+    "Incident response",
+    "Cloud",
+    "Python",
+    "MITRE ATT&CK"
+   ],
+   "tier": "priority",
+   "title": "Security Operations Analyst",
+   "track": "defense",
+   "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
   },
   {
    "board": "lever/jobgether",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Network Build & Deployment Engineer",
-   "url": "https://jobs.lever.co/jobgether/faec0059-160d-4c3a-a930-3b0f37ae7124"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Customer Support Specialist, Freelance",
-   "url": "https://jobs.lever.co/jobgether/efcbd975-3023-4055-a765-e19e74bf0736"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Analista Segurança Sênior Pessoa com Deficiência",
-   "url": "https://jobs.lever.co/jobgether/d301ff6c-8afb-45cd-97d0-6d87deead86f"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Gestão de Identidade e Acesso (IAM) - Sênior",
-   "url": "https://jobs.lever.co/jobgether/c943b742-6d9f-45d1-b356-002b294db61b"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "DevSecOps Engineer",
-   "url": "https://jobs.lever.co/jobgether/bcb4a9c8-6fee-4d7e-8926-9fc8f3bd8d64"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Sr Staff Technical Incident Manager",
-   "url": "https://jobs.lever.co/jobgether/b8850dfa-521d-40ca-99b3-f3b308ddb785"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Pessoa Analista de Infraestrutura Sr",
-   "url": "https://jobs.lever.co/jobgether/b4e9c889-d80a-418a-bf4c-3d89906a973a"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Lead Java Software Engineer (Security Engineering)",
-   "url": "https://jobs.lever.co/jobgether/b41fb347-8e41-45c8-b626-bf8386648034"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Analista de Segurança da Informação Sr - DevSecOps, Vulnerabilidades e Riscos",
-   "url": "https://jobs.lever.co/jobgether/a5f09aaf-6bdf-4025-8055-eb0284e3a354"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Lead Security Cloud Engineer",
-   "url": "https://jobs.lever.co/jobgether/a42957a6-2b2f-4d64-a9d5-75ba3fad65a4"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Senior Site Reliability Engineer - Public Cloud",
-   "url": "https://jobs.lever.co/jobgether/a1be7543-6c60-4b33-bbbd-4317120096e7"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Principal, Security Architect",
-   "url": "https://jobs.lever.co/jobgether/a0979b28-c5ef-4c6d-b580-8d2787aee7be"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Senior Specialist, Cloud Engineer",
-   "url": "https://jobs.lever.co/jobgether/95432deb-7026-4958-a87a-4d1a20a139c8"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Technical Support Engineer - Bilingual English/Portuguese",
-   "url": "https://jobs.lever.co/jobgether/8ff63f8a-83a2-41f7-9331-f5a919a83967"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Network Operation Engineer",
-   "url": "https://jobs.lever.co/jobgether/838efc6a-629a-4c97-99ad-c21ed9cfa925"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Senior F5 WAF Security Consultant – Bilingual",
-   "url": "https://jobs.lever.co/jobgether/7fa5f56b-8d2b-414f-89a8-cf1b8d652bab"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Network Operation Engineer - AMRS Based Shift",
-   "url": "https://jobs.lever.co/jobgether/7e96ea89-38f3-4f54-ac18-f5c93e8b88a0"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Analista de Segurança da Informação Sr - IAM e PAM",
-   "url": "https://jobs.lever.co/jobgether/69e5892c-2ac2-44fe-9f02-1ff70399136e"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Azure Cloud Engineer",
-   "url": "https://jobs.lever.co/jobgether/67f87de7-3d5d-41df-bbe4-22a4b5476bb0"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Chief Java Software Engineer (Security Engineering)",
-   "url": "https://jobs.lever.co/jobgether/62300e71-0be0-48a3-93b3-3a4dd682c53d"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Service Desk Incident Coordinator",
-   "url": "https://jobs.lever.co/jobgether/5e537c19-36e8-4459-8e63-3d470ff9ce6f"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Senior Java Software Engineer (Security Engineering)",
-   "url": "https://jobs.lever.co/jobgether/588e021b-6d2e-4419-95dc-3e1ff0a698fa"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "english",
+    "systems",
+    "support_path",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 62,
+   "skills": [
+    "Linux",
+    "Firewall",
+    "English"
+   ],
+   "tier": "priority",
    "title": "(Fluent English) L2 Technical Support Consultant",
+   "track": "infra_security",
    "url": "https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91"
   },
   {
    "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Security Program Team Lead",
-   "url": "https://jobs.lever.co/jobgether/3d225667-02aa-4ced-b13b-5ccbeabec180"
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 55,
+   "skills": [
+    "Linux",
+    "Cloud",
+    "English"
+   ],
+   "tier": "priority",
+   "title": "SAP S/4 HANA Security BASIS Consultant",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/7b0ae31f-3619-44e2-9d52-156cea2314e5"
   },
   {
    "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Chief Security Cloud Engineer",
-   "url": "https://jobs.lever.co/jobgether/2bc9b4d3-25a0-45fb-a03e-c01f8a79d586"
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 50,
+   "skills": [
+    "Linux",
+    "Networking",
+    "SIEM",
+    "EDR",
+    "Incident response",
+    "Cloud",
+    "Python",
+    "MITRE ATT&CK"
+   ],
+   "tier": "priority",
+   "title": "ANALISTA DE CIBERSEGURANÇA",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
   },
   {
-   "board": "lever/jobgether",
+   "board": "lever/oowlish",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Microsoft 365 Security Engineer – Intune & DLP Specialist",
-   "url": "https://jobs.lever.co/jobgether/2796a665-a7c6-4ab2-8416-4059d6549657"
+   "reasons": [
+    "infra_security",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 50,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "Windows Server",
+    "IAM",
+    "English"
+   ],
+   "tier": "priority",
+   "title": "Azure Cloud Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/oowlish/e288861b-4713-4420-a429-74e355677da0"
   },
   {
-   "board": "lever/jobgether",
+   "board": "lever/oowlish",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Senior Cloud Infrastructure Engineer",
-   "url": "https://jobs.lever.co/jobgether/1fe3124d-739d-434c-ba2e-61adc222d6d8"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Customer Support Specialist",
-   "url": "https://jobs.lever.co/jobgether/1b78c3a3-9186-4baa-89c1-38fe1a3b74f5"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Analista de Employer Branding Sênior - Redes Sociais",
-   "url": "https://jobs.lever.co/jobgether/16c5e619-8aa0-470e-b4f3-2cf7c415743e"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
-   "title": "Legal Assistant | Legal & Litigation Support Specialist",
-   "url": "https://jobs.lever.co/jobgether/055aa937-7e59-4889-b02a-925778df3523"
-  },
-  {
-   "board": "lever/jobgether",
-   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 50,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "Python",
+    "IAM",
+    "English"
+   ],
+   "tier": "priority",
    "title": "AWS Cloud Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/oowlish/7ff8e1ee-4256-4f5b-a6a9-745072f5931c"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 50,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "IAM",
+    "English"
+   ],
+   "tier": "priority",
+   "title": "Azure Cloud Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/67f87de7-3d5d-41df-bbe4-22a4b5476bb0"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 50,
+   "skills": [
+    "Networking",
+    "Python",
+    "MITRE ATT&CK"
+   ],
+   "tier": "priority",
+   "title": "Chief Java Software Engineer (Security Engineering)",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/62300e71-0be0-48a3-93b3-3a4dd682c53d"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 50,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "Python",
+    "IAM",
+    "English"
+   ],
+   "tier": "priority",
+   "title": "AWS Cloud Engineer",
+   "track": "infra_security",
    "url": "https://jobs.lever.co/jobgether/04af50c0-f653-4a61-86df-6c80bde8aef5"
   },
   {
-   "board": "lever/base-flowa",
+   "board": "greenhouse/inter",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Analista de Infraestrutura (SysOps/DevOps/SRE) Sr.",
-   "url": "https://jobs.lever.co/base-flowa/2636715f-867f-4426-9744-d6b9fce201df"
+   "reasons": [
+    "security",
+    "mid",
+    "security_plus",
+    "english",
+    "metro"
+   ],
+   "remote_hint": false,
+   "score": 48,
+   "skills": [
+    "Security+",
+    "English"
+   ],
+   "tier": "priority",
+   "title": "CYBER SECURITY ANALYST II | GRC TI MG",
+   "track": "security",
+   "url": "https://job-boards.greenhouse.io/inter/jobs/4760821005"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 45,
+   "skills": [
+    "Networking",
+    "Firewall"
+   ],
+   "tier": "priority",
+   "title": "Network Build & Deployment Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/faec0059-160d-4c3a-a930-3b0f37ae7124"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 45,
+   "skills": [
+    "Networking",
+    "Firewall",
+    "Python"
+   ],
+   "tier": "priority",
+   "title": "Network Operation Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/838efc6a-629a-4c97-99ad-c21ed9cfa925"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 45,
+   "skills": [
+    "Networking",
+    "Firewall",
+    "Python"
+   ],
+   "tier": "priority",
+   "title": "Network Operation Engineer - AMRS Based Shift",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/7e96ea89-38f3-4f54-ac18-f5c93e8b88a0"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "english",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 45,
+   "skills": [
+    "SIEM",
+    "EDR",
+    "IAM",
+    "English"
+   ],
+   "tier": "priority",
+   "title": "Microsoft 365 Security Engineer – Intune & DLP Specialist",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/2796a665-a7c6-4ab2-8416-4059d6549657"
+  },
+  {
+   "board": "lever/ciandt",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 44,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "Python",
+    "English"
+   ],
+   "tier": "priority",
+   "title": "[Job-33052] Master DevOps, Brazil",
+   "track": "infra",
+   "url": "https://jobs.lever.co/ciandt/ad10bf36-ce0c-4872-b2b0-c3f55258ca22"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "systems",
+    "support_path",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 43,
+   "skills": [
+    "Linux",
+    "Networking",
+    "SIEM",
+    "Cloud"
+   ],
+   "tier": "priority",
+   "title": "Technical Support Engineer - Bilingual English/Portuguese",
+   "track": "support",
+   "url": "https://jobs.lever.co/jobgether/8ff63f8a-83a2-41f7-9331-f5a919a83967"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 40,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "priority",
+   "title": "Cybersecurity Analytics Automation Engineer",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/f1a9e5bd-6214-4b39-aeb3-6c79c20bb255"
+  },
+  {
+   "board": "lever/tryjeeves",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 40,
+   "skills": [
+    "Incident response",
+    "Cloud",
+    "Python",
+    "IAM"
+   ],
+   "tier": "priority",
+   "title": "Application Security Engineer",
+   "track": "security",
+   "url": "https://jobs.lever.co/tryjeeves/650736f8-85d2-4da8-adab-a5f59d4e8300"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 40,
+   "skills": [
+    "Incident response",
+    "Cloud",
+    "Python",
+    "IAM"
+   ],
+   "tier": "priority",
+   "title": "DevSecOps Engineer",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/bcb4a9c8-6fee-4d7e-8926-9fc8f3bd8d64"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "english",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 40,
+   "skills": [
+    "SIEM",
+    "EDR",
+    "Incident response",
+    "Cloud",
+    "Python",
+    "MITRE ATT&CK",
+    "English"
+   ],
+   "tier": "priority",
+   "title": "Chief Security Cloud Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/2bc9b4d3-25a0-45fb-a03e-c01f8a79d586"
+  },
+  {
+   "board": "greenhouse/capco",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "english",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 40,
+   "skills": [
+    "Cloud",
+    "Python",
+    "IAM",
+    "English"
+   ],
+   "tier": "priority",
+   "title": "Arquiteto de Soluções AWS/Azure DevOps - COM INGLÊS | REMOTO",
+   "track": "infra_security",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8476363"
+  },
+  {
+   "board": "greenhouse/capco",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "english",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 40,
+   "skills": [
+    "Cloud",
+    "Python",
+    "IAM",
+    "English"
+   ],
+   "tier": "priority",
+   "title": "AWS/Azure DevOps - COM INGLÊS | REMOTO",
+   "track": "infra_security",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8476297"
+  },
+  {
+   "board": "greenhouse/c6bank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "defense",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": 40,
+   "skills": [
+    "Networking",
+    "Incident response",
+    "Firewall",
+    "Cloud",
+    "IAM"
+   ],
+   "tier": "priority",
+   "title": "Cloud Security Specialist (GCP) | SECOPS",
+   "track": "defense",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4757910005"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 39,
+   "skills": [
+    "Linux",
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "DevOps Implementation Specialist",
+   "track": "infra",
+   "url": "https://jobs.lever.co/jobgether/288d48c8-9dff-4139-b684-36bda18bf8e7"
+  },
+  {
+   "board": "lever/tryjeeves",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "systems",
+    "support_path"
+   ],
+   "remote_hint": false,
+   "score": 36,
+   "skills": [
+    "Networking",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "IT Systems Administrator",
+   "track": "infra",
+   "url": "https://jobs.lever.co/tryjeeves/feed47d4-1207-47bc-ab7b-ae6bdd863859"
   },
   {
    "board": "ashby/tako",
+   "description_used": true,
    "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": 35,
+   "skills": [
+    "Networking",
+    "SIEM",
+    "EDR",
+    "Incident response",
+    "Firewall",
+    "Cloud",
+    "Python",
+    "IAM"
+   ],
+   "tier": "review",
    "title": "Cybersecurity Engineer",
+   "track": "security",
    "url": "https://jobs.ashbyhq.com/tako/27d5d3dc-1053-41ad-aef0-587de2d645bb"
   },
   {
-   "board": "ashby/nubank",
-   "first_seen": "2026-12-17",
-   "title": "Lead Security Engineer - On-Premises and CloudNetwork",
-   "url": "https://jobs.ashbyhq.com/nubank/c08caec2-8a70-4e2a-9dc7-ba1cef20a9f5"
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "support_path",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 33,
+   "skills": [],
+   "tier": "review",
+   "title": "Technical Support Engineer I",
+   "track": "support",
+   "url": "https://jobs.lever.co/jobgether/13089357-d77f-46f0-8387-ebb891bcdec4"
   },
   {
-   "board": "ashby/nubank",
+   "board": "greenhouse/c6bank",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Senior Manager - Insider Threat Defense",
-   "url": "https://jobs.ashbyhq.com/nubank/c004572e-3438-4200-a86d-1c3b64acb6ac"
+   "reasons": [
+    "defense",
+    "mid",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": 33,
+   "skills": [
+    "Networking",
+    "SIEM",
+    "Incident response",
+    "Firewall",
+    "Cloud",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Cloud Security Engineer Pleno (GCP) | Splunk SecOps",
+   "track": "defense",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4757924005"
   },
   {
-   "board": "ashby/nubank",
+   "board": "greenhouse/encora10",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Lead Security Engineer - Runtime Security",
-   "url": "https://jobs.ashbyhq.com/nubank/ba3afe5b-f45a-4765-8ba6-5f6b5ba1b574"
-  },
-  {
-   "board": "ashby/nubank",
-   "first_seen": "2026-12-17",
-   "title": "Lead Security Engineer - GRC",
-   "url": "https://jobs.ashbyhq.com/nubank/b4338f62-1814-4650-a873-40fb4aefc5cf"
-  },
-  {
-   "board": "ashby/nubank",
-   "first_seen": "2026-12-17",
-   "title": "AI Security Manager",
-   "url": "https://jobs.ashbyhq.com/nubank/4cd7c49f-9ba9-4eef-a712-3fd8ce2ddf26"
-  },
-  {
-   "board": "ashby/manychat",
-   "first_seen": "2026-12-17",
-   "title": "Security Operations Analyst",
-   "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
-  },
-  {
-   "board": "ashby/breakmark",
-   "first_seen": "2026-12-17",
-   "title": "Head of Security (CISO)",
-   "url": "https://jobs.ashbyhq.com/breakmark/a956615e-024f-424c-81b4-abf4b9aac31a"
-  },
-  {
-   "board": "ashby/avra",
-   "first_seen": "2026-12-17",
-   "title": "Member of Technical Staff | Security",
-   "url": "https://jobs.ashbyhq.com/avra/5a031e53-7805-4d5e-a07a-edf0cf51bd85"
+   "reasons": [
+    "infra_security",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": 30,
+   "skills": [
+    "Networking",
+    "Incident response",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Site Reliability Engineer (SRE)",
+   "track": "infra_security",
+   "url": "https://job-boards.greenhouse.io/encora10/jobs/5328422007"
   },
   {
    "board": "ashby/articul8",
+   "description_used": true,
    "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
    "title": "Infrastructure Engineer (Brazil)",
+   "track": "infra",
    "url": "https://jobs.ashbyhq.com/articul8/bcab484a-1557-4656-b464-02cca66a32ed"
   },
   {
    "board": "ashby/articul8",
+   "description_used": true,
    "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 29,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
    "title": "Infrastructure Engineer (India)",
+   "track": "infra",
    "url": "https://jobs.ashbyhq.com/articul8/0092cc6c-3681-4c56-8cdb-53fa637b1f6a"
   },
   {
-   "board": "ashby/skydropx",
-   "first_seen": "2026-12-17",
-   "title": "Quality Assurance (Support)",
-   "url": "https://jobs.ashbyhq.com/Skydropx/a64baf24-01cc-4744-a1e7-6187d03358a7"
-  },
-  {
-   "board": "ashby/skydropx",
-   "first_seen": "2026-12-17",
-   "title": "Business Support Analyst (Helpdesk & IT)",
-   "url": "https://jobs.ashbyhq.com/Skydropx/0216d992-1247-4746-aca3-f0af88e50fd0"
-  },
-  {
-   "board": "ashby/payward",
-   "first_seen": "2026-12-17",
-   "title": "Staff Site Reliability Engineer - Dev Platform",
-   "url": "https://jobs.ashbyhq.com/Payward/e24e55c7-a5dc-40c5-ac58-bd09284ca87e"
-  },
-  {
-   "board": "greenhouse/xpinc",
-   "first_seen": "2026-12-17",
-   "title": "Analista de Suporte - Serviços Financeiros | Vaga exclusiva para Pessoa com Deficiência",
-   "url": "https://job-boards.greenhouse.io/xpinc/jobs/8790772002"
-  },
-  {
-   "board": "greenhouse/wpp",
-   "first_seen": "2026-12-17",
-   "title": "Technical Security Governance Lead - Exposure Management",
-   "url": "https://job-boards.greenhouse.io/wpp/jobs/8949620002"
-  },
-  {
-   "board": "greenhouse/tenableinc",
-   "first_seen": "2026-12-17",
-   "title": "Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo (Remote)",
-   "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5511752008"
-  },
-  {
-   "board": "greenhouse/sezzle",
-   "first_seen": "2026-12-17",
-   "title": "Manager, Tier 2 Support",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8164464003"
-  },
-  {
-   "board": "greenhouse/sezzle",
-   "first_seen": "2026-12-17",
-   "title": "Senior Security Engineer, Network & Zero Trust",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8032194003"
-  },
-  {
-   "board": "greenhouse/sezzle",
-   "first_seen": "2026-12-17",
-   "title": "Senior Software Engineer, Security Platform",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031669003"
-  },
-  {
-   "board": "greenhouse/sezzle",
-   "first_seen": "2026-12-17",
-   "title": "Senior Security Engineer, Detection & Response",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031469003"
-  },
-  {
-   "board": "greenhouse/sezzle",
-   "first_seen": "2026-12-17",
-   "title": "Principal Infrastructure Engineer",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7993258003"
-  },
-  {
-   "board": "greenhouse/sezzle",
-   "first_seen": "2026-12-17",
-   "title": "Senior Site Reliability Engineer",
-   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7612267003"
-  },
-  {
    "board": "greenhouse/quintoandar",
+   "description_used": true,
    "first_seen": "2026-12-17",
+   "reasons": [
+    "security"
+   ],
+   "remote_hint": false,
+   "score": 25,
+   "skills": [
+    "Incident response"
+   ],
+   "tier": "review",
    "title": "Grupo QuintoAndar | Analista de Segurança Corporativa",
+   "track": "security",
    "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4472985009"
   },
   {
    "board": "greenhouse/quintoandar",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Grupo QuintoAndar | Senior Security Engineer - Endpoint Security",
-   "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4471377009"
-  },
-  {
-   "board": "greenhouse/quintoandar",
-   "first_seen": "2026-12-17",
-   "title": "Grupo QuintoAndar | Senior Offensive Security Engineer",
-   "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4467682009"
-  },
-  {
-   "board": "greenhouse/quintoandar",
-   "first_seen": "2026-12-17",
+   "reasons": [
+    "security"
+   ],
+   "remote_hint": false,
+   "score": 25,
+   "skills": [
+    "IAM"
+   ],
+   "tier": "review",
    "title": "Grupo QuintoAndar | Information Security Specialist - IAM",
+   "track": "security",
    "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4452400009"
   },
   {
-   "board": "greenhouse/quintoandar",
+   "board": "lever/watchguard",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Grupo QuintoAndar | Senior Site Reliability Engineer",
-   "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4249527009"
-  },
-  {
-   "board": "greenhouse/knowbe4",
-   "first_seen": "2026-12-17",
-   "title": "IT Core Support (Position located in São Paulo) (Fluent in English)",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986914002"
-  },
-  {
-   "board": "greenhouse/knowbe4",
-   "first_seen": "2026-12-17",
-   "title": "Staff Site Reliability Engineer (Remote in Brazil)",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857082002"
-  },
-  {
-   "board": "greenhouse/knowbe4",
-   "first_seen": "2026-12-17",
-   "title": "Snr. Site Reliability Engineer (Remote in Brazil)",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857067002"
-  },
-  {
-   "board": "greenhouse/inter",
-   "first_seen": "2026-12-17",
-   "title": "CYBER SECURITY ANALYST II | GRC TI MG",
-   "url": "https://job-boards.greenhouse.io/inter/jobs/4760821005"
-  },
-  {
-   "board": "greenhouse/gympass",
-   "first_seen": "2026-12-17",
-   "title": "Analista de Suporte ao Cliente (CX) - Vaga Afirmativa para Pessoas com Deficiência",
-   "url": "https://job-boards.greenhouse.io/gympass/jobs/8986574002"
-  },
-  {
-   "board": "greenhouse/gympass",
-   "first_seen": "2026-12-17",
-   "title": "Staff Corporate Network Engineer | CorpIT",
-   "url": "https://job-boards.greenhouse.io/gympass/jobs/8949998002"
-  },
-  {
-   "board": "greenhouse/getnet",
-   "first_seen": "2026-12-17",
-   "title": "Senior Implementation Support Analyst",
-   "url": "https://job-boards.greenhouse.io/getnet/jobs/4860649101"
-  },
-  {
-   "board": "greenhouse/encora10",
-   "first_seen": "2026-12-17",
-   "title": "Senior Site Reliability Engineer (SRE) – Application Observability & Readiness (Azure)",
-   "url": "https://job-boards.greenhouse.io/encora10/jobs/5250992007"
+   "reasons": [
+    "infra",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": 24,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "DevOps Engineer",
+   "track": "infra",
+   "url": "https://jobs.lever.co/watchguard/b698ed83-2778-4841-893e-a5dd310abd7d"
   },
   {
    "board": "greenhouse/c6bank",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Cloud Security Engineer Pleno (GCP) | Splunk SecOps",
-   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4757924005"
-  },
-  {
-   "board": "greenhouse/c6bank",
-   "first_seen": "2026-12-17",
-   "title": "Cloud Security Specialist (GCP) | SECOPS",
-   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4757910005"
-  },
-  {
-   "board": "greenhouse/c6bank",
-   "first_seen": "2026-12-17",
-   "title": "Sênior Cloud Security Engineer (AWS) | SECOPS",
-   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4757873005"
-  },
-  {
-   "board": "greenhouse/c6bank",
-   "first_seen": "2026-12-17",
+   "reasons": [
+    "defense",
+    "mid"
+   ],
+   "remote_hint": false,
+   "score": 23,
+   "skills": [
+    "EDR",
+    "Windows Server"
+   ],
+   "tier": "review",
    "title": "Microsoft Security Engineer Pleno | SECOPS",
+   "track": "defense",
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4741483005"
   },
   {
-   "board": "greenhouse/c6bank",
+   "board": "lever/jobgether",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Especialista em Engenharia de Plataforma com foco em GCP | SRE Experience",
-   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4739905005"
+   "reasons": [
+    "support",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 21,
+   "skills": [],
+   "tier": "review",
+   "title": "Legal Assistant | Legal & Litigation Support Specialist",
+   "track": "support",
+   "url": "https://jobs.lever.co/jobgether/055aa937-7e59-4889-b02a-925778df3523"
+  },
+  {
+   "board": "greenhouse/knowbe4",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 21,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Snr. Site Reliability Engineer (Remote in Brazil)",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857067002"
   },
   {
    "board": "greenhouse/c6bank",
+   "description_used": true,
    "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security"
+   ],
+   "remote_hint": false,
+   "score": 20,
+   "skills": [
+    "SIEM",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
    "title": "SRE | Site Reliability Engineering",
+   "track": "infra_security",
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4732405005"
   },
   {
-   "board": "greenhouse/c6bank",
+   "board": "lever/jobgether",
+   "description_used": true,
    "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 15,
+   "skills": [
+    "Linux",
+    "Networking",
+    "Firewall",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Analista Segurança Sênior Pessoa com Deficiência",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/d301ff6c-8afb-45cd-97d0-6d87deead86f"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 15,
+   "skills": [
+    "Networking",
+    "Firewall",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Senior F5 WAF Security Consultant – Bilingual",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/7fa5f56b-8d2b-414f-89a8-cf1b8d652bab"
+  },
+  {
+   "board": "greenhouse/c6bank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra"
+   ],
+   "remote_hint": false,
+   "score": 14,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "SRE | Developer Platform / Polymer",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4712712005"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "support_path",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 12,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Security Program Team Lead",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/3d225667-02aa-4ced-b13b-5ccbeabec180"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 10,
+   "skills": [
+    "Networking",
+    "Python",
+    "MITRE ATT&CK"
+   ],
+   "tier": "review",
+   "title": "Lead Java Software Engineer (Security Engineering)",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/b41fb347-8e41-45c8-b626-bf8386648034"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 10,
+   "skills": [
+    "Networking",
+    "Incident response",
+    "Cloud",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Senior Specialist, Cloud Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/95432deb-7026-4958-a87a-4d1a20a139c8"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 10,
+   "skills": [
+    "Networking",
+    "Python",
+    "MITRE ATT&CK"
+   ],
+   "tier": "review",
+   "title": "Senior Java Software Engineer (Security Engineering)",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/588e021b-6d2e-4419-95dc-3e1ff0a698fa"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 10,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "Python",
+    "IAM",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Senior DevOps Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/5813dc7d-1bba-4a10-9f90-8b20b22f4432"
+  },
+  {
+   "board": "ashby/avra",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 10,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "Python",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Member of Technical Staff | Security",
+   "track": "security",
+   "url": "https://jobs.ashbyhq.com/avra/5a031e53-7805-4d5e-a07a-edf0cf51bd85"
+  },
+  {
+   "board": "greenhouse/sezzle",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 10,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Senior Software Engineer, Security Platform",
+   "track": "security",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031669003"
+  },
+  {
+   "board": "greenhouse/sezzle",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 10,
+   "skills": [
+    "Linux",
+    "SIEM",
+    "EDR",
+    "Incident response",
+    "Cloud",
+    "Python",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Senior Security Engineer, Detection & Response",
+   "track": "security",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031469003"
+  },
+  {
+   "board": "greenhouse/gympass",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 10,
+   "skills": [
+    "Networking",
+    "Incident response",
+    "Firewall",
+    "Cloud",
+    "Python",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Staff Corporate Network Engineer | CorpIT",
+   "track": "infra_security",
+   "url": "https://job-boards.greenhouse.io/gympass/jobs/8949998002"
+  },
+  {
+   "board": "greenhouse/clara",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "english",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 10,
+   "skills": [
+    "Networking",
+    "Cloud",
+    "Python",
+    "IAM",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Staff DevOps Engineer (Ingeniero DevOps Staff) - Remote First",
+   "track": "infra_security",
+   "url": "https://job-boards.greenhouse.io/clara/jobs/5314291007"
+  },
+  {
+   "board": "greenhouse/bees",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "mid",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": 9,
+   "skills": [
+    "Networking",
+    "Incident response",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Intermediate Site Reliability Engineer",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/bees/jobs/8938241002"
+  },
+  {
+   "board": "ashby/skydropx",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support"
+   ],
+   "remote_hint": false,
+   "score": 6,
+   "skills": [],
+   "tier": "review",
+   "title": "Quality Assurance (Support)",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/Skydropx/a64baf24-01cc-4744-a1e7-6187d03358a7"
+  },
+  {
+   "board": "greenhouse/xpinc",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support"
+   ],
+   "remote_hint": false,
+   "score": 6,
+   "skills": [],
+   "tier": "review",
+   "title": "Analista de Suporte - Serviços Financeiros | Vaga exclusiva para Pessoa com Deficiência",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/xpinc/jobs/8790772002"
+  },
+  {
+   "board": "greenhouse/knowbe4",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support"
+   ],
+   "remote_hint": false,
+   "score": 6,
+   "skills": [],
+   "tier": "review",
+   "title": "IT Core Support (Position located in São Paulo) (Fluent in English)",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986914002"
+  },
+  {
+   "board": "greenhouse/jusbrasil",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support"
+   ],
+   "remote_hint": false,
+   "score": 6,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Analista de TI",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/jusbrasil/jobs/6251349004"
+  },
+  {
+   "board": "greenhouse/gympass",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support"
+   ],
+   "remote_hint": false,
+   "score": 6,
+   "skills": [],
+   "tier": "review",
+   "title": "Analista de Suporte ao Cliente (CX) - Vaga Afirmativa para Pessoas com Deficiência",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/gympass/jobs/8986574002"
+  },
+  {
+   "board": "greenhouse/capco",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support"
+   ],
+   "remote_hint": false,
+   "score": 6,
+   "skills": [],
+   "tier": "review",
+   "title": "Analista de Sistemas I - Híbrido Macaé/Rio de Janeiro",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8328720"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "senior",
+    "english",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 5,
+   "skills": [
+    "IAM",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Red Team Engagement Manager, Information Security",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/205b6fa7-1f54-44b5-bf16-fc769081d035"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 5,
+   "skills": [
+    "Linux",
+    "Networking",
+    "Cloud",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Pessoa Analista de Infraestrutura Sr",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/b4e9c889-d80a-418a-bf4c-3d89906a973a"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "english",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 5,
+   "skills": [
+    "Incident response",
+    "Cloud",
+    "IAM",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Principal, Security Architect",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/a0979b28-c5ef-4c6d-b580-8d2787aee7be"
+  },
+  {
+   "board": "ashby/nubank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 5,
+   "skills": [
+    "Linux",
+    "Networking",
+    "Incident response",
+    "Firewall",
+    "Cloud",
+    "Python",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Lead Security Engineer - On-Premises and CloudNetwork",
+   "track": "infra_security",
+   "url": "https://jobs.ashbyhq.com/nubank/c08caec2-8a70-4e2a-9dc7-ba1cef20a9f5"
+  },
+  {
+   "board": "ashby/nubank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "english",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 5,
+   "skills": [
+    "Cloud",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Lead Security Engineer - GRC",
+   "track": "security",
+   "url": "https://jobs.ashbyhq.com/nubank/b4338f62-1814-4650-a873-40fb4aefc5cf"
+  },
+  {
+   "board": "greenhouse/sezzle",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 5,
+   "skills": [
+    "Networking",
+    "SIEM",
+    "Incident response",
+    "Firewall",
+    "Cloud",
+    "Python",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Senior Security Engineer, Network & Zero Trust",
+   "track": "infra_security",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8032194003"
+  },
+  {
+   "board": "greenhouse/sezzle",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 5,
+   "skills": [
+    "Linux",
+    "Networking",
+    "Incident response",
+    "Cloud",
+    "Python",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Principal Infrastructure Engineer",
+   "track": "infra_security",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7993258003"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [
+    "Python",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Gestão de Identidade e Acesso (IAM) - Sênior",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/c943b742-6d9f-45d1-b356-002b294db61b"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [
+    "Incident response",
+    "Cloud",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Analista de Segurança da Informação Sr - DevSecOps, Vulnerabilidades e Riscos",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/a5f09aaf-6bdf-4025-8055-eb0284e3a354"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "english",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [
+    "SIEM",
+    "EDR",
+    "Incident response",
+    "Cloud",
+    "Python",
+    "MITRE ATT&CK",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Lead Security Cloud Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/a42957a6-2b2f-4d64-a9d5-75ba3fad65a4"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [
+    "Incident response",
+    "Windows Server",
+    "Python",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Analista de Segurança da Informação Sr - IAM e PAM",
+   "track": "security",
+   "url": "https://jobs.lever.co/jobgether/69e5892c-2ac2-44fe-9f02-1ff70399136e"
+  },
+  {
+   "board": "ashby/nubank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [
+    "Incident response"
+   ],
+   "tier": "review",
+   "title": "Lead Security Engineer - Runtime Security",
+   "track": "security",
+   "url": "https://jobs.ashbyhq.com/nubank/ba3afe5b-f45a-4765-8ba6-5f6b5ba1b574"
+  },
+  {
+   "board": "ashby/nubank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [
+    "Incident response"
+   ],
+   "tier": "review",
+   "title": "AI Security Manager",
+   "track": "security",
+   "url": "https://jobs.ashbyhq.com/nubank/4cd7c49f-9ba9-4eef-a712-3fd8ce2ddf26"
+  },
+  {
+   "board": "ashby/breakmark",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 0,
+   "skills": [
+    "SIEM",
+    "Incident response",
+    "Cloud",
+    "Python",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Head of Security (CISO)",
+   "track": "security",
+   "url": "https://jobs.ashbyhq.com/breakmark/a956615e-024f-424c-81b4-abf4b9aac31a"
+  },
+  {
+   "board": "greenhouse/c6bank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "defense",
+    "senior",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": 0,
+   "skills": [
+    "Networking",
+    "Incident response",
+    "Cloud",
+    "IAM"
+   ],
+   "tier": "review",
+   "title": "Sênior Cloud Security Engineer (AWS) | SECOPS",
+   "track": "defense",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4757873005"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -1,
+   "skills": [
+    "Linux",
+    "Networking",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Pessoa DevOps Sênior",
+   "track": "infra",
+   "url": "https://jobs.lever.co/jobgether/bd3b5e36-9890-42ab-80f7-a49394df7bb8"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -1,
+   "skills": [
+    "Linux",
+    "Networking",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Pessoa SRE Sênior (Site Reliability Engineer)",
+   "track": "infra",
+   "url": "https://jobs.lever.co/jobgether/b9662eb1-e177-41b3-9421-464e4a821af7"
+  },
+  {
+   "board": "greenhouse/bees",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "mid"
+   ],
+   "remote_hint": false,
+   "score": -1,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Intermediate Support Analyst",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/bees/jobs/8690833002"
+  },
+  {
+   "board": "greenhouse/abinbev",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "mid"
+   ],
+   "remote_hint": false,
+   "score": -1,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Intermediate Support Analyst",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/abinbev/jobs/8690831002"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -5,
+   "skills": [
+    "Incident response",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Senior Cloud Infrastructure Engineer",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/jobgether/1fe3124d-739d-434c-ba2e-61adc222d6d8"
+  },
+  {
+   "board": "lever/base-flowa",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "english",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": -5,
+   "skills": [
+    "Linux",
+    "Networking",
+    "Incident response",
+    "Cloud",
+    "Python",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Analista de Infraestrutura (SysOps/DevOps/SRE) Sr.",
+   "track": "infra_security",
+   "url": "https://jobs.lever.co/base-flowa/2636715f-867f-4426-9744-d6b9fce201df"
+  },
+  {
+   "board": "greenhouse/c6bank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "english",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": -5,
+   "skills": [
+    "Networking",
+    "Firewall",
+    "Cloud",
+    "English"
+   ],
+   "tier": "review",
    "title": "Especialista de Infraestrutura - Network Engineer | Infrastructure Serv",
+   "track": "infra_security",
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4713767005"
   },
   {
    "board": "greenhouse/c6bank",
+   "description_used": true,
    "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "english",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": -5,
+   "skills": [
+    "Networking",
+    "Firewall",
+    "Cloud",
+    "English"
+   ],
+   "tier": "review",
    "title": "Analista de Infraestrutura Sênior | Infrastructure Serv",
+   "track": "infra_security",
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4713765005"
   },
   {
-   "board": "greenhouse/c6bank",
-   "first_seen": "2026-12-17",
-   "title": "SRE | Developer Platform / Polymer",
-   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4712712005"
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -9,
+   "skills": [
+    "Linux",
+    "Networking",
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Consultor Senior en Gestión de Vulnerabilidades",
+   "track": "support",
+   "url": "https://jobs.lever.co/jobgether/4ceac44f-cd49-4749-86df-f8722b0a943d"
   },
   {
-   "board": "greenhouse/c6bank",
+   "board": "lever/jobgether",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Sr Cyber Engineer | Atom Security - Squads",
-   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4699233005"
+   "reasons": [
+    "support",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -9,
+   "skills": [
+    "Networking",
+    "Incident response",
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Sr Staff Technical Incident Manager",
+   "track": "support",
+   "url": "https://jobs.lever.co/jobgether/b8850dfa-521d-40ca-99b3-f3b308ddb785"
   },
   {
-   "board": "greenhouse/bees",
+   "board": "lever/jobgether",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Intermediate Site Reliability Engineer",
-   "url": "https://job-boards.greenhouse.io/bees/jobs/8938241002"
+   "reasons": [
+    "support",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -9,
+   "skills": [
+    "Linux",
+    "Incident response",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Senior Site Reliability Engineer - Public Cloud",
+   "track": "support",
+   "url": "https://jobs.lever.co/jobgether/a1be7543-6c60-4b33-bbbd-4317120096e7"
   },
   {
-   "board": "greenhouse/bees",
+   "board": "ashby/payward",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Intermediate Support Analyst",
-   "url": "https://job-boards.greenhouse.io/bees/jobs/8690833002"
+   "reasons": [
+    "support",
+    "senior",
+    "systems",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -9,
+   "skills": [
+    "Networking",
+    "Incident response",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Staff Site Reliability Engineer - Dev Platform",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/Payward/e24e55c7-a5dc-40c5-ac58-bd09284ca87e"
+  },
+  {
+   "board": "greenhouse/quintoandar",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior",
+    "english"
+   ],
+   "remote_hint": false,
+   "score": -10,
+   "skills": [
+    "SIEM",
+    "EDR",
+    "Cloud",
+    "Python",
+    "English"
+   ],
+   "tier": "review",
+   "title": "Grupo QuintoAndar | Senior Security Engineer - Endpoint Security",
+   "track": "security",
+   "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4471377009"
   },
   {
    "board": "greenhouse/agibank",
+   "description_used": true,
    "first_seen": "2026-12-17",
+   "reasons": [
+    "infra_security",
+    "senior",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": -10,
+   "skills": [
+    "Networking",
+    "Firewall",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
    "title": "Senior Network Engineer - Campinas/SP",
+   "track": "infra_security",
    "url": "https://job-boards.greenhouse.io/agibank/jobs/5510675008"
   },
   {
-   "board": "greenhouse/abinbev",
+   "board": "lever/swile",
+   "description_used": true,
    "first_seen": "2026-12-17",
-   "title": "Intermediate Support Analyst",
-   "url": "https://job-boards.greenhouse.io/abinbev/jobs/8690831002"
+   "reasons": [
+    "infra",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -11,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Senior Site Reliability Engineer (SRE)",
+   "track": "infra",
+   "url": "https://jobs.lever.co/swile/da48a613-ddea-416e-9556-faaf8dba70c8"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -11,
+   "skills": [],
+   "tier": "review",
+   "title": "Analista de Employer Branding Sênior - Redes Sociais",
+   "track": "infra",
+   "url": "https://jobs.lever.co/jobgether/16c5e619-8aa0-470e-b4f3-2cf7c415743e"
+  },
+  {
+   "board": "greenhouse/wpp",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior"
+   ],
+   "remote_hint": false,
+   "score": -15,
+   "skills": [],
+   "tier": "review",
+   "title": "Technical Security Governance Lead - Exposure Management",
+   "track": "security",
+   "url": "https://job-boards.greenhouse.io/wpp/jobs/8949620002"
+  },
+  {
+   "board": "greenhouse/quintoandar",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior"
+   ],
+   "remote_hint": false,
+   "score": -15,
+   "skills": [
+    "SIEM",
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Grupo QuintoAndar | Senior Offensive Security Engineer",
+   "track": "security",
+   "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4467682009"
+  },
+  {
+   "board": "greenhouse/c6bank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "security",
+    "senior"
+   ],
+   "remote_hint": false,
+   "score": -15,
+   "skills": [
+    "SIEM",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Sr Cyber Engineer | Atom Security - Squads",
+   "track": "security",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4699233005"
+  },
+  {
+   "board": "greenhouse/sezzle",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "senior",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": -16,
+   "skills": [
+    "Networking"
+   ],
+   "tier": "review",
+   "title": "Manager, Tier 2 Support",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/8164464003"
+  },
+  {
+   "board": "greenhouse/c6bank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "senior",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": -16,
+   "skills": [
+    "Linux",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Especialista em Engenharia de Plataforma com foco em GCP | SRE Experience",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4739905005"
+  },
+  {
+   "board": "greenhouse/c6bank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "senior",
+    "systems"
+   ],
+   "remote_hint": false,
+   "score": -16,
+   "skills": [
+    "Linux",
+    "Networking",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Especialista DevOps | Technology Platform Engineering",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/c6bank/jobs/4733325005"
+  },
+  {
+   "board": "ashby/nubank",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -19,
+   "skills": [
+    "SIEM",
+    "Incident response",
+    "Cloud",
+    "MITRE ATT&CK"
+   ],
+   "tier": "review",
+   "title": "Senior Manager - Insider Threat Defense",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/nubank/c004572e-3438-4200-a86d-1c3b64acb6ac"
+  },
+  {
+   "board": "greenhouse/sezzle",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -19,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Senior Site Reliability Engineer",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/sezzle/jobs/7612267003"
+  },
+  {
+   "board": "greenhouse/knowbe4",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -19,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Staff Site Reliability Engineer (Remote in Brazil)",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857082002"
+  },
+  {
+   "board": "greenhouse/encora10",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "infra",
+    "senior"
+   ],
+   "remote_hint": false,
+   "score": -26,
+   "skills": [
+    "Cloud"
+   ],
+   "tier": "review",
+   "title": "Senior Site Reliability Engineer (SRE) – Application Observability & Readiness (Azure)",
+   "track": "infra",
+   "url": "https://job-boards.greenhouse.io/encora10/jobs/5250992007"
+  },
+  {
+   "board": "greenhouse/quintoandar",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "senior"
+   ],
+   "remote_hint": false,
+   "score": -34,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Grupo QuintoAndar | Senior Site Reliability Engineer",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4249527009"
+  },
+  {
+   "board": "greenhouse/getnet",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "senior"
+   ],
+   "remote_hint": false,
+   "score": -34,
+   "skills": [],
+   "tier": "review",
+   "title": "Senior Implementation Support Analyst",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/getnet/jobs/4860649101"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "systems",
+    "support_path",
+    "brazil_remote",
+    "scope"
+   ],
+   "remote_hint": true,
+   "score": 43,
+   "skills": [
+    "Networking"
+   ],
+   "tier": "hold",
+   "title": "Service Desk Incident Coordinator",
+   "track": "support",
+   "url": "https://jobs.lever.co/jobgether/5e537c19-36e8-4459-8e63-3d470ff9ce6f"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "support_path",
+    "brazil_remote",
+    "scope"
+   ],
+   "remote_hint": true,
+   "score": 33,
+   "skills": [],
+   "tier": "hold",
+   "title": "Customer Support Specialist",
+   "track": "support",
+   "url": "https://jobs.lever.co/jobgether/1b78c3a3-9186-4baa-89c1-38fe1a3b74f5"
+  },
+  {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "brazil_remote",
+    "scope"
+   ],
+   "remote_hint": true,
+   "score": 21,
+   "skills": [],
+   "tier": "hold",
+   "title": "Customer Support Specialist, Freelance",
+   "track": "support",
+   "url": "https://jobs.lever.co/jobgether/efcbd975-3023-4055-a765-e19e74bf0736"
+  },
+  {
+   "board": "ashby/skydropx",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "systems",
+    "scope"
+   ],
+   "remote_hint": false,
+   "score": 16,
+   "skills": [
+    "Linux"
+   ],
+   "tier": "hold",
+   "title": "Business Support Analyst (Helpdesk & IT)",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/Skydropx/0216d992-1247-4746-aca3-f0af88e50fd0"
+  },
+  {
+   "board": "greenhouse/tenableinc",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "systems",
+    "support_path",
+    "brazil_remote",
+    "local_only"
+   ],
+   "remote_hint": true,
+   "score": 8,
+   "skills": [
+    "Linux",
+    "Networking",
+    "SIEM",
+    "Cloud"
+   ],
+   "tier": "hold",
+   "title": "Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo (Remote)",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5511752008"
   }
  ]
 }

@@ -1,0 +1,187 @@
+{
+ "alerts": [
+  "lever/bluelightconsulting:failed"
+ ],
+ "boards_ok": 100,
+ "boards_total": 101,
+ "examples": {
+  "Cloud": [
+   {
+    "board": "ashby/manychat",
+    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
+   },
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/7b0ae31f-3619-44e2-9d52-156cea2314e5"
+   }
+  ],
+  "EDR": [
+   {
+    "board": "ashby/manychat",
+    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
+   },
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
+   }
+  ],
+  "English": [
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91"
+   },
+   {
+    "board": "lever/oowlish",
+    "url": "https://jobs.lever.co/oowlish/e288861b-4713-4420-a429-74e355677da0"
+   }
+  ],
+  "Firewall": [
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91"
+   },
+   {
+    "board": "greenhouse/c6bank",
+    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4757910005"
+   }
+  ],
+  "IAM": [
+   {
+    "board": "lever/oowlish",
+    "url": "https://jobs.lever.co/oowlish/e288861b-4713-4420-a429-74e355677da0"
+   },
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/67f87de7-3d5d-41df-bbe4-22a4b5476bb0"
+   }
+  ],
+  "Incident response": [
+   {
+    "board": "ashby/manychat",
+    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
+   },
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
+   }
+  ],
+  "Linux": [
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91"
+   },
+   {
+    "board": "greenhouse/sezzle",
+    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031469003"
+   }
+  ],
+  "MITRE ATT&CK": [
+   {
+    "board": "ashby/manychat",
+    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
+   },
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
+   }
+  ],
+  "Networking": [
+   {
+    "board": "ashby/manychat",
+    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
+   },
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
+   }
+  ],
+  "Python": [
+   {
+    "board": "ashby/manychat",
+    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
+   },
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
+   }
+  ],
+  "SIEM": [
+   {
+    "board": "ashby/manychat",
+    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
+   },
+   {
+    "board": "lever/jobgether",
+    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
+   }
+  ],
+  "Security+": [
+   {
+    "board": "ashby/manychat",
+    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
+   },
+   {
+    "board": "greenhouse/inter",
+    "url": "https://job-boards.greenhouse.io/inter/jobs/4760821005"
+   }
+  ],
+  "Windows Server": [
+   {
+    "board": "lever/oowlish",
+    "url": "https://jobs.lever.co/oowlish/e288861b-4713-4420-a429-74e355677da0"
+   },
+   {
+    "board": "greenhouse/c6bank",
+    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4741483005"
+   }
+  ]
+ },
+ "generated_at": "2026-12-18T16:13:09.827857+00:00",
+ "junior_titles": 2,
+ "sample": 644,
+ "schema": 1,
+ "scope": "Unique title-matched Brazil and remote/regional URLs. Mentions, not requirements or eligibility.",
+ "senior_titles": 347,
+ "skills": {
+  "Cloud": 306,
+  "EDR": 67,
+  "English": 57,
+  "Firewall": 109,
+  "IAM": 155,
+  "Incident response": 172,
+  "Linux": 134,
+  "MITRE ATT&CK": 37,
+  "Networking": 266,
+  "Python": 306,
+  "SIEM": 94,
+  "Security+": 25,
+  "Windows Server": 43
+ },
+ "tiers": {
+  "hold": 44,
+  "priority": 27,
+  "review": 573
+ },
+ "top_boards": {
+  "ashby/delinea": 10,
+  "ashby/horizon3ai": 23,
+  "ashby/payward": 26,
+  "ashby/pragmatike": 8,
+  "ashby/trm-labs": 15,
+  "greenhouse/alpaca": 14,
+  "greenhouse/c6bank": 11,
+  "greenhouse/gitlab": 20,
+  "greenhouse/sezzle": 36,
+  "greenhouse/tenableinc": 9,
+  "greenhouse/wgroup": 9,
+  "lever/jobgether": 315
+ },
+ "tracks": {
+  "defense": 43,
+  "infra": 101,
+  "infra_security": 127,
+  "security": 215,
+  "support": 158
+ },
+ "with_description": 644
+}
