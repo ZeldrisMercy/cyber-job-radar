@@ -2,6 +2,7 @@
 from datetime import datetime
 import hashlib
 import recovery
+import coverage_report
 import market
 import json
 from pathlib import Path
@@ -72,6 +73,11 @@ def main():
     stats['recovered'] = len(cached)
     if stats['alerts']:
         print('::warning::Coverage degraded. Check health.json and recovery.json.')
+    directory = json.loads(Path('web_sources.json').read_text())
+    expansion = json.loads(Path('docs/expansion.json').read_text())['boards']
+    plan = coverage_report.search_plan(directory, stats['generated_at'])
+    save(output / 'search.json', plan)
+    save(output / 'cohorts.json', coverage_report.summarize(stats, groups, expansion))
     signals = market.snapshot(stats, groups)
     save(output / 'market.json', signals)
     save(output / 'daily.json', market.daily(recovery.read(output, 'daily', {}), signals))

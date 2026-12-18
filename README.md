@@ -8,7 +8,7 @@ A Python discovery pipeline for defensive security, operations and infrastructur
 
 [Priority queue](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/priority.json) · [Market sample](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/market.json) · [Recovery queue](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/recovery.json) · [Data contracts](docs/contracts.md)
 
-Version 0.3 ranks title matches with available description signals. Three daily scans have three conditional recovery windows. Stale links remain separate from current results. No paid API or model inference is used by the collector.
+Version 0.4 monitors 260 public board identifiers and ranks title matches with available description signals. Three daily scans have three conditional recovery windows. Stale links remain separate from current results. No paid API or model inference is used by the collector.
 
 **[Open the live shortlist](https://github.com/ZeldrisMercy/cyber-job-radar/tree/data)** · Sorted by defensive security signals and seniority.
 
@@ -22,6 +22,12 @@ Chainlink Labs currently requires a separate web search after the public API ret
 | [Other locations](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/other.json) | Inspect remaining title matches for geographic false negatives. |
 
 All times use UTC. Scheduled start times are 01:17, 09:17 and 17:17. Delays are possible. Treat a snapshot older than 12 hours as stale. The first observation date describes this scanner's history, not the publication date. Do not infer closure from absence.
+
+## Where coverage comes from
+
+[Contribution by cohort](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/cohorts.json) · [Expansion evidence](docs/expansion.json) · [Daily web search plan](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/search.json)
+
+The original 101 boards and the 159 additions are measured separately. The optional web search plan rotates across 84 Brazilian portal hosts. It tracks intended searches only. API coverage counts never include these domains.
 
 ## Run locally
 

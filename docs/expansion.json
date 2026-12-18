@@ -1,0 +1,963 @@
+{
+  "probed_on": "2026-12-18",
+  "probes": [
+    50339058949,
+    50339378114
+  ],
+  "boards": {
+    "ashby/3y-health": {
+      "evidence": "https://jobs.ashbyhq.com/3y-health/970decb0-fec4-4f01-9f85-fda23691d201/",
+      "listings": 39,
+      "brazil": 5,
+      "regional_matches": 1
+    },
+    "ashby/agent": {
+      "evidence": "https://jobs.ashbyhq.com/Agent/86ea574a-0679-4fee-993a-6494baf29ff8/",
+      "listings": 21,
+      "brazil": 3,
+      "regional_matches": 3
+    },
+    "ashby/airwallex": {
+      "evidence": "https://jobs.ashbyhq.com/airwallex/7012ba27-b575-4106-8049-df1bc270c9d7",
+      "listings": 523,
+      "brazil": 5,
+      "regional_matches": 11
+    },
+    "ashby/amboss": {
+      "evidence": "https://jobs.ashbyhq.com/amboss/948744bf-4b3e-465d-8a76-a457b423a7d6/",
+      "listings": 11,
+      "brazil": 4,
+      "regional_matches": 0
+    },
+    "ashby/amplitude": {
+      "evidence": "https://jobs.ashbyhq.com/amplitude/0104b973-7037-48c8-a263-2131e186a561",
+      "listings": 50,
+      "brazil": 3,
+      "regional_matches": 4
+    },
+    "ashby/belvo": {
+      "evidence": "https://jobs.ashbyhq.com/belvo/fe873a57-c901-42bf-ae01-3a1c3f27fe65/",
+      "listings": 1,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "ashby/cambly": {
+      "evidence": "https://jobs.ashbyhq.com/cambly/1477bfef-b030-4d34-b4b8-3ab3c603534b",
+      "listings": 8,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "ashby/camunda": {
+      "evidence": "https://jobs.ashbyhq.com/camunda/42ed37ee-e361-4460-9b17-acbbe5ddff11",
+      "listings": 50,
+      "brazil": 0,
+      "regional_matches": 3
+    },
+    "ashby/canals": {
+      "evidence": "https://jobs.ashbyhq.com/canals/852f531d-3a6e-4c43-9a99-d44327da476e/",
+      "listings": 20,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "ashby/chainalysis-careers": {
+      "evidence": "https://jobs.ashbyhq.com/chainalysis-careers/014fccf8-511a-491c-9d4d-246be180294c",
+      "listings": 53,
+      "brazil": 1,
+      "regional_matches": 3
+    },
+    "ashby/clera": {
+      "evidence": "https://jobs.ashbyhq.com/clera/0699500f-e779-40af-8a17-1fa5ff163804/",
+      "listings": 306,
+      "brazil": 1,
+      "regional_matches": 1
+    },
+    "ashby/clickhouse": {
+      "evidence": "https://jobs.ashbyhq.com/clickhouse/a2568e6c-5105-46f9-8a05-097083042696",
+      "listings": 228,
+      "brazil": 1,
+      "regional_matches": 29
+    },
+    "ashby/clipbook": {
+      "evidence": "https://jobs.ashbyhq.com/Clipbook/a83afbff-3d1e-466e-8c1c-302dceb136e8/",
+      "listings": 17,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "ashby/cognition": {
+      "evidence": "https://jobs.ashbyhq.com/cognition/913f64e2-c621-4739-9446-7d523b8d4e43",
+      "listings": 182,
+      "brazil": 3,
+      "regional_matches": 1
+    },
+    "ashby/constructor": {
+      "evidence": "https://jobs.ashbyhq.com/constructor/375b014c-bdd5-44b6-b65b-8d7c3ef4bdbd/",
+      "listings": 37,
+      "brazil": 3,
+      "regional_matches": 0
+    },
+    "ashby/dandy": {
+      "evidence": "https://jobs.ashbyhq.com/dandy/10149fdd-372b-45f1-8b21-9cf977deea6c/",
+      "listings": 65,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "ashby/darkroom": {
+      "evidence": "https://jobs.ashbyhq.com/darkroom/542d7c50-3755-4495-a83d-58c8ffd5dcff",
+      "listings": 40,
+      "brazil": 7,
+      "regional_matches": 0
+    },
+    "ashby/datasnipper": {
+      "evidence": "https://jobs.ashbyhq.com/datasnipper/fdc4692a-59f0-4ec7-9fb6-71e6de9e04fc",
+      "listings": 27,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "ashby/elevenlabs": {
+      "evidence": "https://jobs.ashbyhq.com/ElevenLabs/78fdf018-aa20-456b-8cc1-66eb7d4fed67",
+      "listings": 92,
+      "brazil": 0,
+      "regional_matches": 6
+    },
+    "ashby/ff9aed0a-282f-436c-9e4b-9dfb235f822c": {
+      "evidence": "https://jobs.ashbyhq.com/ff9aed0a-282f-436c-9e4b-9dfb235f822c/b8a68d2a-b527-4136-94cf-f19347996d53",
+      "listings": 30,
+      "brazil": 2,
+      "regional_matches": 3
+    },
+    "ashby/flex": {
+      "evidence": "https://jobs.ashbyhq.com/flex/50005933-13c1-47b1-9bd1-aff79cc03f10/",
+      "listings": 29,
+      "brazil": 2,
+      "regional_matches": 1
+    },
+    "ashby/fonio": {
+      "evidence": "https://jobs.ashbyhq.com/fonio/38c60569-6bd2-499f-b5ab-5ce928764ba9",
+      "listings": 61,
+      "brazil": 7,
+      "regional_matches": 0
+    },
+    "ashby/g2i": {
+      "evidence": "https://jobs.ashbyhq.com/g2i/70c018bc-d3b5-426f-bfd5-ae94891dcc7f/",
+      "listings": 8,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "ashby/gigs": {
+      "evidence": "https://jobs.ashbyhq.com/gigs/f106d496-11fb-43c6-bf7c-76666ae308b8",
+      "listings": 21,
+      "brazil": 1,
+      "regional_matches": 3
+    },
+    "ashby/glasslake": {
+      "evidence": "https://jobs.ashbyhq.com/Glasslake/d8626be0-9969-46f5-813d-1be97aa9b3cc",
+      "listings": 5,
+      "brazil": 4,
+      "regional_matches": 0
+    },
+    "ashby/gratia": {
+      "evidence": "https://jobs.ashbyhq.com/gratia/1594b845-f050-4fb2-9197-6baa33856743/",
+      "listings": 4,
+      "brazil": 3,
+      "regional_matches": 0
+    },
+    "ashby/halter": {
+      "evidence": "https://jobs.ashbyhq.com/halter/d13b622c-12e0-43ad-b48d-6255c8e08700",
+      "listings": 239,
+      "brazil": 6,
+      "regional_matches": 0
+    },
+    "ashby/harvey": {
+      "evidence": "https://jobs.ashbyhq.com/harvey/d417b205-a4f2-40f7-bbb4-9e032ea912fd",
+      "listings": 315,
+      "brazil": 3,
+      "regional_matches": 12
+    },
+    "ashby/highlightta": {
+      "evidence": "https://jobs.ashbyhq.com/highlightta/e7df38a4-6f78-4318-b51f-1b78b0329f20/",
+      "listings": 21,
+      "brazil": 0,
+      "regional_matches": 4
+    },
+    "ashby/hiya": {
+      "evidence": "https://jobs.ashbyhq.com/hiya/49e86de2-2082-4be5-8287-26199a4675d5",
+      "listings": 19,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "ashby/hopper": {
+      "evidence": "https://jobs.ashbyhq.com/hopper/1546aad3-dfde-4a94-bc30-52f0a0f84330/",
+      "listings": 49,
+      "brazil": 2,
+      "regional_matches": 0
+    },
+    "ashby/hostinger": {
+      "evidence": "https://jobs.ashbyhq.com/hostinger/0277bc89-131f-4448-8e50-9df426f59b9e",
+      "listings": 31,
+      "brazil": 2,
+      "regional_matches": 4
+    },
+    "ashby/kestra": {
+      "evidence": "https://jobs.ashbyhq.com/kestra/116539b4-570e-4618-a33a-0e202c277a82",
+      "listings": 1,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "ashby/kodex": {
+      "evidence": "https://jobs.ashbyhq.com/kodex/445b3526-1ad4-42fc-80d0-2fb0e9d2ecd2/",
+      "listings": 1,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "ashby/kong": {
+      "evidence": "https://jobs.ashbyhq.com/kong/fa3aecc8-d182-4eb2-895b-f7b9b1ade1db",
+      "listings": 131,
+      "brazil": 0,
+      "regional_matches": 3
+    },
+    "ashby/latamcent": {
+      "evidence": "https://jobs.ashbyhq.com/latamcent/27e68833-53dd-478c-9ba0-5f8ceea8ab47/",
+      "listings": 22,
+      "brazil": 6,
+      "regional_matches": 2
+    },
+    "ashby/lazer": {
+      "evidence": "https://jobs.ashbyhq.com/lazer/274f4de5-103e-423a-9309-398dd595270d",
+      "listings": 6,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "ashby/lemfi": {
+      "evidence": "https://jobs.ashbyhq.com/lemfi/9d8685ec-0981-46b2-82f6-e963bca7d2bf",
+      "listings": 27,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "ashby/luxor": {
+      "evidence": "https://jobs.ashbyhq.com/luxor/710287ed-5596-47a1-b0bc-3fb44ba720b0",
+      "listings": 2,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "ashby/makai-labs": {
+      "evidence": "https://jobs.ashbyhq.com/makai-labs/4b8e073e-1a6b-4ada-8b9f-d3ac1dd26cf1",
+      "listings": 5,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "ashby/neara": {
+      "evidence": "https://jobs.ashbyhq.com/neara/cbeb24fd-daa4-4e04-a4c7-4d344dde6e1d",
+      "listings": 50,
+      "brazil": 1,
+      "regional_matches": 1
+    },
+    "ashby/olly-olly": {
+      "evidence": "https://jobs.ashbyhq.com/olly-olly/77082b85-9c62-4b48-9336-c0e816b3be6b/",
+      "listings": 4,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "ashby/oneleet": {
+      "evidence": "https://jobs.ashbyhq.com/oneleet/d9bccb6d-5590-433d-84c9-eab6dccefd4d",
+      "listings": 9,
+      "brazil": 0,
+      "regional_matches": 3
+    },
+    "ashby/onhires": {
+      "evidence": "https://jobs.ashbyhq.com/onhires/cacdeec8-9c8c-4206-831c-7ac56266ec1a",
+      "listings": 35,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "ashby/openai": {
+      "evidence": "https://jobs.ashbyhq.com/openai/e808f3eb-f1bc-42ed-bf0c-12e339cabc92/",
+      "listings": 900,
+      "brazil": 6,
+      "regional_matches": 93
+    },
+    "ashby/oscilar": {
+      "evidence": "https://jobs.ashbyhq.com/oscilar/5313860b-ab90-4f5f-97f6-23d3349d4fe3",
+      "listings": 19,
+      "brazil": 5,
+      "regional_matches": 0
+    },
+    "ashby/outpostnow": {
+      "evidence": "https://jobs.ashbyhq.com/outpostnow/c84b8bfd-2ce2-4d42-8544-59933a60892d",
+      "listings": 29,
+      "brazil": 2,
+      "regional_matches": 0
+    },
+    "ashby/palo-it": {
+      "evidence": "https://jobs.ashbyhq.com/palo-it/5443b556-72f4-42b7-8bec-9a5191674d71",
+      "listings": 30,
+      "brazil": 2,
+      "regional_matches": 1
+    },
+    "ashby/partyhat": {
+      "evidence": "https://jobs.ashbyhq.com/partyhat/7b336d0a-590a-42be-9c05-a59b169c9414",
+      "listings": 21,
+      "brazil": 1,
+      "regional_matches": 1
+    },
+    "ashby/pebl": {
+      "evidence": "https://jobs.ashbyhq.com/pebl/85188d7a-6ca3-45d1-9fd1-9ba714e2711b",
+      "listings": 32,
+      "brazil": 1,
+      "regional_matches": 1
+    },
+    "ashby/pencil": {
+      "evidence": "https://jobs.ashbyhq.com/pencil/82836feb-cbe8-433f-a50e-04f1992d452e",
+      "listings": 27,
+      "brazil": 1,
+      "regional_matches": 1
+    },
+    "ashby/playson": {
+      "evidence": "https://jobs.ashbyhq.com/playson/76584f59-1f9d-4ca3-92e6-0c4fb36df912/",
+      "listings": 21,
+      "brazil": 0,
+      "regional_matches": 3
+    },
+    "ashby/ppro": {
+      "evidence": "https://jobs.ashbyhq.com/ppro/8e4cf1cd-f06b-44ae-a0fb-fd8c4660b94b",
+      "listings": 29,
+      "brazil": 9,
+      "regional_matches": 8
+    },
+    "ashby/prelude": {
+      "evidence": "https://jobs.ashbyhq.com/prelude/d7da77c8-4d58-4840-bf4c-492c534be05e",
+      "listings": 17,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "ashby/puzzle-tech": {
+      "evidence": "https://jobs.ashbyhq.com/puzzle-tech/1f538176-0c9a-4583-ac84-afcb99ad87b7",
+      "listings": 5,
+      "brazil": 2,
+      "regional_matches": 2
+    },
+    "ashby/pyyne": {
+      "evidence": "https://jobs.ashbyhq.com/pyyne/3757d7fc-2721-429f-8a8c-343ff06fe6d9",
+      "listings": 8,
+      "brazil": 5,
+      "regional_matches": 0
+    },
+    "ashby/quorum": {
+      "evidence": "https://jobs.ashbyhq.com/quorum/a398f767-4827-4589-97aa-e19a239b7594",
+      "listings": 4,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "ashby/refoldai": {
+      "evidence": "https://jobs.ashbyhq.com/refoldai/4dda9544-ee7e-44ea-8373-ee6d936ebcd1/",
+      "listings": 12,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "ashby/reonic": {
+      "evidence": "https://jobs.ashbyhq.com/reonic/6911faf3-fc08-4539-bac9-e63f8b728107/",
+      "listings": 32,
+      "brazil": 4,
+      "regional_matches": 1
+    },
+    "ashby/replit": {
+      "evidence": "https://jobs.ashbyhq.com/replit/afd16138-8863-4236-b9c9-fbaf6526624f",
+      "listings": 33,
+      "brazil": 0,
+      "regional_matches": 13
+    },
+    "ashby/roboflow": {
+      "evidence": "https://jobs.ashbyhq.com/roboflow/0a7772b1-5d6c-4910-a4d3-2a89b52a32e0",
+      "listings": 38,
+      "brazil": 0,
+      "regional_matches": 3
+    },
+    "ashby/searchapi": {
+      "evidence": "https://jobs.ashbyhq.com/searchapi/597a1f05-d9bd-4827-82f1-794c0d861fff",
+      "listings": 16,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "ashby/sensor-tower": {
+      "evidence": "https://jobs.ashbyhq.com/sensor-tower/8df16ebf-e7e3-4c31-a84b-852b7bd8f259/",
+      "listings": 70,
+      "brazil": 1,
+      "regional_matches": 3
+    },
+    "ashby/sierra-studio": {
+      "evidence": "https://jobs.ashbyhq.com/sierra-studio/754a732c-dd80-4ea2-832e-2bd1d088306b/",
+      "listings": 10,
+      "brazil": 9,
+      "regional_matches": 1
+    },
+    "ashby/silver": {
+      "evidence": "https://jobs.ashbyhq.com/silver/073b54ac-2774-4254-9c08-4c0d2180bc32/",
+      "listings": 39,
+      "brazil": 2,
+      "regional_matches": 3
+    },
+    "ashby/simetrik": {
+      "evidence": "https://jobs.ashbyhq.com/simetrik/9f56bdfd-0a45-497f-9bb9-6162a3ddfa91/",
+      "listings": 12,
+      "brazil": 3,
+      "regional_matches": 0
+    },
+    "ashby/singular": {
+      "evidence": "https://jobs.ashbyhq.com/singular/7d4942a6-22c6-4879-b8f5-528cb0530107",
+      "listings": 19,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "ashby/sophos": {
+      "evidence": "https://jobs.ashbyhq.com/sophos/5320f5d9-00f6-4b5f-a3db-ea6ecbbad790",
+      "listings": 115,
+      "brazil": 2,
+      "regional_matches": 49
+    },
+    "ashby/speak": {
+      "evidence": "https://jobs.ashbyhq.com/speak/a92f2d55-88a1-457c-b016-5b983b4ea481",
+      "listings": 27,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "ashby/taktile": {
+      "evidence": "https://jobs.ashbyhq.com/taktile/271329c3-8120-41fe-aa76-fddf83978af3",
+      "listings": 46,
+      "brazil": 5,
+      "regional_matches": 0
+    },
+    "ashby/taptapsend": {
+      "evidence": "https://jobs.ashbyhq.com/TaptapSend/0eb76f67-67dd-4923-8ef7-84b74617b96e",
+      "listings": 26,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "ashby/tensec": {
+      "evidence": "https://jobs.ashbyhq.com/tensec/a201fdab-0788-4bc0-94c3-d8469a3fb150",
+      "listings": 9,
+      "brazil": 2,
+      "regional_matches": 1
+    },
+    "ashby/terac": {
+      "evidence": "https://jobs.ashbyhq.com/terac/fb3771bc-fd21-434f-9d3b-783510c324db",
+      "listings": 59,
+      "brazil": 2,
+      "regional_matches": 1
+    },
+    "ashby/the-global-talent-co": {
+      "evidence": "https://jobs.ashbyhq.com/the-global-talent-co/9c8914c2-0f39-498d-8a6e-b84d6f1fbb7f",
+      "listings": 27,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "ashby/toku": {
+      "evidence": "https://jobs.ashbyhq.com/Toku/4127f4be-13ab-4e5a-94a1-d76ad399dfaf",
+      "listings": 23,
+      "brazil": 4,
+      "regional_matches": 0
+    },
+    "ashby/tremendous": {
+      "evidence": "https://jobs.ashbyhq.com/tremendous/35855f4f-ac80-4d78-ae33-a572ed9e3a52",
+      "listings": 22,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "ashby/trustly": {
+      "evidence": "https://jobs.ashbyhq.com/trustly/232f4bd3-db30-478f-b8c7-d3f2f99cc203/",
+      "listings": 41,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "ashby/verint": {
+      "evidence": "https://jobs.ashbyhq.com/verint/5a257f61-6265-4ff3-aaae-2486a29e75b5",
+      "listings": 44,
+      "brazil": 1,
+      "regional_matches": 4
+    },
+    "ashby/winona": {
+      "evidence": "https://jobs.ashbyhq.com/winona/4b96a4f7-0de4-4501-8a00-a4f9c5e6480f",
+      "listings": 7,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "ashby/wursta": {
+      "evidence": "https://jobs.ashbyhq.com/wursta/2a7263eb-3b28-4d67-90a8-2e798c3dd739/",
+      "listings": 5,
+      "brazil": 1,
+      "regional_matches": 1
+    },
+    "greenhouse/addepar1": {
+      "evidence": "https://job-boards.greenhouse.io/addepar1/jobs/8881040002",
+      "listings": 105,
+      "brazil": 1,
+      "regional_matches": 1
+    },
+    "greenhouse/adyen": {
+      "evidence": "https://job-boards.greenhouse.io/adyen/jobs/8264733",
+      "listings": 216,
+      "brazil": 7,
+      "regional_matches": 0
+    },
+    "greenhouse/agency": {
+      "evidence": "https://job-boards.greenhouse.io/agency/jobs/4606977101",
+      "listings": 817,
+      "brazil": 8,
+      "regional_matches": 3
+    },
+    "greenhouse/arenaim": {
+      "evidence": "https://job-boards.greenhouse.io/arenaim/jobs/4526114005",
+      "listings": 12,
+      "brazil": 12,
+      "regional_matches": 0
+    },
+    "greenhouse/artefactlinkedin": {
+      "evidence": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8605412002",
+      "listings": 110,
+      "brazil": 10,
+      "regional_matches": 0
+    },
+    "greenhouse/atoms": {
+      "evidence": "https://job-boards.greenhouse.io/atoms/jobs/8909036002",
+      "listings": 137,
+      "brazil": 5,
+      "regional_matches": 1
+    },
+    "greenhouse/awin": {
+      "evidence": "https://job-boards.greenhouse.io/awin/jobs/7720618003",
+      "listings": 20,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/axon": {
+      "evidence": "https://job-boards.greenhouse.io/axon/jobs/8179823003",
+      "listings": 448,
+      "brazil": 3,
+      "regional_matches": 2
+    },
+    "greenhouse/binance": {
+      "evidence": "https://job-boards.greenhouse.io/binance/jobs/5025779101",
+      "listings": 232,
+      "brazil": 11,
+      "regional_matches": 8
+    },
+    "greenhouse/blip-global": {
+      "evidence": "https://job-boards.greenhouse.io/blip-global/jobs/4512136009",
+      "listings": 8,
+      "brazil": 5,
+      "regional_matches": 0
+    },
+    "greenhouse/braze": {
+      "evidence": "https://job-boards.greenhouse.io/braze/jobs/8476726",
+      "listings": 388,
+      "brazil": 17,
+      "regional_matches": 5
+    },
+    "greenhouse/broadsign": {
+      "evidence": "https://job-boards.greenhouse.io/broadsign/jobs/7796333003",
+      "listings": 6,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/bybit": {
+      "evidence": "https://job-boards.greenhouse.io/bybit/jobs/4944374101",
+      "listings": 171,
+      "brazil": 3,
+      "regional_matches": 1
+    },
+    "greenhouse/canonical": {
+      "evidence": "https://job-boards.greenhouse.io/canonical/jobs/6484410",
+      "listings": 320,
+      "brazil": 0,
+      "regional_matches": 39
+    },
+    "greenhouse/canonical_managed_posts": {
+      "evidence": "https://job-boards.greenhouse.io/canonical_managed_posts/jobs/8369870",
+      "listings": 4543,
+      "brazil": 75,
+      "regional_matches": 12
+    },
+    "greenhouse/caronsale": {
+      "evidence": "https://job-boards.greenhouse.io/caronsale/jobs/4949286101",
+      "listings": 93,
+      "brazil": 2,
+      "regional_matches": 0
+    },
+    "greenhouse/caylent": {
+      "evidence": "https://job-boards.greenhouse.io/caylent/jobs/6203645004",
+      "listings": 44,
+      "brazil": 7,
+      "regional_matches": 1
+    },
+    "greenhouse/celonis": {
+      "evidence": "https://job-boards.greenhouse.io/celonis/jobs/7825731003",
+      "listings": 251,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "greenhouse/chainguard": {
+      "evidence": "https://job-boards.greenhouse.io/chainguard/jobs/4725598006",
+      "listings": 97,
+      "brazil": 4,
+      "regional_matches": 12
+    },
+    "greenhouse/charterup": {
+      "evidence": "https://job-boards.greenhouse.io/charterup/jobs/5507053008",
+      "listings": 22,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/cision": {
+      "evidence": "https://job-boards.greenhouse.io/cision/jobs/5081465101",
+      "listings": 28,
+      "brazil": 1,
+      "regional_matches": 1
+    },
+    "greenhouse/cloudflare": {
+      "evidence": "https://job-boards.greenhouse.io/cloudflare/jobs/8400366",
+      "listings": 561,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "greenhouse/doordashinternational": {
+      "evidence": "https://job-boards.greenhouse.io/doordashinternational/jobs/7540364",
+      "listings": 19,
+      "brazil": 19,
+      "regional_matches": 0
+    },
+    "greenhouse/dunnhumby": {
+      "evidence": "https://job-boards.greenhouse.io/dunnhumby/jobs/7790651003",
+      "listings": 45,
+      "brazil": 3,
+      "regional_matches": 0
+    },
+    "greenhouse/ebanx": {
+      "evidence": "https://job-boards.greenhouse.io/ebanx/jobs/7865525003",
+      "listings": 45,
+      "brazil": 22,
+      "regional_matches": 1
+    },
+    "greenhouse/figma": {
+      "evidence": "https://job-boards.greenhouse.io/figma/jobs/6104028004",
+      "listings": 156,
+      "brazil": 6,
+      "regional_matches": 0
+    },
+    "greenhouse/figureai": {
+      "evidence": "https://job-boards.greenhouse.io/figureai/jobs/4702538006",
+      "listings": 116,
+      "brazil": 8,
+      "regional_matches": 1
+    },
+    "greenhouse/finnapp": {
+      "evidence": "https://job-boards.greenhouse.io/finnapp/jobs/5029206101",
+      "listings": 6,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/flipp": {
+      "evidence": "https://job-boards.greenhouse.io/flipp/jobs/8231497",
+      "listings": 9,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/globalli": {
+      "evidence": "https://job-boards.greenhouse.io/globalli/jobs/5220537007",
+      "listings": 9,
+      "brazil": 2,
+      "regional_matches": 0
+    },
+    "greenhouse/ibuglobal": {
+      "evidence": "https://job-boards.greenhouse.io/ibuglobal/jobs/4510768009",
+      "listings": 2,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/immersive": {
+      "evidence": "https://job-boards.greenhouse.io/immersive/jobs/5506420008",
+      "listings": 12,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/interviewengineering": {
+      "evidence": "https://job-boards.greenhouse.io/interviewengineering/jobs/8960369002",
+      "listings": 20,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/lumimeds": {
+      "evidence": "https://job-boards.greenhouse.io/lumimeds/jobs/4180803009",
+      "listings": 29,
+      "brazil": 1,
+      "regional_matches": 1
+    },
+    "greenhouse/newton": {
+      "evidence": "https://job-boards.greenhouse.io/newton/jobs/8314320",
+      "listings": 4,
+      "brazil": 2,
+      "regional_matches": 0
+    },
+    "greenhouse/ninjaone": {
+      "evidence": "https://job-boards.greenhouse.io/ninjaone/jobs/4487055009",
+      "listings": 153,
+      "brazil": 1,
+      "regional_matches": 1
+    },
+    "greenhouse/nortal": {
+      "evidence": "https://job-boards.greenhouse.io/nortal/jobs/5321931007",
+      "listings": 21,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "greenhouse/nttdatausa": {
+      "evidence": "https://job-boards.greenhouse.io/nttdatausa/jobs/8990526002",
+      "listings": 18,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "greenhouse/okx": {
+      "evidence": "https://job-boards.greenhouse.io/okx/jobs/8223119003",
+      "listings": 410,
+      "brazil": 5,
+      "regional_matches": 0
+    },
+    "greenhouse/ondofinance": {
+      "evidence": "https://job-boards.greenhouse.io/ondofinance/jobs/4470125009",
+      "listings": 21,
+      "brazil": 0,
+      "regional_matches": 3
+    },
+    "greenhouse/pfm": {
+      "evidence": "https://job-boards.greenhouse.io/pfm/jobs/6223779004",
+      "listings": 95,
+      "brazil": 5,
+      "regional_matches": 1
+    },
+    "greenhouse/platformscience": {
+      "evidence": "https://job-boards.greenhouse.io/platformscience/jobs/7983817003",
+      "listings": 19,
+      "brazil": 8,
+      "regional_matches": 0
+    },
+    "greenhouse/powerdigitalmarketing": {
+      "evidence": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5327914007",
+      "listings": 234,
+      "brazil": 41,
+      "regional_matches": 0
+    },
+    "greenhouse/precisionmedicinegroup": {
+      "evidence": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6265866004",
+      "listings": 135,
+      "brazil": 4,
+      "regional_matches": 3
+    },
+    "greenhouse/rdstation": {
+      "evidence": "https://job-boards.greenhouse.io/rdstation/jobs/8625976002",
+      "listings": 2,
+      "brazil": 2,
+      "regional_matches": 0
+    },
+    "greenhouse/rocketlawyer": {
+      "evidence": "https://job-boards.greenhouse.io/rocketlawyer/jobs/4056922008",
+      "listings": 9,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/sinaitechnologiesinc": {
+      "evidence": "https://job-boards.greenhouse.io/sinaitechnologiesinc/jobs/4497198009",
+      "listings": 1,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/smartlyio": {
+      "evidence": "https://job-boards.greenhouse.io/smartlyio/jobs/6126659004",
+      "listings": 65,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/sonicwall": {
+      "evidence": "https://job-boards.greenhouse.io/sonicwall/jobs/8080005",
+      "listings": 42,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "greenhouse/sonyinteractiveentertainmentglobal": {
+      "evidence": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6128030004",
+      "listings": 174,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "greenhouse/spacexglobal": {
+      "evidence": "https://job-boards.greenhouse.io/spacexglobal/jobs/8977263002",
+      "listings": 151,
+      "brazil": 10,
+      "regional_matches": 0
+    },
+    "greenhouse/starburst": {
+      "evidence": "https://job-boards.greenhouse.io/starburst/jobs/5485870008",
+      "listings": 31,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/sterlingtonpllc": {
+      "evidence": "https://job-boards.greenhouse.io/sterlingtonpllc/jobs/5327833007",
+      "listings": 19,
+      "brazil": 3,
+      "regional_matches": 0
+    },
+    "greenhouse/toradex": {
+      "evidence": "https://job-boards.greenhouse.io/toradex/jobs/8208537003",
+      "listings": 14,
+      "brazil": 6,
+      "regional_matches": 0
+    },
+    "greenhouse/twilio": {
+      "evidence": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
+      "listings": 108,
+      "brazil": 3,
+      "regional_matches": 13
+    },
+    "greenhouse/utt": {
+      "evidence": "https://job-boards.greenhouse.io/utt/jobs/4523518009",
+      "listings": 46,
+      "brazil": 5,
+      "regional_matches": 0
+    },
+    "greenhouse/valtech": {
+      "evidence": "https://job-boards.greenhouse.io/valtech/jobs/5072452101",
+      "listings": 132,
+      "brazil": 6,
+      "regional_matches": 2
+    },
+    "greenhouse/verifone": {
+      "evidence": "https://job-boards.greenhouse.io/verifone/jobs/8213825003",
+      "listings": 37,
+      "brazil": 2,
+      "regional_matches": 0
+    },
+    "greenhouse/vtex": {
+      "evidence": "https://job-boards.greenhouse.io/vtex/jobs/6296753004",
+      "listings": 32,
+      "brazil": 17,
+      "regional_matches": 0
+    },
+    "greenhouse/wikimedia": {
+      "evidence": "https://job-boards.greenhouse.io/wikimedia/jobs/8405468",
+      "listings": 15,
+      "brazil": 0,
+      "regional_matches": 3
+    },
+    "greenhouse/wildlifestudios": {
+      "evidence": "https://job-boards.greenhouse.io/wildlifestudios/jobs/8912839002",
+      "listings": 11,
+      "brazil": 11,
+      "regional_matches": 0
+    },
+    "greenhouse/workwize": {
+      "evidence": "https://job-boards.greenhouse.io/workwize/jobs/5042891101",
+      "listings": 12,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/xpengmotors": {
+      "evidence": "https://job-boards.greenhouse.io/xpengmotors/jobs/8806421002",
+      "listings": 14,
+      "brazil": 2,
+      "regional_matches": 0
+    },
+    "greenhouse/yqn": {
+      "evidence": "https://job-boards.greenhouse.io/yqn/jobs/4300528009",
+      "listings": 82,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "greenhouse/zscaler": {
+      "evidence": "https://job-boards.greenhouse.io/zscaler/jobs/5324892007",
+      "listings": 346,
+      "brazil": 2,
+      "regional_matches": 23
+    },
+    "lever/adlook": {
+      "evidence": "https://jobs.lever.co/adlook/33a645de-2797-4869-b77b-426b33b5b8dd",
+      "listings": 21,
+      "brazil": 2,
+      "regional_matches": 0
+    },
+    "lever/atmosera": {
+      "evidence": "https://jobs.lever.co/atmosera/eb3831a1-9350-4fa0-bed5-7ff7433c9182",
+      "listings": 11,
+      "brazil": 0,
+      "regional_matches": 5
+    },
+    "lever/blablacar": {
+      "evidence": "https://jobs.lever.co/blablacar/1d8cd0ab-99f0-4ba2-8c22-6c25f9f202cb",
+      "listings": 9,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "lever/brafton": {
+      "evidence": "https://jobs.lever.co/brafton/13a1a301-b12e-4969-8e1a-f426f2c2645c",
+      "listings": 13,
+      "brazil": 2,
+      "regional_matches": 0
+    },
+    "lever/britecore": {
+      "evidence": "https://jobs.lever.co/britecore/d7586cfb-710b-4e4f-9b15-c4765bec8439",
+      "listings": 10,
+      "brazil": 2,
+      "regional_matches": 1
+    },
+    "lever/coderio": {
+      "evidence": "https://jobs.lever.co/coderio/e2caacf4-484f-40af-8dae-13267ce3d782",
+      "listings": 37,
+      "brazil": 2,
+      "regional_matches": 5
+    },
+    "lever/insiderone": {
+      "evidence": "https://jobs.lever.co/insiderone/99c61581-666c-41fd-81a5-1ed91e4b18a6",
+      "listings": 105,
+      "brazil": 18,
+      "regional_matches": 2
+    },
+    "lever/loadsmart": {
+      "evidence": "https://jobs.lever.co/loadsmart/e9c335da-2986-4068-be2d-39f32cce6691",
+      "listings": 18,
+      "brazil": 2,
+      "regional_matches": 1
+    },
+    "lever/minders": {
+      "evidence": "https://jobs.lever.co/minders/23265e21-f482-424f-9e12-526ec0a046a7",
+      "listings": 21,
+      "brazil": 6,
+      "regional_matches": 0
+    },
+    "lever/minesense": {
+      "evidence": "https://jobs.lever.co/minesense/735389aa-2357-4ed5-86a3-320dc9001659",
+      "listings": 13,
+      "brazil": 1,
+      "regional_matches": 0
+    },
+    "lever/petdesk": {
+      "evidence": "https://jobs.lever.co/petdesk/cbf70e82-1f62-4132-b4ae-19dcd245501d",
+      "listings": 4,
+      "brazil": 0,
+      "regional_matches": 2
+    },
+    "lever/too-lost": {
+      "evidence": "https://jobs.lever.co/too-lost/3f8c830f-d849-4d97-9890-e5a8883803ca",
+      "listings": 14,
+      "brazil": 0,
+      "regional_matches": 1
+    },
+    "lever/weloglobal": {
+      "evidence": "https://jobs.lever.co/weloglobal/6e0ac589-3fba-429a-8ce4-5c48a2cf0e2d",
+      "listings": 447,
+      "brazil": 6,
+      "regional_matches": 106
+    },
+    "lever/xsolla": {
+      "evidence": "https://jobs.lever.co/xsolla/7a6ecb06-833b-485b-b7b2-3d2442c4a500",
+      "listings": 183,
+      "brazil": 3,
+      "regional_matches": 4
+    }
+  }
+}

@@ -21,7 +21,7 @@ def render(folder):
              '', '[Brazil](#brazil) · [Remote and regional](#remote-and-regional) · [Other locations](other.json) · [Board health](health.json)', '']
     lines.extend([f"**{market['tiers'].get('priority', 0)} priority leads** from {market['sample']} regional title matches. "
                   "Scores order the review queue. They do not predict eligibility.",
-                  "", "[Skill mentions](market.json) · [Daily samples](daily.json) · [Availability](availability.json)", ""])
+                  "", "[Coverage by cohort](cohorts.json) · [Web search plan](search.json) · [Skill mentions](market.json) · [Daily samples](daily.json) · [Availability](availability.json)", ""])
     if stats.get('alerts'):
         lines[3:3] = [f"**Coverage alert** · {stats['recovered']} earlier links require confirmation. "
                       "[Inspect recovery data](recovery.json).", ""]
