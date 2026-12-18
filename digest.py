@@ -2,6 +2,7 @@
 from datetime import datetime
 import hashlib
 import recovery
+import market
 import json
 from pathlib import Path
 import re
@@ -12,9 +13,6 @@ HOSTS = {
     'lever': {'jobs.lever.co'},
     'greenhouse': {'boards.greenhouse.io', 'job-boards.greenhouse.io'},
 }
-BRAZIL = re.compile(r'brasil|brazil|\bbr\b|s[aã]o paulo|belo horizonte|contagem|rio de janeiro|curitiba|florian[oó]polis|porto alegre|recife|minas gerais', re.I)
-
-
 def public_url(job):
     provider, slug, key = job['key'].split('/', 2)
     u = urlsplit(job['url'])
@@ -45,12 +43,14 @@ def digest(report, state):
         if link in unique:
             continue
         unique.add(link)
-        geo = f"{job['title']} {job['location'] or ''}"
-        group = 'brazil' if BRAZIL.search(geo) else 'remote' if job['regional'] else 'other'
-        groups[group].append(dict(title=' '.join(job['title'].split())[:140],
-                                  url=link, board='/'.join(job['key'].split('/')[:2]), first_seen=dates[0]))
+        row = dict(title=' '.join(job['title'].split())[:140], url=link,
+                   board='/'.join(job['key'].split('/')[:2]), first_seen=dates[0])
+        for field in ('tier', 'score', 'track', 'reasons', 'skills', 'description_used', 'remote_hint'):
+            row[field] = job[field]
+        groups[job['region']].append(row)
     for rows in groups.values():
-        rows.sort(key=lambda j: (j['first_seen'], j['url']), reverse=True)
+        rows.sort(key=lambda j: (j['score'], j['first_seen'], j['url']), reverse=True)
+        rows.sort(key=lambda j: ('priority', 'review', 'hold').index(j['tier']))
     return groups, skipped
 
 
@@ -72,6 +72,12 @@ def main():
     stats['recovered'] = len(cached)
     if stats['alerts']:
         print('::warning::Coverage degraded. Check health.json and recovery.json.')
+    signals = market.snapshot(stats, groups)
+    save(output / 'market.json', signals)
+    save(output / 'daily.json', market.daily(recovery.read(output, 'daily', {}), signals))
+    save(output / 'priority.json', dict(schema=1, generated_at=report['generated_at'],
+                                       items=[r for key in ('brazil', 'remote') for r in groups[key]
+                                              if r['tier'] == 'priority']))
     operations = recovery.rollup(recovery.read(output, 'availability', {}), stats)
     save(output / 'availability.json', operations)
     save(output / 'recovery.json', dict(generated_at=report['generated_at'], items=cached))

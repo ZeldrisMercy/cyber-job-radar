@@ -1,5 +1,12 @@
 {
-  "roles": "security|seguran[c\u00e7]a|\\bsoc\\b|blue team|incident|cyber|ciber|siem|infosec|infra|linux|redes|network|support|suporte|defense|defesa|\\biam\\b|threat|sysadmin|system[s]? admin|firewall|vulnerabil|devsecops|cloud analyst|cloud engineer|analista de ti|\\bit analyst|\\bit operations|site reliability|\\bn[2-3]\\b|\\b(?:csirt|edr|mdr|xdr|secops|ir|dfir|soc|soc analyst|infosec|grc|pam|iam|sre|devsecops|sysops)\\b|resposta a incidentes|vulnerability|detection engineer|threat hunting|seguran[c\u00e7]a da informa",
-  "region": "brasil|brazil|\\bbr\\b|s[a\u00e3]o paulo|belo horizonte|contagem|rio de janeiro|curitiba|florian[o\u00f3]polis|porto alegre|recife|minas gerais|latam|latin america|south america|americas|worldwide|global|anywhere|remote|remoto|home office",
-  "exclude": "seguran[c\u00e7]a (do|no|de) trabalho|seguran[c\u00e7]a alimentar|seguran[c\u00e7]a patrimonial|cyberfinancial|talent sourcer|suporte (ao neg[o\u00f3]cio|\u00e0 gest[a\u00e3]o)|trade support|physical security|security guard|customer support (representative|agent)|food security"
+  "roles": "security|seguran[cç]a|\\bsoc\\b|blue team|incident|cyber|ciber|siem|infosec|infra|linux|redes|network|support|suporte|defense|defesa|\\biam\\b|threat|sysadmin|system[s]? admin|firewall|vulnerabil|devsecops|cloud analyst|cloud engineer|analista de ti|\\bit analyst|\\bit operations|site reliability|\\bn[2-3]\\b|\\b(?:csirt|edr|mdr|xdr|secops|ir|dfir|soc|soc analyst|infosec|grc|pam|iam|sre|devsecops|sysops)\\b|resposta a incidentes|vulnerability|detection engineer|threat hunting|seguran[cç]a da informa|\\b(?:help ?desk|security analyst|analista de ti|sirt|devops|soc|analista de tecnologia|infosec|seginfo|analista de sistemas|it specialist)\\b",
+  "region": "brasil|brazil|\\bbr\\b|s[aã]o paulo|belo horizonte|contagem|rio de janeiro|curitiba|florian[oó]polis|porto alegre|recife|minas gerais|latam|latin america|south america|americas|worldwide|global|anywhere|remote|remoto|home office",
+  "exclude": "seguran[cç]a (do|no|de) trabalho|seguran[cç]a alimentar|seguran[cç]a patrimonial|cyberfinancial|talent sourcer|suporte (ao neg[oó]cio|à gest[aã]o)|trade support|physical security|security guard|customer support (representative|agent)|food security|customer success|sales (?:representative|manager)|sales development|account executive",
+  "budgets": {
+    "board": 45,
+    "provider": 540,
+    "overrides": {
+      "lever/jobgether": 420
+    }
+  }
 }

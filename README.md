@@ -6,6 +6,10 @@ A Python discovery pipeline for defensive security, operations and infrastructur
 
 ## Review the latest run
 
+[Priority queue](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/priority.json) · [Market sample](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/market.json) · [Recovery queue](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/recovery.json) · [Data contracts](docs/contracts.md)
+
+Version 0.3 ranks title matches with available description signals. Three daily scans have three conditional recovery windows. Stale links remain separate from current results. No paid API or model inference is used by the collector.
+
 **[Open the live shortlist](https://github.com/ZeldrisMercy/cyber-job-radar/tree/data)** · Sorted by defensive security signals and seniority.
 
 Chainlink Labs currently requires a separate web search after the public API returned 404.
@@ -35,7 +39,7 @@ For offline search leads, run `python3 radar.py path/to/raw.json > leads.json` w
 ## Collection boundaries
 
 - [Greenhouse](https://docs.greenhouse.io/job-board.html), [Lever](https://github.com/lever/postings-api) and [Ashby](https://developers.ashbyhq.com/docs/public-job-posting-api) use employer identifiers from boards.json. Each provider runs independently. Two consecutive HTTP 403 responses suspend further boards for that provider during the current run.
-- filters.json defines bilingual title and geography hints. They intentionally favor recall. The pipeline matches titles, not full descriptions. It collapses identical URLs and retains distinct requisitions. Similar ads across vendors may remain.
+- filters.json defines bilingual title and geography hints. They intentionally favor recall. The title gate selects records for bilingual ranking. See ranking.json for weights and skill patterns. It collapses identical URLs and retains distinct requisitions. Similar ads across vendors may remain.
 - Public exports include only review metadata and approved ATS destinations. A custom Greenhouse destination may be converted to a standard board link. Verify it before applying. history.json stores hashed posting keys and observation dates. Git preserves previous snapshots.
 - LinkedIn, Gupy, InHire, Sólides and other supplementary sources require independent searches. The scheduled Python job does not log into portals or scrape authenticated pages.
 

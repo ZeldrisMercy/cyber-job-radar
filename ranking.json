@@ -1,0 +1,24 @@
+{
+  "version": "0.3",
+  "weights": {
+    "defense": 30, "security": 25, "infra_security": 20, "infra": 14, "support": 6,
+    "junior": 14, "senior": -40, "mid": -7, "security_plus": 15, "systems": 10,
+    "support_path": 12, "english": 5, "brazil_remote": 15, "metro": 10,
+    "local_only": -35, "foreign_only": -60
+  },
+  "skills": {
+    "Security+": "\\b(?:comptia )?security\\+",
+    "Linux": "\\blinux\\b",
+    "Networking": "\\b(?:tcp/ip|dns|routing|roteamento|vpn|ospf|vlan|bgp|networking)\\b",
+    "SIEM": "\\b(?:siem|splunk|qradar|wazuh|sentinel)\\b",
+    "EDR": "\\b(?:edr|xdr|crowdstrike|sentinelone)\\b",
+    "Incident response": "\\b(?:incident response|resposta a incidentes|dfir|csirt)\\b",
+    "Firewall": "\\b(?:firewalls?|fortigate|palo alto)\\b",
+    "Cloud": "\\b(?:aws|azure|gcp|google cloud)\\b",
+    "Windows Server": "\\b(?:windows server|active directory)\\b",
+    "Python": "\\bpython\\b",
+    "IAM": "\\b(?:iam|identity and access|gestao de identidades)\\b",
+    "MITRE ATT&CK": "\\bmitre att&ck\\b",
+    "English": "\\b(?:ingles (?:avancado|fluente)|fluent english|advanced english|english proficiency)\\b"
+  }
+}

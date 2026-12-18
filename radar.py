@@ -10,6 +10,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import build_opener, HTTPRedirectHandler, Request
 
+from providers import collect, ADAPTERS
+from ranking import classify
 
 FILTERS = json.loads(Path(__file__).with_name("filters.json").read_text())
 
@@ -21,7 +23,7 @@ class NoRedirect(HTTPRedirectHandler):
 
 def fetch(url):
     request = Request(url, headers={
-        "User-Agent": "CyberJobRadar/0.2 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
+        "User-Agent": "CyberJobRadar/0.3 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
         "Accept": "application/json",
     })
     for attempt in range(3):
@@ -51,51 +53,14 @@ def fetch(url):
     raise TimeoutError("retry budget")
 
 
-def collect(provider, slug, get=fetch):
-    if not re.fullmatch('[a-zA-Z0-9_-]+', slug):
-        raise ValueError("slug")
-    if provider == 'lever':
-        seen = set()
-        offset = 0
-        for _ in range(80):
-            page = get(f'https://api.lever.co/v0/postings/{slug}?mode=json&limit=100&skip={offset}')
-            if not isinstance(page, list):
-                raise ValueError("schema")
-            if not page:
-                return
-            before = len(seen)
-            offset += len(page)
-            for j in page:
-                if j['id'] in seen:
-                    continue
-                seen.add(j['id'])
-                yield j['id'], j['text'], j['hostedUrl'], j['categories'].get('location') or j.get('workplaceType')
-            if len(seen) == before:
-                raise ValueError("pagination")
-            if len(seen) - before != len(page):
-                print(json.dumps(dict(board=slug, warning="overlapping_pages", offset=offset)))
-        raise ValueError("page budget")
-    if provider == 'greenhouse':
-        data = get(f'https://boards-api.greenhouse.io/v1/boards/{slug}/jobs')
-        if data['meta']['total'] != len(data['jobs']):
-            raise ValueError("partial")
-        for j in data['jobs']:
-            yield j['id'], j['title'], j['absolute_url'], j['location']['name']
-    elif provider == 'ashby':
-        for j in get(f'https://api.ashbyhq.com/posting-api/job-board/{slug}')['jobs']:
-            if j['isListed'] is True:
-                yield j.get('id') or j['jobUrl'], j['title'], j['jobUrl'], j.get('location')
-    else:
-        raise ValueError("provider")
-
-
-def item(title, url, location=None):
+def item(title, url, location=None, description='', workplace=''):
     u = urlsplit(url)
     if u.scheme != 'https' or not re.fullmatch(r'[a-zA-Z0-9.-]+', u.netloc) or not title.strip():
         raise ValueError("invalid listing")
+    focus = bool(re.search(FILTERS['roles'], title, re.I) and not re.search(FILTERS['exclude'], title, re.I))
+    signals = classify(title, location, description, workplace) if focus else {}
     return dict(title=title.strip(), url=u._replace(fragment='').geturl(),
-                location=location, focus=bool(re.search(FILTERS['roles'], title, re.I) and not re.search(FILTERS['exclude'], title, re.I)),
-                regional=bool(re.search(FILTERS['region'], f'{title} {location or ""}', re.I)))
+                location=location, focus=focus, **signals)
 
 
 def import_links(rows):
@@ -111,7 +76,7 @@ def scan_provider(config, prior, now, get=fetch):
     health, items = {}, {}
     for provider, boards in config.items():
         denials = 0
-        deadline = time.monotonic() + 540
+        deadline = time.monotonic() + FILTERS['budgets']['provider']
         for slug in boards:
             print(json.dumps(dict(starting=slug)))
             board = f'{provider}/{slug}'
@@ -123,14 +88,17 @@ def scan_provider(config, prior, now, get=fetch):
                 continue
             started = time.monotonic()
 
+            budget = FILTERS['budgets']
+            limit = budget['overrides'].get(board, budget['board'])
+
             def bounded(url):
-                if time.monotonic() >= deadline or time.monotonic() - started > (420 if slug == 'jobgether' else 45):
+                if time.monotonic() >= deadline or time.monotonic() - started > limit:
                     raise TimeoutError("board budget")
                 return get(url)
 
             try:
-                batch = {f'{board}/{key}': item(title, url, loc)
-                         for key, title, url, loc in collect(provider, slug, bounded)}
+                batch = {f'{board}/{key}': item(*fields)
+                         for key, *fields in collect(provider, slug, bounded)}
                 denials = 0
                 health[board] = dict(status='ok' if batch else 'empty', count=len(batch))
                 for key, job in batch.items():
@@ -150,6 +118,11 @@ def scan_provider(config, prior, now, get=fetch):
 
 
 def scan(config, prior, now, get=fetch):
+    if not config or any(key not in ADAPTERS or not isinstance(slugs, list) or
+                         not slugs or len(slugs) != len(set(slugs)) or
+                         any(not isinstance(s, str) or not re.fullmatch('[a-zA-Z0-9_-]+', s) for s in slugs)
+                         for key, slugs in config.items()):
+        raise ValueError('Invalid or duplicate provider board configuration')
     # Only different hosts run concurrently. A single worker owns each provider.
     result = dict(generated_at=now, coverage={}, history=prior.get('history', {}).copy())
     by_url = {}
