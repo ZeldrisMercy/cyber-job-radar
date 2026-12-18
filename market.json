@@ -136,40 +136,40 @@
    }
   ]
  },
- "generated_at": "2026-12-18T21:10:08.507356+00:00",
- "junior_titles": 4,
- "sample": 1384,
+ "generated_at": "2026-12-18T23:04:00.786808+00:00",
+ "junior_titles": 8,
+ "sample": 1385,
  "schema": 1,
  "scope": "Unique title-matched Brazil and remote/regional URLs. Mentions, not requirements or eligibility.",
- "senior_titles": 603,
+ "senior_titles": 604,
  "skills": {
   "Cloud": 652,
   "EDR": 111,
   "English": 155,
   "Firewall": 124,
-  "IAM": 206,
+  "IAM": 205,
   "Incident response": 311,
   "Linux": 240,
   "MITRE ATT&CK": 69,
   "Networking": 385,
-  "Python": 443,
+  "Python": 445,
   "SIEM": 145,
   "Security+": 28,
   "Windows Server": 48
  },
  "tiers": {
-  "hold": 79,
+  "hold": 78,
   "priority": 18,
-  "review": 1287
+  "review": 1289
  },
  "top_boards": {
   "ashby/clickhouse": 29,
   "ashby/horizon3ai": 23,
-  "ashby/openai": 94,
+  "ashby/openai": 96,
   "ashby/payward": 26,
   "ashby/sophos": 48,
   "greenhouse/canonical": 39,
-  "greenhouse/gitlab": 19,
+  "greenhouse/gitlab": 18,
   "greenhouse/sezzle": 36,
   "greenhouse/zscaler": 22,
   "lever/bluelightconsulting": 203,
@@ -178,10 +178,10 @@
  },
  "tracks": {
   "defense": 81,
-  "infra": 509,
-  "infra_security": 154,
-  "security": 347,
-  "support": 293
+  "infra": 510,
+  "infra_security": 153,
+  "security": 346,
+  "support": 295
  },
- "with_description": 1370
+ "with_description": 1371
 }

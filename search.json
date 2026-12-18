@@ -1,7 +1,14 @@
 {
- "generated_at": "2026-12-18T21:10:08.507356+00:00",
+ "generated_at": "2026-12-18T23:04:00.786808+00:00",
  "local_day": "2026-12-18",
  "schema": 1,
+ "security_watch": [
+  "kryptus.gupy.io",
+  "ishtecnologia.gupy.io",
+  "netsecurity.gupy.io",
+  "vultuscyber.vagas.solides.com.br",
+  "ntsec.empregare.com"
+ ],
  "status": "planned_only",
  "targets": {
   "empregare": [

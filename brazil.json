@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:10:08.507356+00:00",
+ "generated_at": "2026-12-18T23:04:00.786808+00:00",
  "items": [
   {
    "board": "ashby/manychat",
@@ -365,6 +365,24 @@
    "url": "https://job-boards.greenhouse.io/capco/jobs/8476297"
   },
   {
+   "board": "lever/jobgether",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "junior",
+    "support_path",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": 47,
+   "skills": [],
+   "tier": "review",
+   "title": "Technical Support Engineer I",
+   "track": "support",
+   "url": "https://jobs.lever.co/jobgether/13089357-d77f-46f0-8387-ebb891bcdec4"
+  },
+  {
    "board": "greenhouse/c6bank",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -409,6 +427,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -428,6 +447,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -493,23 +513,6 @@
    "url": "https://jobs.ashbyhq.com/tako/27d5d3dc-1053-41ad-aef0-587de2d645bb"
   },
   {
-   "board": "lever/jobgether",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "support",
-    "support_path",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 33,
-   "skills": [],
-   "tier": "review",
-   "title": "Technical Support Engineer I",
-   "track": "support",
-   "url": "https://jobs.lever.co/jobgether/13089357-d77f-46f0-8387-ebb891bcdec4"
-  },
-  {
    "board": "greenhouse/c6bank",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -558,6 +561,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -576,6 +580,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -594,6 +599,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -612,6 +618,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -630,6 +637,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -648,6 +656,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -666,6 +675,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -684,6 +694,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -702,6 +713,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -720,6 +732,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -738,6 +751,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -756,6 +770,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -774,6 +789,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -792,6 +808,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -810,6 +827,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -828,6 +846,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -846,6 +865,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -864,6 +884,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -882,6 +903,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -900,6 +922,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -918,6 +941,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -936,6 +960,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -954,6 +979,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -972,6 +998,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -990,6 +1017,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/85f10415-7ea4-4fef-94b8-ce28319e8386",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -1008,6 +1036,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/c32f80f4-a5ad-4528-8a3c-25229e1732e1",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -1176,25 +1205,6 @@
    "title": "Microsoft Security Engineer Pleno | SECOPS",
    "track": "defense",
    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4741483005"
-  },
-  {
-   "board": "greenhouse/knowbe4",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 21,
-   "skills": [
-    "Cloud",
-    "Python"
-   ],
-   "tier": "review",
-   "title": "Snr. Site Reliability Engineer (Remote in Brazil)",
-   "track": "support",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857067002"
   },
   {
    "board": "greenhouse/c6bank",
@@ -2871,6 +2881,26 @@
    "title": "Staff Site Reliability Engineer (Remote in Brazil)",
    "track": "support",
    "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857082002"
+  },
+  {
+   "board": "greenhouse/knowbe4",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "senior",
+    "brazil_remote"
+   ],
+   "remote_hint": true,
+   "score": -19,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Snr. Site Reliability Engineer (Remote in Brazil)",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857067002"
   },
   {
    "board": "ashby/trustly",

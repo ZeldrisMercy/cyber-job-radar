@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:10:08.507356+00:00",
+ "generated_at": "2026-12-18T23:04:00.786808+00:00",
  "items": [
   {
    "board": "greenhouse/aspenviewtech",
@@ -287,6 +287,31 @@
    "url": "https://jobs.lever.co/jobgether/220be6d1-6d2a-4e3d-9f6b-a961dc7545b9"
   },
   {
+   "board": "ashby/delinea",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "junior",
+    "systems",
+    "support_path",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 42,
+   "skills": [
+    "Linux",
+    "Networking",
+    "Firewall",
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Advanced Support Engineer I",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/delinea/9e838678-126c-4e79-b2e8-e637d2329900"
+  },
+  {
    "board": "greenhouse/keepersecurity",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -375,6 +400,7 @@
   },
   {
    "board": "ashby/sophos",
+   "copy_group": "https://jobs.ashbyhq.com/sophos/b65ea67f-28fb-4fb8-a6c0-0a24536a3edb",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -438,6 +464,7 @@
   },
   {
    "board": "ashby/sophos",
+   "copy_group": "https://jobs.ashbyhq.com/sophos/b65ea67f-28fb-4fb8-a6c0-0a24536a3edb",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -643,6 +670,23 @@
    "title": "SOC Analyst",
    "track": "defense",
    "url": "https://jobs.ashbyhq.com/consensys/6151a76b-400a-450d-b6ab-f1494ec2ee4b"
+  },
+  {
+   "board": "ashby/sophos",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "security",
+    "junior",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 39,
+   "skills": [],
+   "tier": "review",
+   "title": "Cyber Risk Analyst I",
+   "track": "security",
+   "url": "https://jobs.ashbyhq.com/sophos/90c61488-308a-4c00-a2e0-c7473993d074"
   },
   {
    "board": "ashby/hostinger",
@@ -2138,30 +2182,6 @@
    "url": "https://jobs.ashbyhq.com/semperis/ab374b87-8b60-4ede-a6b6-13c6289acab4"
   },
   {
-   "board": "ashby/delinea",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "systems",
-    "support_path",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 28,
-   "skills": [
-    "Linux",
-    "Networking",
-    "Firewall",
-    "Cloud",
-    "Python"
-   ],
-   "tier": "review",
-   "title": "Advanced Support Engineer I",
-   "track": "support",
-   "url": "https://jobs.ashbyhq.com/delinea/9e838678-126c-4e79-b2e8-e637d2329900"
-  },
-  {
    "board": "greenhouse/keepersecurity",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -2338,22 +2358,6 @@
    ],
    "remote_hint": true,
    "score": 25,
-   "skills": [],
-   "tier": "review",
-   "title": "Cyber Risk Analyst I",
-   "track": "security",
-   "url": "https://jobs.ashbyhq.com/sophos/90c61488-308a-4c00-a2e0-c7473993d074"
-  },
-  {
-   "board": "ashby/sophos",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "security",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": 25,
    "skills": [
     "Incident response",
     "Firewall",
@@ -2476,6 +2480,7 @@
   },
   {
    "board": "ashby/openai",
+   "copy_group": "https://jobs.ashbyhq.com/openai/ec5a5d98-6314-44d9-9466-8d4d7ee866f6",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -2661,6 +2666,7 @@
   },
   {
    "board": "ashby/openai",
+   "copy_group": "https://jobs.ashbyhq.com/openai/ec5a5d98-6314-44d9-9466-8d4d7ee866f6",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -2914,6 +2920,7 @@
   },
   {
    "board": "lever/tryjeeves",
+   "copy_group": "https://jobs.lever.co/tryjeeves/f8ac1b50-36d4-4c2e-bb0e-35c74eb8a5d0",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -2935,6 +2942,7 @@
   },
   {
    "board": "lever/tryjeeves",
+   "copy_group": "https://jobs.lever.co/tryjeeves/f8ac1b50-36d4-4c2e-bb0e-35c74eb8a5d0",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -2956,6 +2964,7 @@
   },
   {
    "board": "lever/tryjeeves",
+   "copy_group": "https://jobs.lever.co/tryjeeves/f8ac1b50-36d4-4c2e-bb0e-35c74eb8a5d0",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -3274,6 +3283,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/6a03ce0d-a47c-409b-bc97-d408fa6effb3",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -3292,6 +3302,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/6a03ce0d-a47c-409b-bc97-d408fa6effb3",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -3751,6 +3762,7 @@
   },
   {
    "board": "ashby/harvey",
+   "copy_group": "https://jobs.ashbyhq.com/harvey/cf7e31c1-d44a-4453-977c-c8270ad274bf",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -3771,6 +3783,7 @@
   },
   {
    "board": "ashby/harvey",
+   "copy_group": "https://jobs.ashbyhq.com/harvey/cf7e31c1-d44a-4453-977c-c8270ad274bf",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -4483,6 +4496,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/601126a3-8077-4475-ad14-97541a3cfe28",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -4507,6 +4521,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/601126a3-8077-4475-ad14-97541a3cfe28",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -6757,6 +6772,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/3e8c17e7-511f-4cdb-ad13-577185d05032",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -6777,6 +6793,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/3e8c17e7-511f-4cdb-ad13-577185d05032",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -7423,6 +7440,7 @@
   },
   {
    "board": "ashby/delinea",
+   "copy_group": "https://jobs.ashbyhq.com/delinea/803dc58b-79c2-4d77-810d-61970b1852ca",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -7446,6 +7464,7 @@
   },
   {
    "board": "ashby/delinea",
+   "copy_group": "https://jobs.ashbyhq.com/delinea/803dc58b-79c2-4d77-810d-61970b1852ca",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8202,6 +8221,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8219,6 +8239,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8236,6 +8257,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8253,6 +8275,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8270,6 +8293,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8287,6 +8311,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8304,6 +8329,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8321,6 +8347,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8338,6 +8365,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8355,6 +8383,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8372,6 +8401,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8389,6 +8419,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8406,6 +8437,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8423,6 +8455,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8440,6 +8473,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8457,6 +8491,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8474,6 +8509,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8491,6 +8527,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8508,6 +8545,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8525,6 +8563,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8542,6 +8581,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8559,6 +8599,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8576,6 +8617,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8593,6 +8635,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8610,6 +8653,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8627,6 +8671,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8644,6 +8689,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8661,6 +8707,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8678,6 +8725,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8695,6 +8743,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8712,6 +8761,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8729,6 +8779,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8746,6 +8797,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8763,6 +8815,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8780,6 +8833,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8797,6 +8851,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8814,6 +8869,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8831,6 +8887,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8848,6 +8905,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8865,6 +8923,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8882,6 +8941,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8899,6 +8959,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8916,6 +8977,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8933,6 +8995,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8950,6 +9013,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8967,6 +9031,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -8984,6 +9049,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9001,6 +9067,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9018,6 +9085,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9035,6 +9103,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9052,6 +9121,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9069,6 +9139,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9086,6 +9157,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9103,6 +9175,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9120,6 +9193,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9137,6 +9211,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9154,6 +9229,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9171,6 +9247,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9188,6 +9265,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9205,6 +9283,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9222,6 +9301,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9239,6 +9319,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9256,6 +9337,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9273,6 +9355,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9290,6 +9373,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9307,6 +9391,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9324,6 +9409,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9341,6 +9427,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9358,6 +9445,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9375,6 +9463,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9392,6 +9481,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9409,6 +9499,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9426,6 +9517,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9443,6 +9535,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9460,6 +9553,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9477,6 +9571,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9494,6 +9589,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9511,6 +9607,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9528,6 +9625,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9545,6 +9643,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9562,6 +9661,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9579,6 +9679,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9596,6 +9697,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9613,6 +9715,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9630,6 +9733,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9647,6 +9751,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9664,6 +9769,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9681,6 +9787,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9698,6 +9805,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9715,6 +9823,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9732,6 +9841,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9749,6 +9859,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9766,6 +9877,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9783,6 +9895,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9800,6 +9913,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9817,6 +9931,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9834,6 +9949,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9851,6 +9967,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9868,6 +9985,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9885,6 +10003,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9902,6 +10021,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9919,6 +10039,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9936,6 +10057,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9953,6 +10075,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9970,6 +10093,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -9987,6 +10111,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10004,6 +10129,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10021,6 +10147,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10038,6 +10165,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10055,6 +10183,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10072,6 +10201,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10089,6 +10219,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10106,6 +10237,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10123,6 +10255,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10140,6 +10273,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10157,6 +10291,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10174,6 +10309,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10191,6 +10327,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10208,6 +10345,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10225,6 +10363,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10242,6 +10381,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10259,6 +10399,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10276,6 +10417,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10293,6 +10435,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10310,6 +10453,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10327,6 +10471,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10344,6 +10489,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10361,6 +10507,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10378,6 +10525,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10395,6 +10543,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10412,6 +10561,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10429,6 +10579,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10446,6 +10597,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10463,6 +10615,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10480,6 +10633,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10497,6 +10651,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10514,6 +10669,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10531,6 +10687,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10548,6 +10705,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10565,6 +10723,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10582,6 +10741,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10599,6 +10759,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10616,6 +10777,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10633,6 +10795,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10650,6 +10813,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10667,6 +10831,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10684,6 +10849,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10701,6 +10867,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10718,6 +10885,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10735,6 +10903,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10752,6 +10921,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10769,6 +10939,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10786,6 +10957,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10803,6 +10975,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10820,6 +10993,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10837,6 +11011,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10854,6 +11029,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10871,6 +11047,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10888,6 +11065,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10905,6 +11083,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10922,6 +11101,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10939,6 +11119,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10956,6 +11137,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10973,6 +11155,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -10990,6 +11173,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11007,6 +11191,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11024,6 +11209,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11041,6 +11227,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11058,6 +11245,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11075,6 +11263,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11092,6 +11281,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11109,6 +11299,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11126,6 +11317,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11143,6 +11335,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ffbd7e25-c112-40e2-8841-0a5b6d802927",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11160,6 +11353,7 @@
   },
   {
    "board": "lever/bluelightconsulting",
+   "copy_group": "https://jobs.lever.co/bluelightconsulting/ff217351-9fc6-4f15-8cb7-a8445bd1605d",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11232,6 +11426,7 @@
   },
   {
    "board": "ashby/clickhouse",
+   "copy_group": "https://jobs.ashbyhq.com/clickhouse/e294a839-0c55-4fc1-8208-0c1df496fd00",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -11255,6 +11450,7 @@
   },
   {
    "board": "ashby/clickhouse",
+   "copy_group": "https://jobs.ashbyhq.com/clickhouse/92e03020-45c8-4585-b308-2b9a856b91a2",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -11278,6 +11474,7 @@
   },
   {
    "board": "ashby/clickhouse",
+   "copy_group": "https://jobs.ashbyhq.com/clickhouse/e294a839-0c55-4fc1-8208-0c1df496fd00",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -11301,6 +11498,7 @@
   },
   {
    "board": "ashby/clickhouse",
+   "copy_group": "https://jobs.ashbyhq.com/clickhouse/92e03020-45c8-4585-b308-2b9a856b91a2",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -11424,6 +11622,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/bf670e02-0821-41c2-a37d-462703e96329",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11443,6 +11642,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/bf670e02-0821-41c2-a37d-462703e96329",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -11698,6 +11898,7 @@
   },
   {
    "board": "ashby/sensor-tower",
+   "copy_group": "https://jobs.ashbyhq.com/sensor-tower/ee3518ff-2e27-4b88-9662-411b7474806b",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -11714,6 +11915,7 @@
   },
   {
    "board": "ashby/sensor-tower",
+   "copy_group": "https://jobs.ashbyhq.com/sensor-tower/ee3518ff-2e27-4b88-9662-411b7474806b",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -11730,6 +11932,7 @@
   },
   {
    "board": "ashby/sensor-tower",
+   "copy_group": "https://jobs.ashbyhq.com/sensor-tower/ee3518ff-2e27-4b88-9662-411b7474806b",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -11793,6 +11996,24 @@
    "title": "AI Support Engineer - Tokyo",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/openai/f520fee9-859b-41e4-9f0b-ae03da7fca88"
+  },
+  {
+   "board": "ashby/openai",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 6,
+   "skills": [
+    "Python"
+   ],
+   "tier": "review",
+   "title": "AI Support Engineer, Ads - Singapore",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e"
   },
   {
    "board": "ashby/openai",
@@ -11987,6 +12208,24 @@
    "title": "AI Support Engineer - Toronto (Weekend Shift)",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/openai/186bf7d1-0531-47fc-8e81-4429cbd3b5cb"
+  },
+  {
+   "board": "ashby/openai",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": 6,
+   "skills": [
+    "Python"
+   ],
+   "tier": "review",
+   "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95"
   },
   {
    "board": "ashby/hiya",
@@ -12602,6 +12841,7 @@
   },
   {
    "board": "ashby/pragmatike",
+   "copy_group": "https://jobs.ashbyhq.com/pragmatike/d68f2c0a-2888-459c-9e3b-562ed011a41b",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -12659,6 +12899,7 @@
   },
   {
    "board": "ashby/pragmatike",
+   "copy_group": "https://jobs.ashbyhq.com/pragmatike/d68f2c0a-2888-459c-9e3b-562ed011a41b",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -12734,6 +12975,7 @@
   },
   {
    "board": "ashby/sophos",
+   "copy_group": "https://jobs.ashbyhq.com/sophos/b6823e57-b9e9-41e9-9545-114aea10ae13",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -12756,6 +12998,7 @@
   },
   {
    "board": "ashby/sophos",
+   "copy_group": "https://jobs.ashbyhq.com/sophos/b6823e57-b9e9-41e9-9545-114aea10ae13",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -14039,6 +14282,7 @@
   },
   {
    "board": "greenhouse/tenableinc",
+   "copy_group": "https://job-boards.greenhouse.io/tenableinc/jobs/5511344008",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14061,6 +14305,7 @@
   },
   {
    "board": "greenhouse/tenableinc",
+   "copy_group": "https://job-boards.greenhouse.io/tenableinc/jobs/5511344008",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14105,6 +14350,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8031668003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14127,6 +14373,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8031668003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14149,6 +14396,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8031668003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14171,6 +14419,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8031668003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14193,6 +14442,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8031668003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14241,6 +14491,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8031467003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14267,6 +14518,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8031467003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14293,6 +14545,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8031467003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14319,6 +14572,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8031467003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14345,6 +14599,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8031467003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -14987,6 +15242,7 @@
   },
   {
    "board": "ashby/makai-labs",
+   "copy_group": "https://jobs.ashbyhq.com/makai-labs/d563ac6e-31b0-4fb9-967b-f6cda3660034",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -15012,6 +15268,7 @@
   },
   {
    "board": "ashby/makai-labs",
+   "copy_group": "https://jobs.ashbyhq.com/makai-labs/d563ac6e-31b0-4fb9-967b-f6cda3660034",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -15128,6 +15385,7 @@
   },
   {
    "board": "ashby/harvey",
+   "copy_group": "https://jobs.ashbyhq.com/harvey/90421e4b-77d2-40a4-bb7f-80d2a0a9b5b3",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -15149,6 +15407,7 @@
   },
   {
    "board": "ashby/harvey",
+   "copy_group": "https://jobs.ashbyhq.com/harvey/90421e4b-77d2-40a4-bb7f-80d2a0a9b5b3",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -15300,29 +15559,6 @@
    "title": "Senior Threat Detection Engineer",
    "track": "defense",
    "url": "https://jobs.ashbyhq.com/chainalysis-careers/d5239a5d-5c16-47e1-a0ba-fa4a103af2fb"
-  },
-  {
-   "board": "ashby/chainalysis-careers",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "infra_security",
-    "senior",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -10,
-   "skills": [
-    "Networking",
-    "Cloud",
-    "Python",
-    "IAM"
-   ],
-   "tier": "review",
-   "title": "Senior Security Engineer, Infrastructure",
-   "track": "infra_security",
-   "url": "https://jobs.ashbyhq.com/chainalysis-careers/79370191-233b-4d60-94cc-26914b98f75e"
   },
   {
    "board": "ashby/silver",
@@ -15490,7 +15726,7 @@
     "Cloud"
    ],
    "tier": "review",
-   "title": "Senior Cyber Incident Response Analyst",
+   "title": "Senior Incident Response Consultant (L3)",
    "track": "defense",
    "url": "https://job-boards.greenhouse.io/nttdatausa/jobs/8990526002"
   },
@@ -16093,6 +16329,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8032215003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -16119,6 +16356,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8032215003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -16145,6 +16383,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8032215003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -16171,6 +16410,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/8032215003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -16197,6 +16437,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/7994204003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -16222,6 +16463,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/7994204003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -16247,6 +16489,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/7994204003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -16272,6 +16515,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/7994204003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -16297,6 +16541,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/7994204003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -16322,6 +16567,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/7994204003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -16347,6 +16593,7 @@
   },
   {
    "board": "greenhouse/sezzle",
+   "copy_group": "https://job-boards.greenhouse.io/sezzle/jobs/7994204003",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -18679,6 +18926,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/c64e0a79-c3a9-4c12-b378-68cd79d3d932",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -18696,6 +18944,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/ad27e3b9-35ce-4f61-81c8-21cd136340b2",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -18734,6 +18983,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/ad27e3b9-35ce-4f61-81c8-21cd136340b2",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -18751,6 +19001,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/c64e0a79-c3a9-4c12-b378-68cd79d3d932",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -19771,6 +20022,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/d62250a9-363c-43b0-b3de-958e3cc9f97b",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -19792,6 +20044,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/b5a4e035-2b39-458e-ba88-bf5eaef4399e",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -19832,6 +20085,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/b5a4e035-2b39-458e-ba88-bf5eaef4399e",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -19852,6 +20106,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/d62250a9-363c-43b0-b3de-958e3cc9f97b",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -19935,6 +20190,7 @@
   },
   {
    "board": "greenhouse/gitlab",
+   "copy_group": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -19956,6 +20212,7 @@
   },
   {
    "board": "greenhouse/gitlab",
+   "copy_group": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -20623,6 +20880,26 @@
     "Networking"
    ],
    "tier": "review",
+   "title": "Technical Systems Program Manager, Support",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429"
+  },
+  {
+   "board": "ashby/openai",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "support",
+    "senior",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": -24,
+   "skills": [
+    "Networking"
+   ],
+   "tier": "review",
    "title": "Support Systems Architect",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b"
@@ -21248,6 +21525,26 @@
    "url": "https://jobs.lever.co/coderio/e2caacf4-484f-40af-8dae-13267ce3d782"
   },
   {
+   "board": "ashby/oscilar",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
+    "infra",
+    "senior",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": -26,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Sr. Staff+ Infrastructure/Site Reliability Engineer (SRE)",
+   "track": "infra",
+   "url": "https://jobs.ashbyhq.com/oscilar/61a1f693-498c-4229-ae9d-4c0b16a98c95"
+  },
+  {
    "board": "ashby/openai",
    "description_used": true,
    "first_seen": "2026-12-18",
@@ -21781,6 +22078,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/ef4b731a-ae75-4e60-a9df-96eaf5aa31eb",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -21800,6 +22098,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/ecbab262-1f21-4194-9a50-bb8cd754e043",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -21819,6 +22118,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/ef4b731a-ae75-4e60-a9df-96eaf5aa31eb",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -21838,6 +22138,7 @@
   },
   {
    "board": "ashby/payward",
+   "copy_group": "https://jobs.ashbyhq.com/Payward/ecbab262-1f21-4194-9a50-bb8cd754e043",
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
@@ -22019,23 +22320,6 @@
    "title": "Support Vendor Manager, APAC",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/openai/d4fed8a0-cf2a-49b1-b216-80d710827e16"
-  },
-  {
-   "board": "ashby/openai",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "support",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -34,
-   "skills": [],
-   "tier": "review",
-   "title": "Support Operations Manager",
-   "track": "support",
-   "url": "https://jobs.ashbyhq.com/openai/c7f26e3d-7345-44a6-8e5a-3599679bfe9e"
   },
   {
    "board": "ashby/openai",
@@ -22984,6 +23268,7 @@
   },
   {
    "board": "ashby/agent",
+   "copy_group": "https://jobs.ashbyhq.com/Agent/ce1d0130-d9b4-413b-a751-bd22ce906b19",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -23001,6 +23286,7 @@
   },
   {
    "board": "ashby/agent",
+   "copy_group": "https://jobs.ashbyhq.com/Agent/ce1d0130-d9b4-413b-a751-bd22ce906b19",
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
@@ -23543,6 +23829,25 @@
    "description_used": true,
    "first_seen": "2026-12-18",
    "reasons": [
+    "support",
+    "junior",
+    "support_path",
+    "foreign_only",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": -28,
+   "skills": [],
+   "tier": "hold",
+   "title": "Support Engineer I (FC, Weekend Shift)",
+   "track": "support",
+   "url": "https://jobs.ashbyhq.com/replit/951e0ebb-a957-45fa-8763-d56ba46750b4"
+  },
+  {
+   "board": "ashby/replit",
+   "description_used": true,
+   "first_seen": "2026-12-18",
+   "reasons": [
     "defense",
     "foreign_only",
     "verify_location"
@@ -23696,24 +24001,6 @@
    "url": "https://jobs.ashbyhq.com/replit/f4254bd9-e155-4294-8239-6c2033e37136"
   },
   {
-   "board": "ashby/replit",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "support",
-    "support_path",
-    "foreign_only",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -42,
-   "skills": [],
-   "tier": "hold",
-   "title": "Support Engineer I (FC, Weekend Shift)",
-   "track": "support",
-   "url": "https://jobs.ashbyhq.com/replit/951e0ebb-a957-45fa-8763-d56ba46750b4"
-  },
-  {
    "board": "lever/jobgether",
    "description_used": true,
    "first_seen": "2026-12-17",
@@ -23730,26 +24017,6 @@
    "title": "Customer Support Specialist",
    "track": "support",
    "url": "https://jobs.lever.co/jobgether/e7f0bc14-9188-4308-923f-9aa095b18be5"
-  },
-  {
-   "board": "greenhouse/knowbe4",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "foreign_only",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -54,
-   "skills": [
-    "Cloud",
-    "Python"
-   ],
-   "tier": "hold",
-   "title": "Snr. Site Reliability Engineer (Remote)",
-   "track": "support",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8856989002"
   },
   {
    "board": "ashby/replit",
@@ -23956,24 +24223,6 @@
    "title": "Senior Recruiter, Security",
    "track": "security",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8957660002"
-  },
-  {
-   "board": "greenhouse/gitlab",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "security",
-    "senior",
-    "foreign_only",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -75,
-   "skills": [],
-   "tier": "hold",
-   "title": "Principal Security GRC Manager, Legal Assurance (USA)",
-   "track": "security",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8927630002"
   },
   {
    "board": "greenhouse/gitlab",
@@ -24199,6 +24448,27 @@
    "title": "Staff Site Reliability Engineer (Remote)",
    "track": "support",
    "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857004002"
+  },
+  {
+   "board": "greenhouse/knowbe4",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "support",
+    "senior",
+    "foreign_only",
+    "verify_location"
+   ],
+   "remote_hint": true,
+   "score": -94,
+   "skills": [
+    "Cloud",
+    "Python"
+   ],
+   "tier": "hold",
+   "title": "Snr. Site Reliability Engineer (Remote)",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8856989002"
   },
   {
    "board": "greenhouse/gitlab",

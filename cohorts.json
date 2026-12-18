@@ -9,9 +9,9 @@
   },
   "ok": 158,
   "priority": 1,
-  "regional": 586
+  "regional": 588
  },
- "generated_at": "2026-12-18T21:10:08.507356+00:00",
+ "generated_at": "2026-12-18T23:04:00.786808+00:00",
  "original": {
   "boards": 101,
   "brazil": 123,
@@ -22,7 +22,7 @@
   },
   "ok": 101,
   "priority": 17,
-  "regional": 798
+  "regional": 797
  },
  "schema": 1
 }
