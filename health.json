@@ -5,7 +5,7 @@
    "status": "ok"
   },
   "ashby/anyone-ai": {
-   "count": 177,
+   "count": 175,
    "status": "ok"
   },
   "ashby/apex-technology-inc": {
@@ -33,7 +33,7 @@
    "status": "ok"
   },
   "ashby/delinea": {
-   "count": 78,
+   "count": 79,
    "status": "ok"
   },
   "ashby/doctoralia-brasil": {
@@ -89,7 +89,7 @@
    "status": "ok"
   },
   "ashby/payward": {
-   "count": 53,
+   "count": 52,
    "status": "ok"
   },
   "ashby/posh-ai": {
@@ -113,7 +113,7 @@
    "status": "ok"
   },
   "ashby/semperis": {
-   "count": 29,
+   "count": 25,
    "status": "ok"
   },
   "ashby/skiffra": {
@@ -141,7 +141,7 @@
    "status": "ok"
   },
   "ashby/tilthq": {
-   "count": 24,
+   "count": 25,
    "status": "ok"
   },
   "ashby/tivita": {
@@ -149,15 +149,15 @@
    "status": "ok"
   },
   "ashby/trm-labs": {
-   "count": 78,
+   "count": 79,
    "status": "ok"
   },
   "ashby/truelogic": {
-   "count": 86,
+   "count": 81,
    "status": "ok"
   },
   "ashby/vanta": {
-   "count": 39,
+   "count": 40,
    "status": "ok"
   },
   "ashby/vidmob": {
@@ -181,11 +181,11 @@
    "status": "ok"
   },
   "greenhouse/aloyoga": {
-   "count": 428,
+   "count": 427,
    "status": "ok"
   },
   "greenhouse/alpaca": {
-   "count": 78,
+   "count": 77,
    "status": "ok"
   },
   "greenhouse/aspenviewtech": {
@@ -201,7 +201,7 @@
    "status": "ok"
   },
   "greenhouse/capco": {
-   "count": 656,
+   "count": 658,
    "status": "ok"
   },
   "greenhouse/clara": {
@@ -225,7 +225,7 @@
    "status": "ok"
   },
   "greenhouse/flexport": {
-   "count": 228,
+   "count": 230,
    "status": "ok"
   },
   "greenhouse/getnet": {
@@ -233,7 +233,7 @@
    "status": "ok"
   },
   "greenhouse/gitlab": {
-   "count": 235,
+   "count": 234,
    "status": "ok"
   },
   "greenhouse/gympass": {
@@ -241,7 +241,7 @@
    "status": "ok"
   },
   "greenhouse/ifoodcarreiras": {
-   "count": 82,
+   "count": 81,
    "status": "ok"
   },
   "greenhouse/ilia": {
@@ -253,7 +253,7 @@
    "status": "ok"
   },
   "greenhouse/inter": {
-   "count": 78,
+   "count": 77,
    "status": "ok"
   },
   "greenhouse/jusbrasil": {
@@ -293,7 +293,7 @@
    "status": "ok"
   },
   "greenhouse/tenableinc": {
-   "count": 56,
+   "count": 55,
    "status": "ok"
   },
   "greenhouse/turing": {
@@ -341,7 +341,7 @@
    "status": "ok"
   },
   "lever/ciandt": {
-   "count": 68,
+   "count": 69,
    "status": "ok"
   },
   "lever/coins": {
@@ -357,7 +357,7 @@
    "status": "ok"
   },
   "lever/jobgether": {
-   "count": 3548,
+   "count": 3896,
    "status": "ok"
   },
   "lever/jumpcloud": {
@@ -405,12 +405,12 @@
    "status": "ok"
   }
  },
- "generated_at": "2026-12-17T22:55:21.938093+00:00",
+ "generated_at": "2026-12-18T06:39:58.435683+00:00",
  "review": {
-  "brazil": 87,
-  "other": 531,
+  "brazil": 91,
+  "other": 561,
   "remote": 164
  },
- "unique": 11423,
+ "unique": 11762,
  "withheld": 0
 }
