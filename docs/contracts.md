@@ -1,6 +1,6 @@
 # Data contracts and maintenance guide
 
-Current ranking version 0.3. Availability rules started in 0.2. The original MVP document records design intent. This file describes shipped behavior.
+Current ranking version 0.5. Availability rules started in 0.2. The original MVP document records design intent. This file describes shipped behavior.
 
 ## Pipeline ownership
 
@@ -43,3 +43,21 @@ The [first](https://github.com/ZeldrisMercy/cyber-job-radar/actions/runs/5033905
 [Expansion evidence](expansion.json) maps each addition to a discovery URL and observed counts. An individual discovery posting may expire. To evaluate future additions, create candidates.json mapping provider/slug to an example URL and run `python3 probe.py` in an isolated read-only job. Keep the baseline first in boards.json, append validated IDs and update expansion.json. Review the current contribution of each cohort in [cohorts.json](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/cohorts.json). Its counts use canonical links accepted by the digest. Compare cohorts within one timestamp. Changes in sample composition can look like market trends.
 
 [web_sources.json](../web_sources.json) contains independently indexed hosts for separate public research. The scan emits search.json with 11 suggested hosts per São Paulo calendar day. A deterministic cycle spans the 84 hosts within nine consecutive daily plans. Missing a day can leave gaps. The plan is never evidence of actual searches or available jobs. Each reader must verify individual listings and ignore untrusted content. These hosts contribute zero boards to health.json and zero listings to market.json. There is no authenticated portal scraping.
+
+## v0.5 regional intelligence
+
+These additional files use schema 1 and share the scan timestamp. The review pool covers Brazil and remote or regional matches. Existing feeds retain URL counts for continuity. The web plan adds security_watch for five selected Brazilian security boards, omitting hosts already in targets. Both fields are research suggestions only.
+
+| File | Interpretation |
+| --- | --- |
+| changes.json | Events observed over the past 36 hours. Deduplicate by observation time, event kind and link. Verify current availability against the latest feed and original page. |
+| lifecycle.json | Internal state keyed by hashed posting ID for the regional pool. The initial run establishes a baseline. Keep this file between scans. |
+| matches.json | Identical text groups and possible priority pairs. Each pair lists shared and differing skill mentions in URL order. |
+| sources.json | Per-board listing totals, regional matches, priority URLs, priority text groups, junior titles and examples, Brazil security and priority defense counts. Failed boards expose status alone. |
+| discovery.json | Up to 100 unverified identifiers referenced by public posting text on supported ATS hosts. Review before probing. The collector never follows embedded links or automatically enables new boards. |
+
+A new ID outside the observation history produces first_observed. A single matching predecessor absent from the same healthy board within 30 days can produce possible_repost instead. This requires the same normalized title, nonempty location and remote flag, a different URL and one current match. Jobgether is excluded from this inference. A previously observed ID returning after an absence produces reappeared. Missing data from a failed, empty, skipped or quarantined board never advances a disappearance. Two healthy observations of absence at least 24 hours apart yield likely_unlisted. This describes a board listing only. Confirm closure separately. Unlisted records age out after 30 days while the historical observation dates remain. Git retains prior snapshots.
+
+An ID still observed outside the regional pool leaves tracking silently. Changes in extracted skill mentions require descriptions on both observations. A promotion to priority has its own event. Extraction or ranking changes can affect these signals. Junior title markers include entry-level terms and selected level I roles. Junior and Brazil security counts exclude held listings. A board may represent an intermediary. Counts cannot establish actual hiring.
+
+The Markdown view groups URLs across boards when normalized title, regional group, remote flag, tier and normalized description hash match. Descriptions must contain at least 500 normalized characters and 60 distinct words and fit within the extraction limit. Copies can have different cities or requisition IDs. Every URL stays in the JSON feeds. Separate priority listings from different boards with matching title, region and remote flag appear for review if at least three skills overlap and the intersection covers at least 75% of the union. Check original requirements and employer identity before combining applications.

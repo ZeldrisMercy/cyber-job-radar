@@ -1,6 +1,8 @@
 """Build small, public, review-only link feeds from a local scan."""
 from datetime import datetime
-import hashlib
+import intelligence
+import lifecycle
+from intelligence import HOSTS
 import recovery
 import coverage_report
 import market
@@ -9,11 +11,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
-HOSTS = {
-    'ashby': {'jobs.ashbyhq.com'},
-    'lever': {'jobs.lever.co'},
-    'greenhouse': {'boards.greenhouse.io', 'job-boards.greenhouse.io'},
-}
+
 def public_url(job):
     provider, slug, key = job['key'].split('/', 2)
     u = urlsplit(job['url'])
@@ -26,13 +24,15 @@ def public_url(job):
     return None
 
 
-def digest(report, state):
+def digest(report, state, observations=None, signatures=None):
     today = datetime.fromisoformat(report['generated_at']).date().isoformat()
     groups = {'brazil': [], 'remote': [], 'other': []}
     skipped = 0
     unique = set()
+    for key in report.get('also_observed', []):
+        state.setdefault(lifecycle.digest_key(key), [today, today])[1] = today
     for job in report['items']:
-        fingerprint = hashlib.sha256(job['key'].encode()).hexdigest()[:32]
+        fingerprint = lifecycle.digest_key(job['key'])
         dates = state.setdefault(fingerprint, [today, today])
         dates[1] = today
         if not job['focus']:
@@ -49,6 +49,10 @@ def digest(report, state):
         for field in ('tier', 'score', 'track', 'reasons', 'skills', 'description_used', 'remote_hint'):
             row[field] = job[field]
         groups[job['region']].append(row)
+        if job['region'] in ('brazil', 'remote') and observations is not None:
+            observations[fingerprint] = lifecycle.observe(job, row)
+        if signatures is not None:
+            signatures[link] = job.get('copy_hash')
     for rows in groups.values():
         rows.sort(key=lambda j: (j['score'], j['first_seen'], j['url']), reverse=True)
         rows.sort(key=lambda j: ('priority', 'review', 'hold').index(j['tier']))
@@ -65,10 +69,26 @@ def main():
     statefile = output / 'history.json'
     state = json.loads(statefile.read_text()) if statefile.exists() else {}
     availability = recovery.reconcile(report, recovery.read(output, 'health', {}))
-    groups, skipped = digest(report, state)
+    if not report['items']:
+        raise SystemExit('No usable listings. Preserve previous data.')
+    now = report['generated_at']
+    known = set(state)
+    observed = {lifecycle.digest_key(job['key']) for job in report['items']}
+    observed.update(lifecycle.digest_key(k) for k in report.get('also_observed', []))
+    observations, signatures = {}, {}
+    groups, skipped = digest(report, state, observations, signatures)
+    tracking = lifecycle.transitions(recovery.read(output, 'lifecycle', {}), observations,
+                                     observed, report['coverage'], now, known)
+    updates = lifecycle.changes(tracking, recovery.read(output, 'changes', {}))
+    save(output / 'lifecycle.json', tracking)
+    save(output / 'changes.json', updates)
+    save(output / 'discovery.json', intelligence.discover(report))
+    pairs = intelligence.clusters(groups, signatures, now)
+    save(output / 'matches.json', pairs)
     counts = {group: len(rows) for group, rows in groups.items()}
     stats = dict(generated_at=report['generated_at'], unique=len(report['items']),
                  review=counts, withheld=skipped, coverage=report['coverage'], schema=2, **availability)
+    save(output / 'sources.json', intelligence.sources(stats, groups))
     cached = recovery.recover(output, stats, groups)
     stats['recovered'] = len(cached)
     if stats['alerts']:
@@ -89,8 +109,6 @@ def main():
     save(output / 'recovery.json', dict(generated_at=report['generated_at'], items=cached))
     print(json.dumps({k: v for k, v in stats.items() if k != 'coverage'}))
     save(output / 'health.json', stats)
-    if not report['items']:
-        raise SystemExit('No usable listings. Preserve previous data.')
     statefile.write_text('{\n' + ',\n'.join(json.dumps(k) + ':' + json.dumps(state[k]) for k in sorted(state)) + '\n}\n')
     for group, rows in groups.items():
         save(output / f'{group}.json', dict(generated_at=report['generated_at'], items=rows))

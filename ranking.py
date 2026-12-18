@@ -1,5 +1,6 @@
 """Transparent bilingual triage. Return structured signals, never job descriptions."""
 import html
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
@@ -10,7 +11,7 @@ SKILLS = {name: re.compile(pattern) for name, pattern in CONFIG['skills'].items(
 BRAZIL = re.compile(r'\b(brasil|brazil|br|sao paulo|rio de janeiro|curitiba|florianopolis|porto alegre|recife|minas gerais|brasilia|salvador|fortaleza|campinas)\b')
 METRO = re.compile(r'\b(belo horizonte|contagem|betim|nova lima|bh)\b')
 REMOTE = re.compile(r'\b(remote|remot[oa]s?|home office|teletrabalho|work from home|anywhere|worldwide)\b')
-SENIOR = re.compile(r'\b(senior|sr|principal|staff|lead|head|manager|diretor|director|vp|gerente|coordenador|especialista|lider|chief|master|architect|arquiteto|arquiteta|specialist iii|distinguished|executive|ciso)\b')
+SENIOR = re.compile(r'\b(senior|sr|snr|principal|staff|lead|head|manager|diretor|director|vp|gerente|coordenador|especialista|lider|chief|master|architect|arquiteto|arquiteta|specialist iii|distinguished|executive|ciso)\b')
 DEFENSE = re.compile(r'\b(soc|blue team|defensive security|security operations|incident response|resposta a incidentes|csirt|dfir|threat hunting|detection engineer|mdr|sirt|secops)\b')
 SECURITY = re.compile(r'security|seguranca|cyber|ciber|\b(iam|grc|pam|siem|edr|infosec|firewall|devsecops)\b')
 INFRA = re.compile(r'infra|network|redes|linux|sysadmin|systems? admin|cloud engineer|\b(sre|sysops|devops|n2|l2|tier 2)\b')
@@ -29,6 +30,9 @@ def classify(title, location='', description='', workplace='', weights=None):
     title = normalize(title)
     geo = normalize(f"{title} {location or ''} {workplace or ''}")
     body = normalize(re.sub(r'<[^>]{1,512}>', ' ', html.unescape((description or '')[:64000])))
+    signature = None
+    if len(body) >= 500 and len(description or '') <= 64000 and len(set(body.split())) >= 60:
+        signature = sha256(body.encode()).hexdigest()
     text = f'{title} {body}'
     skills = [name for name, pattern in SKILLS.items() if pattern.search(text)]
     defense = bool(DEFENSE.search(title))
@@ -51,12 +55,12 @@ def classify(title, location='', description='', workplace='', weights=None):
     remote = bool(REMOTE.search(geo)) and not re.search(r'\b(no remote|not remote|nao remoto)\b', geo)
     region = 'brazil' if brazil else 'remote' if remote or re.search(r'latam|latin america|americas|global|south america', geo) else 'other'
     senior = bool(SENIOR.search(title))
-    junior = bool(re.search(r'\b(junior|jr|entry level|trainee|nivel 1|tier 1|l1|n1)\b', title))
+    junior = bool(re.search(r'\b(junior|jr|entry[ -]level|trainee|nivel 1|tier 1|l1|n1|(?:analyst|technician|engineer|soc) i)\b', title))
     mid = bool(re.search(r'\b(pleno|mid|intermediate|ii)\b', title))
     blocked = (bool(EXCLUDE.search(title)) and not defense) or bool(
         re.search(r'\b(intune|m365|microsoft 365)\b', title) and not security and not specialist)
     rules = {
-        'junior': junior and not senior, 'senior': senior, 'mid': mid and not senior,
+        'junior': junior and not senior and not mid, 'senior': senior, 'mid': mid and not senior,
         'security_plus': 'Security+' in skills, 'english': 'English' in skills,
         'systems': 'Networking' in skills or 'Linux' in skills,
         'support_path': bool(re.search(r'(?:experiencia|experience).{0,60}(?:suporte tecnico|technical support|it support)', body)),
@@ -79,5 +83,5 @@ def classify(title, location='', description='', workplace='', weights=None):
         reasons.append('scope')
     if not (metro or (remote and (brazil or regional))):
         reasons.append('verify_location')
-    return dict(track=track, score=score, reasons=reasons, skills=skills, tier=tier,
+    return dict(copy_hash=signature, track=track, score=score, reasons=reasons, skills=skills, tier=tier,
                 region=region, description_used=bool(body), remote_hint=remote)

@@ -12,6 +12,7 @@ from urllib.request import build_opener, HTTPRedirectHandler, Request
 
 from providers import collect, ADAPTERS
 from ranking import classify
+from intelligence import references
 
 FILTERS = json.loads(Path(__file__).with_name("filters.json").read_text())
 
@@ -23,7 +24,7 @@ class NoRedirect(HTTPRedirectHandler):
 
 def fetch(url):
     request = Request(url, headers={
-        "User-Agent": "CyberJobRadar/0.4 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
+        "User-Agent": "CyberJobRadar/0.5 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
         "Accept": "application/json",
     })
     for attempt in range(3):
@@ -60,7 +61,7 @@ def item(title, url, location=None, description='', workplace=''):
     focus = bool(re.search(FILTERS['roles'], title, re.I) and not re.search(FILTERS['exclude'], title, re.I))
     signals = classify(title, location, description, workplace) if focus else {}
     return dict(title=title.strip(), url=u._replace(fragment='').geturl(),
-                location=location, focus=focus, **signals)
+                location=location, focus=focus, references=references(description), **signals)
 
 
 def import_links(rows):
@@ -104,7 +105,7 @@ def scan_provider(config, prior, now, get=fetch):
                 for key, job in batch.items():
                     first = history.get(key, {}).get('first_seen', now)
                     history[key] = dict(first_seen=first, last_seen=now)
-                    items.setdefault(job['url'], dict(job, key=key, first_seen=first))
+                    items[key] = dict(job, key=key, first_seen=first)
             except Exception as exc:
                 if isinstance(exc, HTTPError):
                     exc.close()
@@ -126,6 +127,7 @@ def scan(config, prior, now, get=fetch):
     # Only different hosts run concurrently. A single worker owns each provider.
     result = dict(generated_at=now, coverage={}, history=prior.get('history', {}).copy())
     by_url = {}
+    result['also_observed'] = []
     with ThreadPoolExecutor(max_workers=3) as pool:
         tasks = []
         for provider, slugs in config.items():
@@ -136,7 +138,10 @@ def scan(config, prior, now, get=fetch):
             result['coverage'].update(batch['coverage'])
             result['history'].update(batch['history'])
             for job in batch['items']:
-                by_url.setdefault(job['url'], job)
+                if job['url'] in by_url:
+                    result['also_observed'].append(job['key'])
+                else:
+                    by_url[job['url']] = job
     result['items'] = list(by_url.values())
     return result
 

@@ -8,9 +8,13 @@ A Python discovery pipeline for defensive security, operations and infrastructur
 
 [Priority queue](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/priority.json) · [Market sample](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/market.json) · [Recovery queue](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/recovery.json) · [Data contracts](docs/contracts.md)
 
-Version 0.4 monitors 260 public board identifiers and ranks title matches with available description signals. Three daily scans have three conditional recovery windows. Stale links remain separate from current results. No paid API or model inference is used by the collector.
+Version 0.5 monitors 260 public board identifiers and ranks title matches with available description signals. Three daily scans have three conditional recovery windows. Stale links remain separate from current results. No paid API or model inference is used by the collector.
 
 **[Open the live shortlist](https://github.com/ZeldrisMercy/cyber-job-radar/tree/data)** · Sorted by defensive security signals and seniority.
+
+[Regional changes](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/changes.json) · [Compare possible duplicates](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/matches.json) · [Board yield and junior titles](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/sources.json)
+
+The live view groups repeated job descriptions while keeping every application link. It flags similar priority listings for comparison. The 36-hour change log distinguishes new observations, possible reposts, changes in skill mentions and listings that reappear. A missing listing still needs verification.
 
 Chainlink Labs currently requires a separate web search after the public API returned 404.
 

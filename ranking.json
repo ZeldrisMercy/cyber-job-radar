@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.5",
   "weights": {
     "defense": 30, "security": 25, "infra_security": 20, "infra": 14, "support": 6,
     "junior": 14, "senior": -40, "mid": -7, "security_plus": 15, "systems": 10,

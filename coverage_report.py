@@ -11,6 +11,8 @@ DOMAINS = {
     'empregare': 'empregare.com',
     'pandape': 'pandape.infojobs.com.br',
 }
+SECURITY_WATCH = ('kryptus.gupy.io', 'ishtecnologia.gupy.io', 'netsecurity.gupy.io',
+                  'vultuscyber.vagas.solides.com.br', 'ntsec.empregare.com')
 DAILY = {'gupy': 4, 'inhire': 2, 'solides': 2, 'empregare': 1, 'pandape': 2}
 
 
@@ -30,7 +32,9 @@ def search_plan(directory, timestamp):
         start = day.toordinal() * count
         targets[portal] = [hosts[(start + i) % len(hosts)] for i in range(count)]
     return dict(schema=1, generated_at=timestamp, local_day=day.isoformat(),
-                status='planned_only', targets=targets)
+                status='planned_only', targets=targets,
+                security_watch=[h for h in SECURITY_WATCH if any(h in v for v in directory.values())
+                                and not any(h in v for v in targets.values())])
 
 
 def summarize(stats, groups, expansion):
