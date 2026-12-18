@@ -26,6 +26,9 @@ def render(folder):
              f"Updated {stats['generated_at'][:16].replace('T', ' ')} UTC · {ok}/{len(coverage)} boards returned listings",
              '', 'Review leads only. Check location, seniority and application status on each employer page. Dates show first observation in UTC.',
              '', '[Brazil](#brazil) · [Remote and regional](#remote-and-regional) · [Other locations](other.json) · [Board health](health.json)', '']
+    if stats.get('alerts'):
+        lines[3:3] = [f"**Coverage alert** · {stats['recovered']} earlier links require confirmation. "
+                      "[Inspect recovery data](recovery.json).", ""]
     for name, heading in [('brazil', 'Brazil'), ('remote', 'Remote and regional')]:
         rows = json.loads((folder / f'{name}.json').read_text())['items']
         lines.extend([f'## {heading}', '', f'{len(rows)} title matches', ''])

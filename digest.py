@@ -1,6 +1,7 @@
 """Build small, public, review-only link feeds from a local scan."""
 from datetime import datetime
 import hashlib
+import recovery
 import json
 from pathlib import Path
 import re
@@ -47,7 +48,7 @@ def digest(report, state):
         geo = f"{job['title']} {job['location'] or ''}"
         group = 'brazil' if BRAZIL.search(geo) else 'remote' if job['regional'] else 'other'
         groups[group].append(dict(title=' '.join(job['title'].split())[:140],
-                                  url=link, first_seen=dates[0]))
+                                  url=link, board='/'.join(job['key'].split('/')[:2]), first_seen=dates[0]))
     for rows in groups.values():
         rows.sort(key=lambda j: (j['first_seen'], j['url']), reverse=True)
     return groups, skipped
@@ -62,10 +63,18 @@ def main():
     report = json.loads(Path('feed.json').read_text())
     statefile = output / 'history.json'
     state = json.loads(statefile.read_text()) if statefile.exists() else {}
+    availability = recovery.reconcile(report, recovery.read(output, 'health', {}))
     groups, skipped = digest(report, state)
     counts = {group: len(rows) for group, rows in groups.items()}
     stats = dict(generated_at=report['generated_at'], unique=len(report['items']),
-                 review=counts, withheld=skipped, coverage=report['coverage'])
+                 review=counts, withheld=skipped, coverage=report['coverage'], schema=2, **availability)
+    cached = recovery.recover(output, stats, groups)
+    stats['recovered'] = len(cached)
+    if stats['alerts']:
+        print('::warning::Coverage degraded. Check health.json and recovery.json.')
+    operations = recovery.rollup(recovery.read(output, 'availability', {}), stats)
+    save(output / 'availability.json', operations)
+    save(output / 'recovery.json', dict(generated_at=report['generated_at'], items=cached))
     print(json.dumps({k: v for k, v in stats.items() if k != 'coverage'}))
     save(output / 'health.json', stats)
     if not report['items']:

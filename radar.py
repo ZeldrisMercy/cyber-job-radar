@@ -21,20 +21,21 @@ class NoRedirect(HTTPRedirectHandler):
 
 def fetch(url):
     request = Request(url, headers={
-        "User-Agent": "CyberJobRadar/0.1 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
+        "User-Agent": "CyberJobRadar/0.2 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
         "Accept": "application/json",
     })
     for attempt in range(3):
+        started = time.monotonic()
         delay = 2 ** attempt
         try:
-            with build_opener(NoRedirect).open(request, timeout=10) as r:
+            with build_opener(NoRedirect).open(request, timeout=20) as r:
                 body = r.read(16_000_001)
                 if len(body) > 16_000_000:
                     raise ValueError("oversize")
                 return json.loads(body)
         except HTTPError as e:
             e.close()
-            if e.code != 429 and not 500 <= e.code < 600:
+            if e.code not in (408, 429) and not 500 <= e.code < 600:
                 raise
             if e.headers.get("Retry-After"):
                 delay = int(e.headers["Retry-After"])
@@ -43,6 +44,9 @@ def fetch(url):
         except (URLError, TimeoutError):
             pass
         if attempt < 2:
+            print(json.dumps(dict(event='retry', host=urlsplit(url).hostname,
+                                  attempt=attempt + 1, delay=delay,
+                                  elapsed_ms=int((time.monotonic() - started) * 1000))))
             time.sleep(delay)
     raise TimeoutError("retry budget")
 
@@ -107,16 +111,20 @@ def scan_provider(config, prior, now, get=fetch):
     health, items = {}, {}
     for provider, boards in config.items():
         denials = 0
+        deadline = time.monotonic() + 540
         for slug in boards:
             print(json.dumps(dict(starting=slug)))
             board = f'{provider}/{slug}'
+            if time.monotonic() >= deadline:
+                health[board] = dict(status='skipped', error='RunBudget')
+                continue
             if denials >= 2:
                 health[board] = dict(status="skipped", error="RepeatedAccessDenial")
                 continue
             started = time.monotonic()
 
             def bounded(url):
-                if time.monotonic() - started > (360 if slug == 'jobgether' else 45):
+                if time.monotonic() >= deadline or time.monotonic() - started > (420 if slug == 'jobgether' else 45):
                     raise TimeoutError("board budget")
                 return get(url)
 

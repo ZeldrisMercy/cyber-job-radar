@@ -5,6 +5,7 @@ on:
     branches: [main]
   schedule:
     - cron: '17 1,9,17 * * *'
+    - cron: '37 5,13,21 * * *'
 permissions:
   contents: read
 concurrency:
@@ -34,7 +35,18 @@ jobs:
             git init -b data public-data
             git -C public-data remote add origin "$url"
           fi
+      - name: Check recovery window
+        id: gate
+        env:
+          TRIGGER: ${{ github.event.schedule }}
+        run: |
+          due=true
+          if [ "$TRIGGER" = '37 5,13,21 * * *' ]; then
+            due=$(python3 recovery.py)
+          fi
+          echo "due=$due" >> "$GITHUB_OUTPUT"
       - name: Collect and check coverage
+        if: steps.gate.outputs.due == 'true'
         run: |
           code=0
           python3 -u radar.py || code=$?
@@ -45,8 +57,9 @@ jobs:
           fi
           python3 digest.py
           python3 review.py
-          jq '{generated_at,unique,review,withheld,status:(.coverage | map(.status) | group_by(.) | map({status:.[0],count:length}))}' public-data/health.json | tee -a "$GITHUB_STEP_SUMMARY"
+          jq '{generated_at,unique,review,withheld,recovered,alerts,status:(.coverage | map(.status) | group_by(.) | map({status:.[0],count:length}))}' public-data/health.json | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Publish compact public feeds
+        if: steps.gate.outputs.due == 'true'
         working-directory: public-data
         env:
           GH_TOKEN: ${{ github.token }}
@@ -54,6 +67,6 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md health.json history.json brazil.json remote.json other.json
+          git add -- README.md health.json recovery.json availability.json history.json brazil.json remote.json other.json
           git commit -m "Refresh public job links ($GITHUB_RUN_ID)"
           git -c credential.helper='!gh auth git-credential' push origin HEAD:refs/heads/data
