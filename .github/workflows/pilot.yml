@@ -56,7 +56,7 @@ jobs:
             exit "$code"
           fi
           python3 digest.py
-          python3 review.py
+          python3 dashboard.py
           jq '{generated_at,unique,review,withheld,recovered,alerts,status:(.coverage | map(.status) | group_by(.) | map({status:.[0],count:length}))}' public-data/health.json | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Publish compact public feeds
         if: steps.gate.outputs.due == 'true'

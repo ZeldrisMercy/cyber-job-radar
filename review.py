@@ -49,7 +49,7 @@ def highlights(folder):
     return lines
 
 
-def render(folder):
+def render(folder, destination=None):
     stats = json.loads((folder / 'health.json').read_text())
     market = json.loads((folder / 'market.json').read_text())
     coverage = stats['coverage']
@@ -92,8 +92,8 @@ def render(folder):
                     lines.append(f"- [{label(copy['board'])} · listing {n}]({copy['url']})")
                 lines.extend(['', '</details>', ''])
         lines.append('')
-    (folder / 'README.md').write_text('\n'.join(lines))
+    (destination or folder / 'README.md').write_text('\n'.join(lines))
 
 
 if __name__ == '__main__':
-    render(Path('public-data'))
+    render(Path('public-data'), Path('local-review.md'))

@@ -3,3 +3,4 @@ feed.tmp
 __pycache__/
 .env
 public-data/
+local-review.md

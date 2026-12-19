@@ -34,7 +34,7 @@ A bilingual title gate controls the roles entering classification. For those rol
 
 Primary scans run at 01:17, 09:17 and 17:17 UTC. Backup ticks at 05:37, 13:37 and 21:37 UTC rescan if the snapshot is at least six hours old or a board did not report OK. These are independent scheduled attempts on the same platform, not a guarantee of uptime. A decline above 50% from at least 20 postings is quarantined. A second comparable positive observation within 20% is accepted. A total outage leaves the last publication in place. Inspect Actions logs, run a manual dispatch and verify timestamps before declaring recovery.
 
-For a local replay use a disposable public-data directory and a copy of the previous public snapshot. Run radar.py, digest.py and review.py in order. Exit 2 from radar.py permits a partial digest. No changes are pushed locally. Keep credentials, personal preferences, applications and message history outside the repository.
+For a local replay use a disposable public-data directory and a copy of the previous public snapshot. Run radar.py, digest.py and dashboard.py in order. Exit 2 from radar.py permits a partial digest. No changes are pushed locally. Keep credentials, personal preferences, applications and message history outside the repository.
 
 ## v0.4 coverage expansion
 
@@ -61,3 +61,9 @@ A new ID outside the observation history produces first_observed. A single match
 An ID still observed outside the regional pool leaves tracking silently. Changes in extracted skill mentions require descriptions on both observations. A promotion to priority has its own event. Extraction or ranking changes can affect these signals. Junior title markers include entry-level terms and selected level I roles. Junior and Brazil security counts exclude held listings. A board may represent an intermediary. Counts cannot establish actual hiring.
 
 The Markdown view groups URLs across boards when normalized title, regional group, remote flag, tier and normalized description hash match. Descriptions must contain at least 500 normalized characters and 60 distinct words and fit within the extraction limit. Copies can have different cities or requisition IDs. Every URL stays in the JSON feeds. Separate priority listings from different boards with matching title, region and remote flag appear for review if at least three skills overlap and the intersection covers at least 75% of the union. Check original requirements and employer identity before combining applications.
+
+## v0.6 dashboard
+
+The data branch README is the public dashboard. Its inputs are health.json, market.json and daily.json. Current coverage and sample totals must agree before publication. The page lists aggregate counts and allowlisted categories only. The provider table separates empty responses from other collection gaps. Current skill shares use the full regional sample, including title-only matches. Daily history keeps the most complete sample for each UTC day, so its newest row may differ from the latest scan.
+
+The public JSON contracts remain available for existing consumers. Prior versions of the data branch are public as well. The optional review.py command writes a detailed local report outside the publication folder. Do not store personal activity in this repository.

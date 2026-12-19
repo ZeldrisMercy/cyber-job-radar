@@ -2,28 +2,17 @@
 
 [![Scan status](https://github.com/ZeldrisMercy/cyber-job-radar/actions/workflows/pilot.yml/badge.svg)](https://github.com/ZeldrisMercy/cyber-job-radar/actions/workflows/pilot.yml)
 
-A Python discovery pipeline for defensive security, operations and infrastructure positions. It checks selected public employer boards, records observation dates and publishes a shortlist for human review. **A successful run can have incomplete coverage.** Check the timestamp and provider status before using a shortlist.
+A Python pipeline for defensive security and infrastructure job research. It monitors selected public boards and measures coverage and skill mentions over time.
 
-## Review the latest run
+**[View the live dashboard on GitHub](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/README.md)** · [Methodology](docs/contracts.md) · [Run history](https://github.com/ZeldrisMercy/cyber-job-radar/actions)
 
-[Priority queue](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/priority.json) · [Market sample](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/market.json) · [Recovery queue](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/recovery.json) · [Data contracts](docs/contracts.md)
+## Dashboard and data boundaries
 
-Version 0.5 monitors 260 public board identifiers and ranks title matches with available description signals. Three daily scans have three conditional recovery windows. Stale links remain separate from current results. No paid API or model inference is used by the collector.
+Version 0.6 renders a Markdown overview on the data branch after each published scan. It shows source health, role mix, skill mentions and the last seven daily samples. The dashboard runs inside GitHub without a separate website, external analytics, API keys or a hosted backend.
 
-**[Open the live shortlist](https://github.com/ZeldrisMercy/cyber-job-radar/tree/data)** · Sorted by defensive security signals and seniority.
+The public dashboard omits individual listings and personalized queues. **The underlying JSON feeds, ranking rules and Git history are public.** Keep private filters, saved jobs, applications and correspondence outside this repository. Changing the landing page does not restrict access to data.
 
-[Regional changes](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/changes.json) · [Compare possible duplicates](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/matches.json) · [Board yield and junior titles](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/sources.json)
-
-The live view groups repeated job descriptions while keeping every application link. It flags similar priority listings for comparison. The 36-hour change log distinguishes new observations, possible reposts, changes in skill mentions and listings that reappear. A missing listing still needs verification.
-
-Chainlink Labs currently requires a separate web search after the public API returned 404.
-
-| File on the data branch | How to use it |
-| --- | --- |
-| [Health](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/health.json) | Check per-board errors, empty responses, skipped requests and unique URL counts. |
-| [Brazil](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/brazil.json) | Review title or location matches for Brazil. Check city, workplace and seniority on the original listing. |
-| [Remote and regional](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/remote.json) | Verify residency and hiring restrictions. A remote label alone does not establish eligibility. |
-| [Other locations](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/other.json) | Inspect remaining title matches for geographic false negatives. |
+Three daily scans have three conditional recovery windows. A successful workflow can have incomplete coverage. Check the timestamp and coverage before interpreting results.
 
 All times use UTC. Scheduled start times are 01:17, 09:17 and 17:17. Delays are possible. Treat a snapshot older than 12 hours as stale. The first observation date describes this scanner's history, not the publication date. Do not infer closure from absence.
 
@@ -42,7 +31,7 @@ python3 -m unittest -v
 python3 radar.py
 ```
 
-Run from the repository root. Exit 0 indicates all configured boards returned listings. Exit 2 signals incomplete coverage. Inspect the JSON lines on stdout for details. Local feed.json contains current listings and first/last observations by posting key. Preserve it between scans. Run `mkdir -p public-data && python3 digest.py` to build review files locally.
+Run from the repository root. Exit 0 indicates all configured boards returned listings. Exit 2 signals incomplete coverage. Inspect the JSON lines on stdout for details. Local feed.json contains current listings and first/last observations by posting key. Preserve it between scans. Run `mkdir -p public-data && python3 digest.py` to build review files locally. Run `python3 dashboard.py` to preview the aggregate report or `python3 review.py` for an untracked local-review.md containing individual links.
 
 For offline search leads, run `python3 radar.py path/to/raw.json > leads.json` with a JSON array of [source, title, absolute URL] triples. This checks URL shape and removes repeated links. Keep inputs outside the repository. Candidate identities, applications, email and credentials do not belong in public outputs.
 
