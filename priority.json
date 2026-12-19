@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:00:13.582739+00:00",
+ "generated_at": "2026-12-19T16:02:26.757944+00:00",
  "items": [
   {
    "board": "ashby/manychat",
@@ -195,28 +195,6 @@
    "url": "https://jobs.lever.co/jobgether/04af50c0-f653-4a61-86df-6c80bde8aef5"
   },
   {
-   "board": "greenhouse/inter",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "security",
-    "mid",
-    "security_plus",
-    "english",
-    "metro"
-   ],
-   "remote_hint": false,
-   "score": 48,
-   "skills": [
-    "Security+",
-    "English"
-   ],
-   "tier": "priority",
-   "title": "CYBER SECURITY ANALYST II | GRC TI MG",
-   "track": "security",
-   "url": "https://job-boards.greenhouse.io/inter/jobs/4760821005"
-  },
-  {
    "board": "ashby/hostinger",
    "description_used": true,
    "first_seen": "2026-12-18",
@@ -341,53 +319,6 @@
    "title": "DevSecOps Engineer",
    "track": "security",
    "url": "https://jobs.lever.co/jobgether/bcb4a9c8-6fee-4d7e-8926-9fc8f3bd8d64"
-  },
-  {
-   "board": "greenhouse/capco",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "infra_security",
-    "english",
-    "brazil_remote"
-   ],
-   "remote_hint": true,
-   "score": 40,
-   "skills": [
-    "Cloud",
-    "Python",
-    "IAM",
-    "English"
-   ],
-   "tier": "priority",
-   "title": "AWS/Azure DevOps - COM INGLÊS | REMOTO",
-   "track": "infra_security",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8476297"
-  },
-  {
-   "board": "greenhouse/aspenviewtech",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "defense",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": 40,
-   "skills": [
-    "Linux",
-    "Networking",
-    "SIEM",
-    "EDR",
-    "Incident response",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "priority",
-   "title": "Incident Response / DFIR",
-   "track": "defense",
-   "url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4559147009"
   },
   {
    "board": "greenhouse/alpaca",

@@ -1588,8 +1588,8 @@
    "junior": 0,
    "junior_examples": [],
    "listings": 73,
-   "priority": 1,
-   "priority_groups": 1,
+   "priority": 0,
+   "priority_groups": 0,
    "regional": 7,
    "status": "ok"
   },
@@ -1746,8 +1746,8 @@
    "junior": 0,
    "junior_examples": [],
    "listings": 660,
-   "priority": 1,
-   "priority_groups": 1,
+   "priority": 0,
+   "priority_groups": 0,
    "regional": 3,
    "status": "ok"
   },
@@ -2106,8 +2106,8 @@
    "junior": 0,
    "junior_examples": [],
    "listings": 80,
-   "priority": 1,
-   "priority_groups": 1,
+   "priority": 0,
+   "priority_groups": 0,
    "regional": 1,
    "status": "ok"
   },
@@ -3125,6 +3125,6 @@
    "status": "ok"
   }
  },
- "generated_at": "2026-12-19T15:00:13.582739+00:00",
+ "generated_at": "2026-12-19T16:02:26.757944+00:00",
  "schema": 1
 }

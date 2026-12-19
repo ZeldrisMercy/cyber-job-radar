@@ -1,31 +1,6 @@
 {
- "generated_at": "2026-12-19T15:00:13.582739+00:00",
+ "generated_at": "2026-12-19T16:02:26.757944+00:00",
  "items": [
-  {
-   "board": "greenhouse/aspenviewtech",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "defense",
-    "systems",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": 40,
-   "skills": [
-    "Linux",
-    "Networking",
-    "SIEM",
-    "EDR",
-    "Incident response",
-    "Firewall",
-    "Python"
-   ],
-   "tier": "priority",
-   "title": "Incident Response / DFIR",
-   "track": "defense",
-   "url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4559147009"
-  },
   {
    "board": "greenhouse/alpaca",
    "description_used": true,
@@ -205,6 +180,7 @@
     "infra_security",
     "junior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -343,6 +319,7 @@
    "reasons": [
     "security",
     "security_plus",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -563,6 +540,7 @@
    "reasons": [
     "security",
     "security_plus",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -670,6 +648,31 @@
    "title": "SOC Analyst",
    "track": "defense",
    "url": "https://jobs.ashbyhq.com/consensys/6151a76b-400a-450d-b6ab-f1494ec2ee4b"
+  },
+  {
+   "board": "greenhouse/aspenviewtech",
+   "description_used": true,
+   "first_seen": "2026-12-17",
+   "reasons": [
+    "defense",
+    "systems",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": 40,
+   "skills": [
+    "Linux",
+    "Networking",
+    "SIEM",
+    "EDR",
+    "Incident response",
+    "Firewall",
+    "Python"
+   ],
+   "tier": "review",
+   "title": "Incident Response / DFIR",
+   "track": "defense",
+   "url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4559147009"
   },
   {
    "board": "ashby/sophos",
@@ -1801,6 +1804,7 @@
    "reasons": [
     "security",
     "english",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -1908,6 +1912,7 @@
    "reasons": [
     "security",
     "english",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -1927,6 +1932,7 @@
    "reasons": [
     "security",
     "english",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -1946,6 +1952,7 @@
    "reasons": [
     "infra_security",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -1969,6 +1976,7 @@
    "reasons": [
     "infra_security",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -2231,6 +2239,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -2279,6 +2288,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -2841,6 +2851,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -3091,6 +3102,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -3250,6 +3262,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -3288,6 +3301,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -3307,6 +3321,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -3365,6 +3380,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -3401,6 +3417,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -3829,6 +3846,7 @@
    "reasons": [
     "infra",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4046,6 +4064,7 @@
    "reasons": [
     "infra",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4234,6 +4253,7 @@
    "reasons": [
     "infra",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4317,6 +4337,7 @@
    "reasons": [
     "infra",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4337,6 +4358,7 @@
    "reasons": [
     "infra",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4359,6 +4381,7 @@
    "reasons": [
     "infra",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4400,6 +4423,7 @@
    "reasons": [
     "infra",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4420,6 +4444,7 @@
    "reasons": [
     "infra",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4441,6 +4466,7 @@
    "reasons": [
     "infra",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -4708,6 +4734,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "infra_security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4728,6 +4755,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "infra_security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4748,6 +4776,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "infra_security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -4786,7 +4815,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra_security"
+    "infra_security",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 20,
@@ -7785,6 +7815,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "infra",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -7840,6 +7871,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "infra",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -8043,6 +8075,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "infra",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -8059,6 +8092,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "infra",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -8225,7 +8259,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8243,7 +8278,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8261,7 +8297,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8279,7 +8316,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8297,7 +8335,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8315,7 +8354,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8333,7 +8373,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8351,7 +8392,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8369,7 +8411,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8387,7 +8430,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8405,7 +8449,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8423,7 +8468,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8441,7 +8487,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8459,7 +8506,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8477,7 +8525,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8495,7 +8544,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8513,7 +8563,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8531,7 +8582,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8549,7 +8601,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8567,7 +8620,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8585,7 +8639,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8603,7 +8658,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8621,7 +8677,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8639,7 +8696,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8657,7 +8715,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8675,7 +8734,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8693,7 +8753,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8711,7 +8772,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8729,7 +8791,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8747,7 +8810,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8765,7 +8829,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8783,7 +8848,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8801,7 +8867,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8819,7 +8886,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8837,7 +8905,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8855,7 +8924,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8873,7 +8943,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8891,7 +8962,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8909,7 +8981,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8927,7 +9000,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8945,7 +9019,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8963,7 +9038,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8981,7 +9057,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -8999,7 +9076,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9017,7 +9095,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9035,7 +9114,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9053,7 +9133,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9071,7 +9152,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9089,7 +9171,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9107,7 +9190,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9125,7 +9209,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9143,7 +9228,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9161,7 +9247,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9179,7 +9266,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9197,7 +9285,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9215,7 +9304,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9233,7 +9323,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9251,7 +9342,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9269,7 +9361,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9287,7 +9380,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9305,7 +9399,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9323,7 +9418,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9341,7 +9437,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9359,7 +9456,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9377,7 +9475,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9395,7 +9494,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9413,7 +9513,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9431,7 +9532,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9449,7 +9551,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9467,7 +9570,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9485,7 +9589,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9503,7 +9608,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9521,7 +9627,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9539,7 +9646,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9557,7 +9665,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9575,7 +9684,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9593,7 +9703,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9611,7 +9722,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9629,7 +9741,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9647,7 +9760,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9665,7 +9779,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9683,7 +9798,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9701,7 +9817,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9719,7 +9836,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9737,7 +9855,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9755,7 +9874,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9773,7 +9893,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9791,7 +9912,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9809,7 +9931,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9827,7 +9950,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9845,7 +9969,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9863,7 +9988,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9881,7 +10007,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9899,7 +10026,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9917,7 +10045,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9935,7 +10064,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9953,7 +10083,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9971,7 +10102,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -9989,7 +10121,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10007,7 +10140,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10025,7 +10159,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10043,7 +10178,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10061,7 +10197,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10079,7 +10216,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10097,7 +10235,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10115,7 +10254,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10133,7 +10273,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10151,7 +10292,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10169,7 +10311,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10187,7 +10330,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10205,7 +10349,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10223,7 +10368,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10241,7 +10387,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10259,7 +10406,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10277,7 +10425,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10295,7 +10444,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10313,7 +10463,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10331,7 +10482,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10349,7 +10501,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10367,7 +10520,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10385,7 +10539,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10403,7 +10558,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10421,7 +10577,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10439,7 +10596,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10457,7 +10615,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10475,7 +10634,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10493,7 +10653,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10511,7 +10672,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10529,7 +10691,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10547,7 +10710,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10565,7 +10729,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10583,7 +10748,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10601,7 +10767,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10619,7 +10786,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10637,7 +10805,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10655,7 +10824,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10673,7 +10843,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10691,7 +10862,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10709,7 +10881,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10727,7 +10900,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10745,7 +10919,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10763,7 +10938,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10781,7 +10957,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10799,7 +10976,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10817,7 +10995,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10835,7 +11014,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10853,7 +11033,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10871,7 +11052,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10889,7 +11071,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10907,7 +11090,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10925,7 +11109,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10943,7 +11128,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10961,7 +11147,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10979,7 +11166,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -10997,7 +11185,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11015,7 +11204,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11033,7 +11223,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11051,7 +11242,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11069,7 +11261,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11087,7 +11280,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11105,7 +11299,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11123,7 +11318,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11141,7 +11337,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11159,7 +11356,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11177,7 +11375,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11195,7 +11394,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11213,7 +11413,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11231,7 +11432,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11249,7 +11451,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11267,7 +11470,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11285,7 +11489,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11303,7 +11508,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11321,7 +11527,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11339,7 +11546,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11357,7 +11565,8 @@
    "description_used": true,
    "first_seen": "2026-12-17",
    "reasons": [
-    "infra"
+    "infra",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": 14,
@@ -11969,6 +12178,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "support",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -13541,6 +13751,7 @@
     "senior",
     "english",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -13984,6 +14195,7 @@
     "senior",
     "english",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -14221,6 +14433,7 @@
     "infra_security",
     "senior",
     "security_plus",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -15249,6 +15462,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -15275,6 +15489,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -15300,6 +15515,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -15324,6 +15540,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -15971,6 +16188,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -16080,6 +16298,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -16102,6 +16321,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -16286,6 +16506,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -16650,6 +16871,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -16696,6 +16918,7 @@
     "senior",
     "english",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -17235,6 +17458,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -17423,6 +17647,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -17709,6 +17934,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -17730,6 +17956,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -17747,6 +17974,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -17845,6 +18073,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -19140,7 +19369,8 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
-    "senior"
+    "senior",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": -15,
@@ -19160,6 +19390,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -19377,7 +19608,8 @@
    "reasons": [
     "infra",
     "senior",
-    "systems"
+    "systems",
+    "verify_scope"
    ],
    "remote_hint": true,
    "score": -16,
@@ -19644,6 +19876,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -19790,6 +20023,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -19899,6 +20133,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -19943,6 +20178,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -19965,6 +20201,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -20154,6 +20391,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -20240,6 +20478,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -20524,6 +20763,7 @@
    "reasons": [
     "infra_security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -21514,6 +21754,7 @@
    "reasons": [
     "infra",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -21877,6 +22118,7 @@
    "reasons": [
     "infra",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -22163,6 +22405,7 @@
    "reasons": [
     "infra",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -23121,6 +23364,7 @@
    "reasons": [
     "security",
     "systems",
+    "verify_scope",
     "scope",
     "verify_location"
    ],
@@ -24154,6 +24398,7 @@
     "security",
     "senior",
     "foreign_only",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -24338,6 +24583,7 @@
     "infra_security",
     "senior",
     "foreign_only",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,
@@ -24358,6 +24604,7 @@
     "infra_security",
     "senior",
     "foreign_only",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": true,

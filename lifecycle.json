@@ -1,7 +1,7 @@
 {
  "baseline": false,
  "events": [],
- "generated_at": "2026-12-19T15:00:13.582739+00:00",
+ "generated_at": "2026-12-19T16:02:26.757944+00:00",
  "records": {
   "0020d05a55662587e747a177600600f0": {
    "board": "greenhouse/sezzle",
@@ -4111,7 +4111,7 @@
     "English",
     "Security+"
    ],
-   "tier": "priority",
+   "tier": "review",
    "title": "CYBER SECURITY ANALYST II | GRC TI MG",
    "url": "https://job-boards.greenhouse.io/inter/jobs/4760821005"
   },
@@ -5070,7 +5070,7 @@
     "Python",
     "SIEM"
    ],
-   "tier": "priority",
+   "tier": "review",
    "title": "Incident Response / DFIR",
    "url": "https://job-boards.greenhouse.io/aspenviewtech/jobs/4559147009"
   },
@@ -14979,7 +14979,7 @@
     "IAM",
     "Python"
    ],
-   "tier": "priority",
+   "tier": "review",
    "title": "AWS/Azure DevOps - COM INGLÊS | REMOTO",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8476297"
   },

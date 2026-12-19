@@ -1,0 +1,69 @@
+{
+ "observations": {
+  "2026-12-18T16:35:45.461182+00:00": {
+   "boards_ok": 260,
+   "boards_total": 260,
+   "junior_titles": 4,
+   "local_day": "2026-12-18",
+   "origin": "daily_backfill",
+   "sample": 1431,
+   "senior_titles": 620,
+   "skills": {
+    "Cloud": 665,
+    "EDR": 116,
+    "English": 160,
+    "Firewall": 152,
+    "IAM": 215,
+    "Incident response": 323,
+    "Linux": 245,
+    "MITRE ATT&CK": 74,
+    "Networking": 420,
+    "Python": 476,
+    "SIEM": 153,
+    "Security+": 32,
+    "Windows Server": 48
+   },
+   "tracks": {
+    "defense": 83,
+    "infra": 509,
+    "infra_security": 182,
+    "security": 356,
+    "support": 301
+   },
+   "with_description": 1417
+  },
+  "2026-12-19T16:02:26.757944+00:00": {
+   "boards_ok": 259,
+   "boards_total": 260,
+   "junior_titles": 8,
+   "local_day": "2026-12-19",
+   "origin": "scan",
+   "sample": 1384,
+   "senior_titles": 603,
+   "skills": {
+    "Cloud": 652,
+    "EDR": 111,
+    "English": 155,
+    "Firewall": 124,
+    "IAM": 205,
+    "Incident response": 311,
+    "Linux": 240,
+    "MITRE ATT&CK": 69,
+    "Networking": 385,
+    "Python": 445,
+    "SIEM": 145,
+    "Security+": 28,
+    "Windows Server": 48
+   },
+   "tracks": {
+    "defense": 81,
+    "infra": 510,
+    "infra_security": 153,
+    "security": 346,
+    "support": 294
+   },
+   "with_description": 1370
+  }
+ },
+ "schema": 1
+}

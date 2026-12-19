@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:00:13.582739+00:00",
+ "generated_at": "2026-12-19T16:02:26.757944+00:00",
  "items": [
   {
    "board": "lever/lvs1",
@@ -180,6 +180,7 @@
     "infra_security",
     "junior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -1804,6 +1805,7 @@
    "reasons": [
     "infra_security",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -2621,6 +2623,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -2727,6 +2730,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -2892,6 +2896,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -2927,6 +2932,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -3072,6 +3078,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -6390,6 +6397,7 @@
    "reasons": [
     "infra",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -6453,6 +6461,7 @@
     "mid",
     "english",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -6606,6 +6615,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "infra_security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -6629,6 +6639,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "infra_security",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -7490,6 +7501,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "infra",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -7562,6 +7574,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "infra",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -7580,6 +7593,7 @@
    "first_seen": "2026-12-18",
    "reasons": [
     "infra",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -7682,6 +7696,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "infra",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -7733,6 +7748,7 @@
    "first_seen": "2026-12-17",
    "reasons": [
     "infra",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -10456,6 +10472,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -10814,6 +10831,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -10837,6 +10855,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -13041,6 +13060,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -13595,6 +13615,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -13619,6 +13640,7 @@
     "infra_security",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -13901,6 +13923,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -14147,6 +14170,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -14246,6 +14270,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -14435,6 +14460,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -14739,6 +14765,7 @@
    "reasons": [
     "security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -20853,6 +20880,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -20875,6 +20903,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -20897,6 +20926,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -20941,6 +20971,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -20963,6 +20994,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -21192,6 +21224,7 @@
     "infra",
     "senior",
     "systems",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -21637,6 +21670,7 @@
    "reasons": [
     "infra_security",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -22341,6 +22375,7 @@
    "reasons": [
     "infra",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -22396,6 +22431,7 @@
    "reasons": [
     "infra",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -22449,6 +22485,7 @@
    "reasons": [
     "infra",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -22695,6 +22732,7 @@
    "reasons": [
     "infra",
     "senior",
+    "verify_scope",
     "verify_location"
    ],
    "remote_hint": false,
@@ -28772,6 +28810,7 @@
    "reasons": [
     "security",
     "systems",
+    "verify_scope",
     "scope",
     "verify_location"
    ],

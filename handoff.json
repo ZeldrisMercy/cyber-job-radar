@@ -1,0 +1,47 @@
+{
+ "alerts": [
+  "ashby/luxor:empty"
+ ],
+ "boards_ok": 259,
+ "boards_total": 260,
+ "changes_36h": {
+  "missing": 1
+ },
+ "generated_at": "2026-12-19T16:02:26.757944+00:00",
+ "local_day": "2026-12-19",
+ "planned_only": {
+  "security_watch": [
+   "kryptus.gupy.io",
+   "ishtecnologia.gupy.io",
+   "netsecurity.gupy.io",
+   "ntsec.empregare.com"
+  ],
+  "targets": {
+   "empregare": [
+    "sicoobunicoob.empregare.com"
+   ],
+   "gupy": [
+    "vemserunifique.gupy.io",
+    "centralailos.gupy.io",
+    "armac.gupy.io",
+    "fpcarreiras.gupy.io"
+   ],
+   "inhire": [
+    "cora.inhire.app",
+    "qive.inhire.app"
+   ],
+   "pandape": [
+    "dxctechnology.pandape.infojobs.com.br",
+    "stefanini.pandape.infojobs.com.br"
+   ],
+   "solides": [
+    "solonetwork.vagas.solides.com.br",
+    "vultuscyber.vagas.solides.com.br"
+   ]
+  }
+ },
+ "priority_count": 15,
+ "recovered": 1,
+ "sample": 1384,
+ "schema": 1
+}

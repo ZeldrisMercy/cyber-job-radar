@@ -136,7 +136,7 @@
    }
   ]
  },
- "generated_at": "2026-12-19T15:00:13.582739+00:00",
+ "generated_at": "2026-12-19T16:02:26.757944+00:00",
  "junior_titles": 8,
  "sample": 1384,
  "schema": 1,
@@ -159,8 +159,8 @@
  },
  "tiers": {
   "hold": 78,
-  "priority": 18,
-  "review": 1288
+  "priority": 15,
+  "review": 1291
  },
  "top_boards": {
   "ashby/clickhouse": 29,
