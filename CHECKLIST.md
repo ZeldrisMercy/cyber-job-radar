@@ -19,6 +19,13 @@ Maintained on the `checklist` branch. [Source](https://github.com/ZeldrisMercy/c
 | R09 | P1 | Proposal | [ ] Validate downstream reader behavior with stale, mixed, missing and partially successful snapshots. Check that missing data cannot appear as a zero result. |
 | R10 | P2 | Requirement | [ ] Rebuild the collector on a clean Linux host and verify deterministic fixture output before adding container deployment. |
 | R11 | P2 | Proposal | [ ] Simulate overlapping runs. Confirm that conflict handling preserves earlier observations with no forced push. |
+| R12 | P0 | Incident | [x] Isolate malformed postings across supported provider boards. Validate partial results, last healthy counts, pagination failures and missing job transitions. |
+| R13 | P1 | Proposal | [ ] Measure stale or closed indexed results on a dated, manually validated sample. Separate employer eligibility and application status from indexed visibility. |
+
+## Dated evidence
+
+- 2026-12-19 · R12 · One malformed title in an Ashby fixture discarded both valid neighbors. Version 0.7.2 retains them and marks the board partial. [Five regression tests](https://github.com/ZeldrisMercy/cyber-job-radar/blob/81ad6c175774d2ef707c928d6f7f985029c11beb/test_isolation.py) cover all three providers. [Production run](https://github.com/ZeldrisMercy/cyber-job-radar/actions/runs/50512840670) passed.
+- 2026-12-19 · R03/R04 · A successful workflow can still have an empty board. Keep nonempty coverage, snapshot freshness and scheduled execution separate. [GitHub scheduling documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) describes possible delays.
 
 ## Adding evidence
 
