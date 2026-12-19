@@ -1,5 +1,9 @@
 # Data contracts and maintenance guide
 
+## Public and local outputs
+
+Since 0.7.1 the public data branch publishes only README.md, market.json (without examples or board rankings), daily.json, cohorts.json and monthly aggregate history. Other reader contracts and recovery settings below describe local or private deployments and earlier releases. The public workflow runs twice daily. Historical Git revisions still include earlier public job feeds. The publication step uses a fixed path list. Never commit an entire local output directory.
+
 Current ranking version 0.7. Availability rules started in 0.2. The original MVP document records design intent. This file describes shipped behavior.
 
 ## Pipeline ownership

@@ -10,21 +10,19 @@ A Python pipeline for defensive security and infrastructure job research. It mon
 
 Version 0.7 renders a Markdown overview on the data branch after each published scan. It shows source health, role mix, skill mentions and the last seven daily samples. The dashboard runs inside GitHub without a separate website, external analytics, API keys or a hosted backend.
 
-The public dashboard omits individual listings and personalized queues. **The underlying JSON feeds, ranking rules and Git history are public.** Keep private filters, saved jobs, applications and correspondence outside this repository. Changing the landing page does not restrict access to data.
+Public reports contain aggregate counts only. Earlier Git revisions include public job links and rankings. Keep private filters, saved jobs, applications and correspondence outside this repository.
 
-Three daily scans have three conditional recovery windows. A successful workflow can have incomplete coverage. Check the timestamp and coverage before interpreting results.
-
-All times use UTC. Scheduled start times are 01:17, 09:17 and 17:17. Delays are possible. Treat a snapshot older than 12 hours as stale. The first observation date describes this scanner's history, not the publication date. Do not infer closure from absence.
+Public scans run at 03:23 and 15:23 UTC. Delays are possible. A successful workflow can have incomplete coverage. Check timestamps and coverage before interpreting results. Detailed review files are built locally, outside the published set.
 
 ## Research history
 
-[Monthly observations](https://github.com/ZeldrisMercy/cyber-job-radar/tree/data/timeline) · [Scan metadata for readers](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/handoff.json)
+[Monthly observations](https://github.com/ZeldrisMercy/cyber-job-radar/tree/data/timeline)
 
 Monthly files preserve each published scan from version 0.7 onward. The initial import uses the best daily samples still available. Counts describe repeated observations, so adding daily totals would overstate unique opportunities. Keep career decisions, research notes and application records in a separate private store.
 
 ## Where coverage comes from
 
-[Contribution by cohort](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/cohorts.json) · [Expansion evidence](docs/expansion.json) · [Daily web search plan](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/search.json)
+[Contribution by cohort](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/cohorts.json) · [Expansion evidence](docs/expansion.json)
 
 The original 101 boards and the 159 additions are measured separately. The optional web search plan rotates across 84 Brazilian portal hosts. It tracks intended searches only. API coverage counts never include these domains.
 
@@ -45,7 +43,7 @@ For offline search leads, run `python3 radar.py path/to/raw.json > leads.json` w
 
 - [Greenhouse](https://docs.greenhouse.io/job-board.html), [Lever](https://github.com/lever/postings-api) and [Ashby](https://developers.ashbyhq.com/docs/public-job-posting-api) use employer identifiers from boards.json. Each provider runs independently. Two consecutive HTTP 403 responses suspend further boards for that provider during the current run.
 - filters.json defines bilingual title and geography hints. They intentionally favor recall. The title gate selects records for bilingual ranking. See ranking.json for weights and skill patterns. It collapses identical URLs and retains distinct requisitions. Similar ads across vendors may remain.
-- Public exports include only review metadata and approved ATS destinations. A custom Greenhouse destination may be converted to a standard board link. Verify it before applying. history.json stores hashed posting keys and observation dates. Git preserves previous snapshots.
+- Public exports include only review metadata and approved ATS destinations. A custom Greenhouse destination may be converted to a standard board link. Verify it before applying. Local history.json stores hashed posting keys and observation dates.
 - LinkedIn, Gupy, InHire, Sólides and other supplementary sources require independent searches. The scheduled Python job does not log into portals or scrape authenticated pages.
 
 The [original design](docs/mvp.md) describes longer-term requirements. Use [workflow logs](https://github.com/ZeldrisMercy/cyber-job-radar/actions) and health.json to evaluate current behavior.

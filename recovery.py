@@ -26,7 +26,7 @@ def due(previous, now):
     """Backup ticks only collect when the primary run was missing or incomplete."""
     return (not previous or age(now, previous['generated_at']) >= timedelta(hours=6)
             or not previous.get('coverage')
-            or any(v['status'] != 'ok' for v in previous['coverage'].values()))
+            or any(v['status'] not in ('ok', 'empty') for v in previous['coverage'].values()))
 
 
 def board_for(row):

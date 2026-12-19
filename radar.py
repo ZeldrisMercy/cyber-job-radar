@@ -1,5 +1,7 @@
 """Public board scanner and offline search result importer."""
 import json
+from email.utils import parsedate_to_datetime
+from http.client import IncompleteRead
 from concurrent.futures import ThreadPoolExecutor
 import re
 import sys
@@ -22,9 +24,21 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def retry_delay(value):
+    """Respect server cooldowns. Defer long or malformed waits to a later run."""
+    try:
+        seconds = int(value)
+    except ValueError:
+        until = parsedate_to_datetime(value)
+        seconds = max(0, (until - datetime.now(timezone.utc)).total_seconds())
+    if not 0 <= seconds <= 30:
+        raise ValueError('defer request')
+    return max(1, seconds)
+
+
 def fetch(url):
     request = Request(url, headers={
-        "User-Agent": "CyberJobRadar/0.7 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
+        "User-Agent": "CyberJobRadar/0.7.1 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
         "Accept": "application/json",
     })
     for attempt in range(3):
@@ -41,10 +55,11 @@ def fetch(url):
             if e.code not in (408, 429) and not 500 <= e.code < 600:
                 raise
             if e.headers.get("Retry-After"):
-                delay = int(e.headers["Retry-After"])
-                if not 0 <= delay <= 30:
-                    raise
-        except (URLError, TimeoutError):
+                try:
+                    delay = retry_delay(e.headers["Retry-After"])
+                except (TypeError, ValueError, OverflowError):
+                    raise e from None
+        except (URLError, TimeoutError, IncompleteRead, ConnectionError, json.JSONDecodeError):
             pass
         if attempt < 2:
             print(json.dumps(dict(event='retry', host=urlsplit(url).hostname,
@@ -78,7 +93,8 @@ def scan_provider(config, prior, now, get=fetch):
     for provider, boards in config.items():
         denials = 0
         deadline = time.monotonic() + FILTERS['budgets']['provider']
-        for slug in boards:
+        # Give long paginated boards the remaining budget after normal boards.
+        for slug in sorted(boards, key=lambda s: FILTERS['budgets']['overrides'].get(f'{provider}/{s}', 0)):
             print(json.dumps(dict(starting=slug)))
             board = f'{provider}/{slug}'
             if time.monotonic() >= deadline:
@@ -98,8 +114,15 @@ def scan_provider(config, prior, now, get=fetch):
                 return get(url)
 
             try:
-                batch = {f'{board}/{key}': item(*fields)
-                         for key, *fields in collect(provider, slug, bounded)}
+                def read_board():
+                    return {f'{board}/{key}': item(*fields)
+                            for key, *fields in collect(provider, slug, bounded)}
+
+                batch = read_board()
+                if not batch and time.monotonic() + 2 < deadline:
+                    print(json.dumps(dict(event='empty_recheck', board=board)))
+                    time.sleep(1)
+                    batch = read_board()
                 denials = 0
                 health[board] = dict(status='ok' if batch else 'empty', count=len(batch))
                 for key, job in batch.items():
