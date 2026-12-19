@@ -1,6 +1,16 @@
-"""Provider-specific mapping. Discard free text after classification."""
+"""Provider adapters. A malformed row yields None. An invalid page raises."""
 import json
 import re
+
+
+def identifier(value):
+    return type(value) in (str, int) and bool(str(value).strip())
+
+
+def postings(data):
+    if not isinstance(data, dict) or not isinstance(data.get('jobs'), list):
+        raise ValueError('schema')
+    return data['jobs']
 
 
 def lever(slug, get):
@@ -14,17 +24,28 @@ def lever(slug, get):
             return
         before = len(seen)
         offset += len(page)
+        overlaps = 0
+        invalid = 0
         for j in page:
+            if not isinstance(j, dict) or not identifier(j.get('id')):
+                invalid += 1
+                yield None
+                continue
             if j['id'] in seen:
+                overlaps += 1
                 continue
             seen.add(j['id'])
-            sections = [v.get('content') for v in j.get('lists') or [] if isinstance(v, dict)]
-            description = ' '.join(filter(None, [j.get('descriptionPlain'), *sections, j.get('additionalPlain')]))
-            yield (j['id'], j['text'], j['hostedUrl'], j['categories'].get('location'),
-                   description, j.get('workplaceType'))
-        if len(seen) == before:
+            try:
+                sections = [v.get('content') for v in j.get('lists') or [] if isinstance(v, dict)]
+                description = ' '.join(filter(None, [j.get('descriptionPlain'), *sections, j.get('additionalPlain')]))
+                location = (j.get('categories') or {}).get('location')
+            except (TypeError, AttributeError):
+                yield None
+                continue
+            yield (j['id'], j.get('text'), j.get('hostedUrl'), location, description, j.get('workplaceType'))
+        if len(seen) == before and not invalid:
             raise ValueError("pagination")
-        if len(seen) - before != len(page):
+        if overlaps:
             print(json.dumps(dict(board=slug, warning="overlapping_pages", offset=offset)))
     raise ValueError("page budget")
 
@@ -37,18 +58,26 @@ def greenhouse(slug, get):
         if str(exc) != 'oversize':
             raise
         data = get(url)
-    if data['meta']['total'] != len(data['jobs']):
+    jobs = postings(data)
+    if data['meta']['total'] != len(jobs):
         raise ValueError("partial")
-    for j in data['jobs']:
-        yield j['id'], j['title'], j['absolute_url'], j['location']['name'], j.get('content'), ''
+    for j in jobs:
+        if not isinstance(j, dict) or not identifier(j.get('id')):
+            yield None
+            continue
+        location = j.get('location')
+        yield (j['id'], j.get('title'), j.get('absolute_url'),
+               location.get('name') if isinstance(location, dict) else None, j.get('content'), '')
 
 
 def ashby(slug, get):
-    data = get(f'https://api.ashbyhq.com/posting-api/job-board/{slug}')
-    for j in data['jobs']:
-        if j['isListed'] is True:
+    for j in postings(get(f'https://api.ashbyhq.com/posting-api/job-board/{slug}')):
+        if not isinstance(j, dict) or not isinstance(j.get('isListed'), bool):
+            yield None
+            continue
+        if j['isListed']:
             mode = 'remote' if j.get('isRemote') is True else j.get('workplaceType')
-            yield (j.get('id') or j['jobUrl'], j['title'], j['jobUrl'], j.get('location'),
+            yield (j.get('id') or j.get('jobUrl'), j.get('title'), j.get('jobUrl'), j.get('location'),
                    j.get('descriptionPlain'), mode)
 
 
@@ -57,5 +86,5 @@ ADAPTERS = {'ashby': ashby, 'greenhouse': greenhouse, 'lever': lever}
 
 def collect(provider, slug, get):
     if not re.fullmatch('[a-zA-Z0-9_-]+', slug):
-        raise ValueError("slug")
+        raise ValueError('slug')
     yield from ADAPTERS[provider](slug, get)

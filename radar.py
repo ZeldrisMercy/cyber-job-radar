@@ -12,7 +12,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import build_opener, HTTPRedirectHandler, Request
 
-from providers import collect, ADAPTERS
+from providers import collect, ADAPTERS, identifier
 from ranking import classify
 from intelligence import references
 
@@ -38,7 +38,7 @@ def retry_delay(value):
 
 def fetch(url):
     request = Request(url, headers={
-        "User-Agent": "CyberJobRadar/0.7.1 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
+        "User-Agent": "CyberJobRadar/0.7.2 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
         "Accept": "application/json",
     })
     for attempt in range(3):
@@ -87,6 +87,32 @@ def import_links(rows):
     return list(found.values())
 
 
+def read_board(provider, slug, get):
+    batch = {}
+    rejected = 0
+    # Iteration errors (network, page count, pagination) invalidate the entire board.
+    for row in collect(provider, slug, get):
+        if (row is None or not identifier(row[0])
+                or not all(isinstance(v, str) for v in row[1:3])
+                or any(v is not None and not isinstance(v, str) for v in row[3:])):
+            rejected += 1
+            continue
+        key, *fields = row
+        try:
+            listing = item(*fields)
+        except ValueError:
+            rejected += 1
+            continue
+        uid = f'{provider}/{slug}/{key}'
+        if uid in batch and batch[uid] != listing:
+            rejected += 1
+            continue
+        batch[uid] = listing
+    if rejected and not batch:
+        raise ValueError('invalid listing')
+    return batch, rejected
+
+
 def scan_provider(config, prior, now, get=fetch):
     history = prior.get('history', {}).copy()
     health, items = {}, {}
@@ -114,17 +140,15 @@ def scan_provider(config, prior, now, get=fetch):
                 return get(url)
 
             try:
-                def read_board():
-                    return {f'{board}/{key}': item(*fields)
-                            for key, *fields in collect(provider, slug, bounded)}
-
-                batch = read_board()
+                batch, rejected = read_board(provider, slug, bounded)
                 if not batch and time.monotonic() + 2 < deadline:
                     print(json.dumps(dict(event='empty_recheck', board=board)))
                     time.sleep(1)
-                    batch = read_board()
+                    batch, rejected = read_board(provider, slug, bounded)
                 denials = 0
                 health[board] = dict(status='ok' if batch else 'empty', count=len(batch))
+                if rejected:
+                    health[board].update(status='partial', rejected=rejected)
                 for key, job in batch.items():
                     first = history.get(key, {}).get('first_seen', now)
                     history[key] = dict(first_seen=first, last_seen=now)

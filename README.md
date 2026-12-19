@@ -47,3 +47,7 @@ For offline search leads, run `python3 radar.py path/to/raw.json > leads.json` w
 - LinkedIn, Gupy, InHire, Sólides and other supplementary sources require independent searches. The scheduled Python job does not log into portals or scrape authenticated pages.
 
 The [original design](docs/mvp.md) describes longer-term requirements. Use [workflow logs](https://github.com/ZeldrisMercy/cyber-job-radar/actions) and health.json to evaluate current behavior.
+
+### Partial board reads in 0.7.2
+
+One malformed posting no longer discards valid listings from the same provider board. A partial read reports the rejected count, preserves the last healthy baseline and cannot trigger missing or unlisted transitions. Its valid rows contribute to the sample, while the board remains outside the healthy count. Unexpected page structures, incomplete pagination and all-invalid batches still fail the board. See [isolation tests](test_isolation.py).

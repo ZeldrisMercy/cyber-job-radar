@@ -4,7 +4,7 @@ from datetime import date, timedelta
 
 
 def snapshot(stats, groups):
-    # Counts use distinct canonical links from successful boards only.
+    # Counts use distinct canonical links from usable rows, including partial boards.
     rows = groups['brazil'] + groups['remote']
     skills = Counter(skill for row in rows for skill in row['skills'])
     coverage = stats['coverage']

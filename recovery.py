@@ -61,7 +61,7 @@ def reconcile(report, previous):
         entry.update(last_good_at=last_good, last_good_count=baseline or 0)
     def healthy(job):
         provider, slug, _ = job['key'].split('/', 2)
-        return report['coverage'][f'{provider}/{slug}']['status'] == 'ok'
+        return report['coverage'][f'{provider}/{slug}']['status'] in ('ok', 'partial')
 
     report['items'] = [job for job in report['items'] if healthy(job)]
     return dict(gap_hours=round(lag, 2) if lag is not None else None, alerts=alerts)
