@@ -13,6 +13,17 @@ def postings(data):
     return data['jobs']
 
 
+def locations(primary, others):
+    """Retain each location as a separate component for regional checks."""
+    if primary is not None and not isinstance(primary, str):
+        return primary
+    values = [primary]
+    if isinstance(others, list):
+        values.extend(x.get('location') if isinstance(x,dict) else x for x in others)
+    names = dict.fromkeys(x.strip() for x in values if isinstance(x,str) and x.strip())
+    return ' | '.join(names) or None
+
+
 def lever(slug, get):
     seen = set()
     offset = 0
@@ -38,7 +49,8 @@ def lever(slug, get):
             try:
                 sections = [v.get('content') for v in j.get('lists') or [] if isinstance(v, dict)]
                 description = ' '.join(filter(None, [j.get('descriptionPlain'), *sections, j.get('additionalPlain')]))
-                location = (j.get('categories') or {}).get('location')
+                categories = j.get('categories') or {}
+                location = locations(categories.get('location'), categories.get('allLocations'))
             except (TypeError, AttributeError):
                 yield None
                 continue
@@ -77,7 +89,8 @@ def ashby(slug, get):
             continue
         if j['isListed']:
             mode = 'remote' if j.get('isRemote') is True else j.get('workplaceType')
-            yield (j.get('id') or j.get('jobUrl'), j.get('title'), j.get('jobUrl'), j.get('location'),
+            yield (j.get('id') or j.get('jobUrl'), j.get('title'), j.get('jobUrl'),
+                   locations(j.get('location'), j.get('secondaryLocations')),
                    j.get('descriptionPlain'), mode)
 
 

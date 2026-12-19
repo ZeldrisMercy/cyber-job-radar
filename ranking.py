@@ -17,7 +17,7 @@ SECURITY = re.compile(r'security|seguranca|cyber|ciber|\b(iam|grc|pam|siem|edr|i
 INFRA = re.compile(r'infra|network|redes|linux|sysadmin|systems? admin|cloud engineer|\b(sre|sysops|devops|n2|l2|tier 2)\b')
 EXCLUDE = re.compile(r'\b(noc|network operations?|service desk|help ?desk|customer support|sales|account executive|recruiter|talent acquisition|customer success|security guard)\b|suporte (?:tecnico )?(?:n1|nivel 1)\b|\b(?:l1|tier 1) (?:it )?support\b')
 FOREIGN = re.compile(r'\b(?:us|usa|united states|uk|eu|emea|canada|europe|india|australia)[ -]only\b|must (?:reside|be (?:based|located)) in (?:the )?(?:united states|us\b|uk\b|europe|canada|india)|(?:active|require[ds]?) (?:a )?(?:us |security |secret )clearance')
-LOCAL = re.compile(r'(?:must (?:live|be (?:based|located)) in|residir em|presencial em) (?:sao paulo|rio de janeiro|curitiba|brasilia|porto alegre)\b')
+LOCAL = re.compile(r'(?:must (?:live|be (?:based|located)) in|residir em|residencia obrigatoria em|presencial em) (?:sao paulo|rio de janeiro|curitiba|brasilia|porto alegre)\b')
 
 
 def normalize(value):
@@ -53,6 +53,12 @@ def classify(title, location='', description='', workplace='', weights=None):
     metro = bool(METRO.search(geo))
     brazil = metro or bool(BRAZIL.search(geo))
     remote = bool(REMOTE.search(geo)) and not re.search(r'\b(no remote|not remote|nao remoto)\b', geo)
+    if brazil and ' | ' in (location or ''):
+        # A remote option attached to a different city is not a Brazil-wide offer.
+        places = [normalize(x) for x in location.split(' | ')]
+        remote = remote and (bool(REMOTE.search(normalize(f"{title} {workplace or ''}")))
+                             or any(REMOTE.search(p) and (BRAZIL.search(p) or METRO.search(p))
+                                    for p in places))
     region = 'brazil' if brazil else 'remote' if remote or re.search(r'latam|latin america|americas|global|south america', geo) else 'other'
     senior = bool(SENIOR.search(title))
     junior = bool(re.search(r'\b(junior|jr|entry[ -]level|trainee|nivel 1|tier 1|l1|n1|(?:analyst|technician|engineer|soc) i)\b', title))

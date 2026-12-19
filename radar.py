@@ -38,7 +38,7 @@ def retry_delay(value):
 
 def fetch(url):
     request = Request(url, headers={
-        "User-Agent": "CyberJobRadar/0.7.2 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
+        "User-Agent": "CyberJobRadar/0.7.3 (+https://github.com/ZeldrisMercy/cyber-job-radar)",
         "Accept": "application/json",
     })
     for attempt in range(3):
