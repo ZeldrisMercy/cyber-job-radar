@@ -1,36 +1,35 @@
 {
- "generated_at": "2026-12-19T00:51:48.551316+00:00",
- "local_day": "2026-12-18",
+ "generated_at": "2026-12-19T06:17:23.980903+00:00",
+ "local_day": "2026-12-19",
  "schema": 1,
  "security_watch": [
   "kryptus.gupy.io",
   "ishtecnologia.gupy.io",
   "netsecurity.gupy.io",
-  "vultuscyber.vagas.solides.com.br",
   "ntsec.empregare.com"
  ],
  "status": "planned_only",
  "targets": {
   "empregare": [
-   "sicoob.empregare.com"
+   "sicoobunicoob.empregare.com"
   ],
   "gupy": [
-   "grupoboticario.gupy.io",
-   "sicredi.gupy.io",
-   "juntoseguros.gupy.io",
-   "cxpbrasil.gupy.io"
+   "vemserunifique.gupy.io",
+   "centralailos.gupy.io",
+   "armac.gupy.io",
+   "fpcarreiras.gupy.io"
   ],
   "inhire": [
-   "loggi.inhire.app",
-   "zummit.inhire.app"
+   "cora.inhire.app",
+   "qive.inhire.app"
   ],
   "pandape": [
-   "sondait.pandape.infojobs.com.br",
-   "minsaitbrasil.pandape.infojobs.com.br"
+   "dxctechnology.pandape.infojobs.com.br",
+   "stefanini.pandape.infojobs.com.br"
   ],
   "solides": [
-   "grupofacil.vagas.solides.com.br",
-   "securityfirst.vagas.solides.com.br"
+   "solonetwork.vagas.solides.com.br",
+   "vultuscyber.vagas.solides.com.br"
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:51:48.551316+00:00",
+ "generated_at": "2026-12-19T06:17:23.980903+00:00",
  "items": [
   {
    "board": "lever/lvs1",
@@ -7469,22 +7469,6 @@
    "url": "https://jobs.ashbyhq.com/Clera/cf0f38fc-756a-4bce-822d-2e259b1d729c"
   },
   {
-   "board": "ashby/clera",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "infra",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": 14,
-   "skills": [],
-   "tier": "review",
-   "title": "Founding Infrastructure Engineer",
-   "track": "infra",
-   "url": "https://jobs.ashbyhq.com/Clera/57bcee70-2829-4cef-a554-cc60b6cf0d26"
-  },
-  {
    "board": "greenhouse/spacexglobal",
    "description_used": true,
    "first_seen": "2026-12-18",
@@ -13737,6 +13721,28 @@
    "title": "Manager, Security Operations Center (SOC)",
    "track": "defense",
    "url": "https://job-boards.greenhouse.io/aloyoga/jobs/6281027004"
+  },
+  {
+   "board": "greenhouse/axon",
+   "description_used": true,
+   "first_seen": "2026-12-19",
+   "reasons": [
+    "support",
+    "senior",
+    "systems",
+    "support_path",
+    "verify_location"
+   ],
+   "remote_hint": false,
+   "score": -12,
+   "skills": [
+    "Networking",
+    "Firewall"
+   ],
+   "tier": "review",
+   "title": "Manager, Technical Support",
+   "track": "support",
+   "url": "https://job-boards.greenhouse.io/axon/jobs/8229988003"
   },
   {
    "board": "greenhouse/zscaler",

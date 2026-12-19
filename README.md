@@ -1,6 +1,6 @@
 # Cyber Job Radar
 
-Updated 2026-12-19 00:51 UTC · 259/260 boards returned listings
+Updated 2026-12-19 06:17 UTC · 259/260 boards returned listings
 **Coverage alert** · 1 earlier links require confirmation. [Inspect recovery data](recovery.json).
 
 
