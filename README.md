@@ -1,6 +1,6 @@
 # Cyber Job Radar · Market overview
 
-**Partial coverage** · 2026-12-19 16:09 UTC · Alerts in this run: 1
+**Partial coverage** · 2026-12-19 16:17 UTC · Alerts in this run: 1
 
 Check the [workflow runs](https://github.com/ZeldrisMercy/cyber-job-radar/actions) if this snapshot is more than 12 hours old.
 
