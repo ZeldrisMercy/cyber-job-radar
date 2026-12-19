@@ -1,146 +1,10 @@
 {
- "alerts": [
-  "ashby/luxor:empty"
- ],
  "boards_ok": 259,
  "boards_total": 260,
- "examples": {
-  "Cloud": [
-   {
-    "board": "ashby/manychat",
-    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
-   },
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/7b0ae31f-3619-44e2-9d52-156cea2314e5"
-   }
-  ],
-  "EDR": [
-   {
-    "board": "ashby/manychat",
-    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
-   },
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
-   }
-  ],
-  "English": [
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91"
-   },
-   {
-    "board": "lever/oowlish",
-    "url": "https://jobs.lever.co/oowlish/e288861b-4713-4420-a429-74e355677da0"
-   }
-  ],
-  "Firewall": [
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91"
-   },
-   {
-    "board": "ashby/hostinger",
-    "url": "https://jobs.ashbyhq.com/hostinger/0277bc89-131f-4448-8e50-9df426f59b9e"
-   }
-  ],
-  "IAM": [
-   {
-    "board": "lever/oowlish",
-    "url": "https://jobs.lever.co/oowlish/e288861b-4713-4420-a429-74e355677da0"
-   },
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/67f87de7-3d5d-41df-bbe4-22a4b5476bb0"
-   }
-  ],
-  "Incident response": [
-   {
-    "board": "ashby/manychat",
-    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
-   },
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
-   }
-  ],
-  "Linux": [
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/455e06f7-65ff-44b0-9c06-ec1540240a91"
-   },
-   {
-    "board": "ashby/hostinger",
-    "url": "https://jobs.ashbyhq.com/hostinger/0277bc89-131f-4448-8e50-9df426f59b9e"
-   }
-  ],
-  "MITRE ATT&CK": [
-   {
-    "board": "ashby/manychat",
-    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
-   },
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
-   }
-  ],
-  "Networking": [
-   {
-    "board": "ashby/manychat",
-    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
-   },
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
-   }
-  ],
-  "Python": [
-   {
-    "board": "ashby/manychat",
-    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
-   },
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
-   }
-  ],
-  "SIEM": [
-   {
-    "board": "ashby/manychat",
-    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
-   },
-   {
-    "board": "lever/jobgether",
-    "url": "https://jobs.lever.co/jobgether/90f44848-e494-4578-a3ef-5673f4c4c651"
-   }
-  ],
-  "Security+": [
-   {
-    "board": "ashby/manychat",
-    "url": "https://jobs.ashbyhq.com/manychat/b85f971d-8fb9-466d-a1c0-c39b8285b894"
-   },
-   {
-    "board": "greenhouse/inter",
-    "url": "https://job-boards.greenhouse.io/inter/jobs/4760821005"
-   }
-  ],
-  "Windows Server": [
-   {
-    "board": "lever/oowlish",
-    "url": "https://jobs.lever.co/oowlish/e288861b-4713-4420-a429-74e355677da0"
-   },
-   {
-    "board": "greenhouse/c6bank",
-    "url": "https://job-boards.greenhouse.io/c6bank/jobs/4741483005"
-   }
-  ]
- },
- "generated_at": "2026-12-19T16:02:26.757944+00:00",
+ "generated_at": "2026-12-19T16:09:56.183824+00:00",
  "junior_titles": 8,
  "sample": 1384,
  "schema": 1,
- "scope": "Unique title-matched Brazil and remote/regional URLs. Mentions, not requirements or eligibility.",
  "senior_titles": 603,
  "skills": {
   "Cloud": 652,
@@ -156,25 +20,6 @@
   "SIEM": 145,
   "Security+": 28,
   "Windows Server": 48
- },
- "tiers": {
-  "hold": 78,
-  "priority": 15,
-  "review": 1291
- },
- "top_boards": {
-  "ashby/clickhouse": 29,
-  "ashby/horizon3ai": 22,
-  "ashby/openai": 96,
-  "ashby/payward": 26,
-  "ashby/sophos": 48,
-  "greenhouse/canonical": 39,
-  "greenhouse/gitlab": 18,
-  "greenhouse/sezzle": 36,
-  "greenhouse/zscaler": 22,
-  "lever/bluelightconsulting": 203,
-  "lever/jobgether": 270,
-  "lever/weloglobal": 106
  },
  "tracks": {
   "defense": 81,
