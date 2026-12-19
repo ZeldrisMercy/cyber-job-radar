@@ -8,13 +8,19 @@ A Python pipeline for defensive security and infrastructure job research. It mon
 
 ## Dashboard and data boundaries
 
-Version 0.6 renders a Markdown overview on the data branch after each published scan. It shows source health, role mix, skill mentions and the last seven daily samples. The dashboard runs inside GitHub without a separate website, external analytics, API keys or a hosted backend.
+Version 0.7 renders a Markdown overview on the data branch after each published scan. It shows source health, role mix, skill mentions and the last seven daily samples. The dashboard runs inside GitHub without a separate website, external analytics, API keys or a hosted backend.
 
 The public dashboard omits individual listings and personalized queues. **The underlying JSON feeds, ranking rules and Git history are public.** Keep private filters, saved jobs, applications and correspondence outside this repository. Changing the landing page does not restrict access to data.
 
 Three daily scans have three conditional recovery windows. A successful workflow can have incomplete coverage. Check the timestamp and coverage before interpreting results.
 
 All times use UTC. Scheduled start times are 01:17, 09:17 and 17:17. Delays are possible. Treat a snapshot older than 12 hours as stale. The first observation date describes this scanner's history, not the publication date. Do not infer closure from absence.
+
+## Research history
+
+[Monthly observations](https://github.com/ZeldrisMercy/cyber-job-radar/tree/data/timeline) · [Scan metadata for readers](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/handoff.json)
+
+Monthly files preserve each published scan from version 0.7 onward. The initial import uses the best daily samples still available. Counts describe repeated observations, so adding daily totals would overstate unique opportunities. Keep career decisions, research notes and application records in a separate private store.
 
 ## Where coverage comes from
 

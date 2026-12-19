@@ -59,6 +59,8 @@ def classify(title, location='', description='', workplace='', weights=None):
     mid = bool(re.search(r'\b(pleno|mid|intermediate|ii)\b', title))
     blocked = (bool(EXCLUDE.search(title)) and not defense) or bool(
         re.search(r'\b(intune|m365|microsoft 365)\b', title) and not security and not specialist)
+    governance = bool(re.search(r'\b(grc|compliance|conformidade)\b', title)) and not defense
+    adjacent = bool(re.search(r'\bdevops\b', title)) and not (security or defense)
     rules = {
         'junior': junior and not senior and not mid, 'senior': senior, 'mid': mid and not senior,
         'security_plus': 'Security+' in skills, 'english': 'English' in skills,
@@ -73,12 +75,15 @@ def classify(title, location='', description='', workplace='', weights=None):
     regional = bool(re.search(r'\b(latam|latin america|americas|worldwide|anywhere|south america)\b', geo))
     if blocked or rules['foreign_only'] or rules['local_only']:
         tier = 'hold'
-    elif (senior or region == 'other' or (track == 'support' and not specialist)
+    elif (governance or adjacent or (region == 'remote' and not remote)
+          or senior or region == 'other' or (track == 'support' and not specialist)
           or (region == 'remote' and not regional)
           or (brazil and not metro and not remote)):
         tier = 'review'
     else:
         tier = 'priority' if score >= 40 else 'review'
+    if governance or adjacent:
+        reasons.append('verify_scope')
     if blocked:
         reasons.append('scope')
     if not (metro or (remote and (brazil or regional))):

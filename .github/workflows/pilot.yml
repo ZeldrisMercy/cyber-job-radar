@@ -57,6 +57,7 @@ jobs:
           fi
           python3 digest.py
           python3 dashboard.py
+          python3 timeline.py
           jq '{generated_at,unique,review,withheld,recovered,alerts,status:(.coverage | map(.status) | group_by(.) | map({status:.[0],count:length}))}' public-data/health.json | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Publish compact public feeds
         if: steps.gate.outputs.due == 'true'
@@ -67,6 +68,6 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- README.md changes.json lifecycle.json matches.json sources.json discovery.json search.json cohorts.json market.json daily.json priority.json health.json recovery.json availability.json history.json brazil.json remote.json other.json
+          git add -- README.md handoff.json timeline/????-??.json changes.json lifecycle.json matches.json sources.json discovery.json search.json cohorts.json market.json daily.json priority.json health.json recovery.json availability.json history.json brazil.json remote.json other.json
           git commit -m "Refresh public job links ($GITHUB_RUN_ID)"
           git -c credential.helper='!gh auth git-credential' push origin HEAD:refs/heads/data

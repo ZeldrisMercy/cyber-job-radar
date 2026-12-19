@@ -1,6 +1,6 @@
 # Data contracts and maintenance guide
 
-Current ranking version 0.5. Availability rules started in 0.2. The original MVP document records design intent. This file describes shipped behavior.
+Current ranking version 0.7. Availability rules started in 0.2. The original MVP document records design intent. This file describes shipped behavior.
 
 ## Pipeline ownership
 
@@ -67,3 +67,9 @@ The Markdown view groups URLs across boards when normalized title, regional grou
 The data branch README is the public dashboard. Its inputs are health.json, market.json and daily.json. Current coverage and sample totals must agree before publication. The page lists aggregate counts and allowlisted categories only. The provider table separates empty responses from other collection gaps. Current skill shares use the full regional sample, including title-only matches. Daily history keeps the most complete sample for each UTC day, so its newest row may differ from the latest scan.
 
 The public JSON contracts remain available for existing consumers. Prior versions of the data branch are public as well. The optional review.py command writes a detailed local report outside the publication folder. Do not store personal activity in this repository.
+
+## v0.7 observation history and reader protocol
+
+Run `python3 timeline.py` after generating the dashboard. Each timeline/YYYY-MM.json groups snapshots by the local calendar in America/Sao_Paulo. The key is the original UTC timestamp. Initial daily imports use origin daily_backfill, while later observations use scan. A replay with conflicting totals stops publication. Only aggregate counts from an explicit allowlist enter the monthly archive. Previous detailed feeds and Git history remain public. Do not upload private research or application decisions here.
+
+Read handoff.json for status and planned targets, then check the same generated_at in the files you consume. The packet contains no job links. A suggested domain is never evidence of a completed search. A successful workflow is never proof a downstream reader consumed it. Store the reader's observation time, evidence, limitations and source timestamp separately. Compare like-for-like samples by coverage, scoring version and observation window. The ranking now flags governance and general DevOps titles for scope review and keeps ambiguous remote locations out of priority.
