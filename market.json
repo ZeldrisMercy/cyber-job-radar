@@ -136,12 +136,12 @@
    }
   ]
  },
- "generated_at": "2026-12-18T23:04:00.786808+00:00",
+ "generated_at": "2026-12-19T00:51:48.551316+00:00",
  "junior_titles": 8,
- "sample": 1385,
+ "sample": 1384,
  "schema": 1,
  "scope": "Unique title-matched Brazil and remote/regional URLs. Mentions, not requirements or eligibility.",
- "senior_titles": 604,
+ "senior_titles": 603,
  "skills": {
   "Cloud": 652,
   "EDR": 111,
@@ -160,11 +160,11 @@
  "tiers": {
   "hold": 78,
   "priority": 18,
-  "review": 1289
+  "review": 1288
  },
  "top_boards": {
   "ashby/clickhouse": 29,
-  "ashby/horizon3ai": 23,
+  "ashby/horizon3ai": 22,
   "ashby/openai": 96,
   "ashby/payward": 26,
   "ashby/sophos": 48,
@@ -181,7 +181,7 @@
   "infra": 510,
   "infra_security": 153,
   "security": 346,
-  "support": 295
+  "support": 294
  },
- "with_description": 1371
+ "with_description": 1370
 }

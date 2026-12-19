@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:04:00.786808+00:00",
+ "generated_at": "2026-12-19T00:51:48.551316+00:00",
  "items": [
   {
    "board": "lever/lvs1",
@@ -6676,23 +6676,6 @@
    "title": "Product Support Specialist (Bengaluru, India)",
    "track": "support",
    "url": "https://job-boards.greenhouse.io/figma/jobs/6223879004"
-  },
-  {
-   "board": "greenhouse/axon",
-   "description_used": true,
-   "first_seen": "2026-12-18",
-   "reasons": [
-    "security",
-    "mid",
-    "verify_location"
-   ],
-   "remote_hint": false,
-   "score": 18,
-   "skills": [],
-   "tier": "review",
-   "title": "Security Officer II",
-   "track": "security",
-   "url": "https://job-boards.greenhouse.io/axon/jobs/6263304003"
   },
   {
    "board": "greenhouse/awin",

@@ -1,6 +1,6 @@
 # Cyber Job Radar
 
-Updated 2026-12-18 23:04 UTC · 259/260 boards returned listings
+Updated 2026-12-19 00:51 UTC · 259/260 boards returned listings
 **Coverage alert** · 1 earlier links require confirmation. [Inspect recovery data](recovery.json).
 
 
@@ -8,13 +8,13 @@ Review leads only. Check location, seniority and application status on each empl
 
 [Brazil](#brazil) · [Remote and regional](#remote-and-regional) · [Other locations](other.json) · [Board health](health.json)
 
-**18 priority leads** from 1385 regional title matches. Scores order the review queue. They do not predict eligibility.
+**18 priority leads** from 1384 regional title matches. Scores order the review queue. They do not predict eligibility.
 
 [Coverage by cohort](cohorts.json) · [Web search plan](search.json) · [Skill mentions](market.json) · [Daily samples](daily.json) · [Availability](availability.json)
 
 ## What changed
 
-Tracking started with this snapshot. Comparisons begin on the next scan.
+Last 36 hours · missing 1
 
 [Event history](changes.json) · [Source performance](sources.json) · [Compare listings](matches.json)
 
@@ -222,7 +222,7 @@ Regional and remote matches excluding held listings and the known aggregator. Ve
 
 ## Remote and regional
 
-1228 title matches
+1227 title matches
 
 
 ### Priority
@@ -1560,7 +1560,6 @@ Regional and remote matches excluding held listings and the known aggregator. Ve
 - **-34** · [Senior Backend Engineer, Autonomous Defense](https://jobs.ashbyhq.com/horizon3ai/6e817127-7746-4b95-b003-0e58cc233bd1) · horizon3ai · SIEM, EDR, Firewall · 2026-12-17
 - **-34** · [Senior/Staff Site Reliability Engineer](https://jobs.ashbyhq.com/horizon3ai/64a3a2aa-eeed-4f86-95ca-716108e507a4) · horizon3ai · Incident response, Cloud, Python · 2026-12-17
 - **-34** · [Director of Engineering, Threat Research](https://jobs.ashbyhq.com/horizon3ai/1437d4b1-69c6-411f-9083-407e9974e119) · horizon3ai · Incident response, Python, MITRE ATT&amp;CK · 2026-12-17
-- **-34** · [Senior Director, Engineering, Precision Defense](https://jobs.ashbyhq.com/horizon3ai/0d8a8c11-975d-4390-bf6d-e0d97237c34c) · horizon3ai · support · 2026-12-17
 - **-34** · [Senior Backend Engineer, Autonomous Defense](https://jobs.ashbyhq.com/horizon3ai/0b1181c8-3848-4267-9917-fb2d5a34ed0f) · horizon3ai · SIEM, EDR, Firewall · 2026-12-17
 - **-34** · [Senior Site Reliability Engineer](https://job-boards.greenhouse.io/sezzle/jobs/7612268003) · sezzle · Cloud, Python · 2026-12-17
 - **-34** · [Senior Site Reliability Engineer](https://job-boards.greenhouse.io/sezzle/jobs/7612263003) · sezzle · Cloud, Python · 2026-12-17

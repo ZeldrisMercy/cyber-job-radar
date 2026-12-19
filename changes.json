@@ -1,7 +1,19 @@
 {
- "baseline": true,
- "counts": {},
- "generated_at": "2026-12-18T23:04:00.786808+00:00",
- "items": [],
+ "baseline": false,
+ "counts": {
+  "missing": 1
+ },
+ "generated_at": "2026-12-19T00:51:48.551316+00:00",
+ "items": [
+  {
+   "at": "2026-12-19T00:51:48.551316+00:00",
+   "board": "ashby/horizon3ai",
+   "kind": "missing",
+   "region": "remote",
+   "tier": "review",
+   "title": "Senior Director, Engineering, Precision Defense",
+   "url": "https://jobs.ashbyhq.com/horizon3ai/0d8a8c11-975d-4390-bf6d-e0d97237c34c"
+  }
+ ],
  "schema": 1
 }

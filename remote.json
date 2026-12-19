@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:04:00.786808+00:00",
+ "generated_at": "2026-12-19T00:51:48.551316+00:00",
  "items": [
   {
    "board": "greenhouse/aspenviewtech",
@@ -22919,23 +22919,6 @@
    "title": "Director of Engineering, Threat Research",
    "track": "support",
    "url": "https://jobs.ashbyhq.com/horizon3ai/1437d4b1-69c6-411f-9083-407e9974e119"
-  },
-  {
-   "board": "ashby/horizon3ai",
-   "description_used": true,
-   "first_seen": "2026-12-17",
-   "reasons": [
-    "support",
-    "senior",
-    "verify_location"
-   ],
-   "remote_hint": true,
-   "score": -34,
-   "skills": [],
-   "tier": "review",
-   "title": "Senior Director, Engineering, Precision Defense",
-   "track": "support",
-   "url": "https://jobs.ashbyhq.com/horizon3ai/0d8a8c11-975d-4390-bf6d-e0d97237c34c"
   },
   {
    "board": "ashby/horizon3ai",
