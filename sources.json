@@ -769,7 +769,7 @@
    "brazil_security": 0,
    "junior": 0,
    "junior_examples": [],
-   "listings": 908,
+   "listings": 907,
    "priority": 0,
    "priority_groups": 0,
    "regional": 96,
@@ -1539,7 +1539,7 @@
    "brazil_security": 0,
    "junior": 0,
    "junior_examples": [],
-   "listings": 423,
+   "listings": 421,
    "priority": 0,
    "priority_groups": 0,
    "regional": 0,
@@ -3125,6 +3125,6 @@
    "status": "ok"
   }
  },
- "generated_at": "2026-12-19T10:57:49.477249+00:00",
+ "generated_at": "2026-12-19T15:00:13.582739+00:00",
  "schema": 1
 }
