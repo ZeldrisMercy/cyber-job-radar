@@ -16,6 +16,28 @@ class Classification(unittest.TestCase):
         for t in ['Suporte N1', 'NOC Analyst', 'Service Desk', 'M365 Analyst']:
             self.assertEqual(classify(t)['tier'], 'hold')
 
+    def test_greenhouse_double_escaped_description(self):
+        # Greenhouse escapes the stored HTML again, so inner entities need a second pass.
+        text = ('&lt;p&gt;MITRE ATT&amp;amp;CK, incident&amp;nbsp;response, '
+                'ingl&amp;ecirc;s avan&amp;ccedil;ado&lt;/p&gt;')
+        expected = {'MITRE ATT&CK', 'Incident response', 'English'}
+        self.assertEqual(set(classify('SOC Analyst', 'Brazil Remote', text)['skills']), expected)
+        plain = 'MITRE ATT&CK, incident response, inglês avançado'
+        self.assertEqual(set(classify('SOC Analyst', 'Brazil Remote', plain)['skills']), expected)
+
+    def test_numbered_senior_levels(self):
+        for title in ['SOC Analyst III', 'SOC Analyst L3', 'SOC Analyst Tier 3', 'Analista SOC N3',
+                      'Analista de Segurança Nível 3', 'Security Engineer IV']:
+            role = classify(title, 'Brazil Remote')
+            self.assertEqual(role['tier'], 'review', title)
+            self.assertIn('senior', role['reasons'])
+        for title in ['SOC Analyst I', 'SOC L1', 'SOC Analyst L2', 'Analista SOC N2']:
+            self.assertNotIn('senior', classify(title, 'Brazil Remote')['reasons'], title)
+
+    def test_dotted_country_abbreviation(self):
+        for text in ['U.S. only', 'US only', 'Must be based in the U.S.', 'Must reside in the US']:
+            self.assertEqual(classify('SOC Analyst', 'Remote - Brazil', text)['tier'], 'hold', text)
+
     def test_geography(self):
         self.assertEqual(classify('SOC Analyst', 'Remote', 'Must be located in São Paulo, Brazil')['tier'], 'hold')
         self.assertEqual(classify('SOC Analyst', 'Remote US only')['tier'], 'hold')
@@ -95,28 +117,6 @@ class Classification(unittest.TestCase):
         self.assertEqual(classify('SOC L1', 'LATAM Remote')['tier'], 'priority')
         self.assertEqual(classify('SOC L1 Global', 'London Remote')['tier'], 'review')
         self.assertFalse(item('Analista de Redes Sociais', 'https://a.test/3')['focus'])
-
-    def test_greenhouse_double_escaped_description(self):
-        # Greenhouse escapes the stored HTML again, so inner entities need a second pass.
-        text = ('&lt;p&gt;MITRE ATT&amp;amp;CK, incident&amp;nbsp;response, '
-                'ingl&amp;ecirc;s avan&amp;ccedil;ado&lt;/p&gt;')
-        expected = {'MITRE ATT&CK', 'Incident response', 'English'}
-        self.assertEqual(set(classify('SOC Analyst', 'Brazil Remote', text)['skills']), expected)
-        plain = 'MITRE ATT&CK, incident response, inglês avançado'
-        self.assertEqual(set(classify('SOC Analyst', 'Brazil Remote', plain)['skills']), expected)
-
-    def test_numbered_senior_levels(self):
-        for title in ['SOC Analyst III', 'SOC Analyst L3', 'SOC Analyst Tier 3', 'Analista SOC N3',
-                      'Analista de Segurança Nível 3', 'Security Engineer IV']:
-            role = classify(title, 'Brazil Remote')
-            self.assertEqual(role['tier'], 'review', title)
-            self.assertIn('senior', role['reasons'])
-        for title in ['SOC Analyst I', 'SOC L1', 'SOC Analyst L2', 'Analista SOC N2']:
-            self.assertNotIn('senior', classify(title, 'Brazil Remote')['reasons'], title)
-
-    def test_dotted_country_abbreviation(self):
-        for text in ['U.S. only', 'US only', 'Must be based in the U.S.', 'Must reside in the US']:
-            self.assertEqual(classify('SOC Analyst', 'Remote - Brazil', text)['tier'], 'hold', text)
 
     def test_noc_vs_soc(self):
         self.assertEqual(classify('Network Operations Engineer', 'Brazil Remote')['tier'], 'hold')
