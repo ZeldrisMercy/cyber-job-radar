@@ -11,12 +11,12 @@ SKILLS = {name: re.compile(pattern) for name, pattern in CONFIG['skills'].items(
 BRAZIL = re.compile(r'\b(brasil|brazil|br|sao paulo|rio de janeiro|curitiba|florianopolis|porto alegre|recife|minas gerais|brasilia|salvador|fortaleza|campinas)\b')
 METRO = re.compile(r'\b(belo horizonte|contagem|betim|nova lima|bh)\b')
 REMOTE = re.compile(r'\b(remote|remot[oa]s?|home office|teletrabalho|work from home|anywhere|worldwide)\b')
-SENIOR = re.compile(r'\b(senior|sr|snr|principal|staff|lead|head|manager|diretor|director|vp|gerente|coordenador|especialista|lider|chief|master|architect|arquiteto|arquiteta|specialist iii|distinguished|executive|ciso)\b')
+SENIOR = re.compile(r'\b(senior|sr|snr|principal|staff|lead|head|manager|diretor|director|vp|gerente|coordenador|especialista|lider|chief|master|architect|arquiteto|arquiteta|specialist iii|distinguished|executive|ciso|iii|iv|(?:l|n|tier |level |nivel )[3-5])\b')
 DEFENSE = re.compile(r'\b(soc|blue team|defensive security|security operations|incident response|resposta a incidentes|csirt|dfir|threat hunting|detection engineer|mdr|sirt|secops)\b')
 SECURITY = re.compile(r'security|seguranca|cyber|ciber|\b(iam|grc|pam|siem|edr|infosec|firewall|devsecops)\b')
 INFRA = re.compile(r'infra|network|redes|linux|sysadmin|systems? admin|cloud engineer|\b(sre|sysops|devops|n2|l2|tier 2)\b')
 EXCLUDE = re.compile(r'\b(noc|network operations?|service desk|help ?desk|customer support|sales|account executive|recruiter|talent acquisition|customer success|security guard)\b|suporte (?:tecnico )?(?:n1|nivel 1)\b|\b(?:l1|tier 1) (?:it )?support\b')
-FOREIGN = re.compile(r'\b(?:us|usa|united states|uk|eu|emea|canada|europe|india|australia)[ -]only\b|must (?:reside|be (?:based|located)) in (?:the )?(?:united states|us\b|uk\b|europe|canada|india)|(?:active|require[ds]?) (?:a )?(?:us |security |secret )clearance')
+FOREIGN = re.compile(r'\b(?:us|u\.s\.|usa|united states|uk|eu|emea|canada|europe|india|australia)[ -]only\b|must (?:reside|be (?:based|located)) in (?:the )?(?:united states|us\b|u\.s\.|uk\b|europe|canada|india)|(?:active|require[ds]?) (?:a )?(?:us |security |secret )clearance')
 LOCAL = re.compile(r'(?:must (?:live|be (?:based|located)) in|residir em|residencia obrigatoria em|presencial em) (?:sao paulo|rio de janeiro|curitiba|brasilia|porto alegre)\b')
 
 
@@ -29,7 +29,9 @@ def classify(title, location='', description='', workplace='', weights=None):
     weights = CONFIG['weights'] if weights is None else weights
     title = normalize(title)
     geo = normalize(f"{title} {location or ''} {workplace or ''}")
-    body = normalize(re.sub(r'<[^>]{1,512}>', ' ', html.unescape((description or '')[:64000])))
+    # Greenhouse returns escaped HTML whose own entities are escaped again.
+    markup = re.sub(r'<[^>]{1,512}>', ' ', html.unescape((description or '')[:64000]))
+    body = normalize(html.unescape(markup))
     signature = None
     if len(body) >= 500 and len(description or '') <= 64000 and len(set(body.split())) >= 60:
         signature = sha256(body.encode()).hexdigest()

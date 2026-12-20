@@ -133,3 +133,10 @@ class Signals(unittest.TestCase):
             hosts = sum(plan['targets'].values(), []) + plan['security_watch']
             self.assertEqual(len(hosts), len(set(hosts)))
             self.assertTrue(set(SECURITY_WATCH) <= set(hosts))
+
+
+class EscapedReferences(unittest.TestCase):
+    def test_greenhouse_escaped_links(self):
+        from intelligence import references
+        self.assertEqual(references('&lt;a href=&quot;https://jobs.lever.co/acme&quot;&gt;x&lt;/a&gt;'),
+                         ['lever/acme'])

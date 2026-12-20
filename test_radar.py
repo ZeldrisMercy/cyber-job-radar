@@ -98,3 +98,16 @@ class Tests(unittest.TestCase):
         from digest import public_url
         row = dict(key='greenhouse/test/123', url='https://boards.greenhouse.io/test/jobs/123')
         self.assertEqual(public_url(row), 'https://job-boards.greenhouse.io/test/jobs/123')
+
+
+class Importer(unittest.TestCase):
+    def test_tracking_parameters_and_bad_rows(self):
+        from radar import import_links
+        rows = [['a', 'SOC Analyst', 'https://www.linkedin.com/jobs/view/123?trk=abc'],
+                ['a', 'SOC Analyst', 'https://www.linkedin.com/jobs/view/123'],
+                ['a', 'SOC Analyst', 'https://example.gupy.io/jobs/99?jobBoardSource=x#top'],
+                ['a', '', 'https://example.gupy.io/jobs/97'],
+                ['a', 'SOC Analyst', 'http://example.gupy.io/jobs/96'],
+                ['a', 'SOC Analyst', 'https://example.org/about']]
+        self.assertEqual([r['url'] for r in import_links(rows)],
+                         ['https://www.linkedin.com/jobs/view/123', 'https://example.gupy.io/jobs/99'])

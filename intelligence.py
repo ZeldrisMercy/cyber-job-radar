@@ -1,5 +1,6 @@
 """Review groups, passive board discovery and per-board signal quality."""
 from collections import Counter, defaultdict
+import html
 import re
 
 from ranking import normalize
@@ -16,7 +17,7 @@ LINK = re.compile(r'https://([a-zA-Z0-9.-]+)/([a-zA-Z0-9_-]{2,64})(?=[/?#"\s<]|$
 def references(description):
     """Extract identifiers only. No link is visited or activated."""
     found = set()
-    for host, slug in LINK.findall((description or '')[:64000]):
+    for host, slug in LINK.findall(html.unescape((description or '')[:64000])):
         if host.lower() in PROVIDER and slug.lower() not in {'embed', 'jobs', 'api', 'apply'}:
             found.add(PROVIDER[host.lower()] + '/' + slug)
     return sorted(found)[:10]

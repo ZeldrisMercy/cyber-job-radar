@@ -80,10 +80,19 @@ def item(title, url, location=None, description='', workplace=''):
 
 
 def import_links(rows):
-    found = {}
+    found, rejected = {}, 0
     for _, title, url in rows:
+        # Identifiers live in the path. Tracking parameters would hide or repeat a listing.
+        url = re.split(r'[?#]', url, maxsplit=1)[0]
         if re.search(r'/(job/[A-Za-z0-9_%=-]+|jobs/\d+|jobs/view/[^/]+|vaga/\d+|Detail/\d+|vaga-[^/]+_\d+|[0-9a-f-]{36}(/[^/]*)?)/?$', url):
-            found[url.rstrip('/')] = item(title, url)
+            try:
+                found[url.rstrip('/')] = item(title, url)
+            except ValueError:
+                rejected += 1
+        else:
+            rejected += 1
+    if rejected:
+        print(json.dumps(dict(event='import_rejected', rows=rejected)), file=sys.stderr)
     return list(found.values())
 
 
