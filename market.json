@@ -1,32 +1,32 @@
 {
  "boards_ok": 259,
  "boards_total": 260,
- "generated_at": "2026-12-21T22:40:35.282404+00:00",
+ "generated_at": "2026-12-22T10:32:55.037441+00:00",
  "junior_titles": 10,
- "sample": 1389,
+ "sample": 1412,
  "schema": 1,
- "senior_titles": 602,
+ "senior_titles": 615,
  "skills": {
-  "Cloud": 666,
-  "EDR": 115,
-  "English": 162,
-  "Firewall": 124,
-  "IAM": 207,
-  "Incident response": 326,
-  "Linux": 243,
-  "MITRE ATT&CK": 68,
-  "Networking": 386,
-  "Python": 441,
-  "SIEM": 141,
-  "Security+": 26,
-  "Windows Server": 50
+  "Cloud": 675,
+  "EDR": 120,
+  "English": 166,
+  "Firewall": 130,
+  "IAM": 214,
+  "Incident response": 331,
+  "Linux": 249,
+  "MITRE ATT&CK": 70,
+  "Networking": 393,
+  "Python": 445,
+  "SIEM": 147,
+  "Security+": 27,
+  "Windows Server": 56
  },
  "tracks": {
-  "defense": 83,
-  "infra": 504,
-  "infra_security": 156,
-  "security": 348,
-  "support": 298
+  "defense": 84,
+  "infra": 503,
+  "infra_security": 160,
+  "security": 359,
+  "support": 306
  },
- "with_description": 1375
+ "with_description": 1398
 }

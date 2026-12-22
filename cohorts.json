@@ -9,20 +9,20 @@
   },
   "ok": 158,
   "priority": 4,
-  "regional": 602
+  "regional": 601
  },
- "generated_at": "2026-12-21T22:40:35.282404+00:00",
+ "generated_at": "2026-12-22T10:32:55.037441+00:00",
  "original": {
   "boards": 101,
-  "brazil": 147,
+  "brazil": 152,
   "by_provider": {
    "ashby": 43,
    "greenhouse": 39,
    "lever": 19
   },
   "ok": 101,
-  "priority": 17,
-  "regional": 787
+  "priority": 18,
+  "regional": 811
  },
  "schema": 1
 }
