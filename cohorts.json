@@ -1,7 +1,7 @@
 {
  "expansion": {
   "boards": 159,
-  "brazil": 46,
+  "brazil": 45,
   "by_provider": {
    "ashby": 80,
    "greenhouse": 65,
@@ -9,20 +9,20 @@
   },
   "ok": 158,
   "priority": 4,
-  "regional": 608
+  "regional": 607
  },
- "generated_at": "2026-12-22T20:54:34.586942+00:00",
+ "generated_at": "2026-12-23T10:32:49.055233+00:00",
  "original": {
   "boards": 101,
-  "brazil": 147,
+  "brazil": 149,
   "by_provider": {
    "ashby": 43,
    "greenhouse": 39,
    "lever": 19
   },
   "ok": 101,
-  "priority": 16,
-  "regional": 801
+  "priority": 15,
+  "regional": 829
  },
  "schema": 1
 }
