@@ -1,13 +1,13 @@
 # Cyber Job Radar · Market overview
 
-**Partial coverage** · 2026-12-25 20:43 UTC · Alerts in this run: 2
+**Partial coverage** · 2026-12-26 10:23 UTC · Alerts in this run: 2
 
 Check the [workflow runs](https://github.com/ZeldrisMercy/cyber-job-radar/actions) if this snapshot is more than 12 hours old.
 
 | Metric | Current scan |
 | --- | ---: |
 | Boards returning listings | 258 / 260 |
-| Distinct URLs across all roles | 26,926 |
+| Distinct URLs across all roles | 26,927 |
 | Regional title matches | 1,332 |
 | Brazil matches | 177 |
 | Remote or regional matches outside the Brazil group | 1,155 |
@@ -56,12 +56,12 @@ Best coverage per UTC day, with ties resolved by recency. Compare similar sample
 
 | Day (UTC) | Boards | Regional links | Junior titles |
 | --- | ---: | ---: | ---: |
+| 2026-12-26 | 258 / 260 | 1,332 | 7 |
 | 2026-12-25 | 258 / 260 | 1,332 | 7 |
 | 2026-12-24 | 258 / 260 | 1,387 | 9 |
 | 2026-12-23 | 259 / 260 | 1,407 | 10 |
 | 2026-12-22 | 259 / 260 | 1,409 | 10 |
 | 2026-12-21 | 259 / 260 | 1,389 | 10 |
 | 2026-12-20 | 259 / 260 | 1,386 | 8 |
-| 2026-12-19 | 259 / 260 | 1,392 | 8 |
 
 [Project](https://github.com/ZeldrisMercy/cyber-job-radar) · [Methodology](https://github.com/ZeldrisMercy/cyber-job-radar/blob/main/docs/contracts.md)
