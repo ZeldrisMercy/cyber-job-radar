@@ -1,16 +1,16 @@
 # Cyber Job Radar · Market overview
 
-**Partial coverage** · 2026-12-26 19:30 UTC · Alerts in this run: 2
+**Partial coverage** · 2026-12-27 10:33 UTC · Alerts in this run: 2
 
 Check the [workflow runs](https://github.com/ZeldrisMercy/cyber-job-radar/actions) if this snapshot is more than 12 hours old.
 
 | Metric | Current scan |
 | --- | ---: |
 | Boards returning listings | 258 / 260 |
-| Distinct URLs across all roles | 26,903 |
-| Regional title matches | 1,332 |
+| Distinct URLs across all roles | 26,827 |
+| Regional title matches | 1,329 |
 | Brazil matches | 177 |
-| Remote or regional matches outside the Brazil group | 1,155 |
+| Remote or regional matches outside the Brazil group | 1,152 |
 | Matches with description text | 98.9% |
 
 Counts cover selected public boards. A listing can appear under multiple URLs. Regional matches include international listings with unverified work eligibility.
@@ -29,9 +29,9 @@ Empty, failed, skipped and quarantined boards do not contribute current matches.
 
 | Category | Links | Share |
 | --- | ---: | ---: |
-| Infrastructure | 487 | 36.6% |
-| Security | 329 | 24.7% |
-| Support | 290 | 21.8% |
+| Infrastructure | 486 | 36.6% |
+| Security | 329 | 24.8% |
+| Support | 288 | 21.7% |
 | Infrastructure and security | 150 | 11.3% |
 | Defensive security | 76 | 5.7% |
 
@@ -39,12 +39,12 @@ Empty, failed, skipped and quarantined boards do not contribute current matches.
 
 | Category | Links | Share |
 | --- | ---: | ---: |
-| Cloud | 651 | 48.9% |
-| Python | 430 | 32.3% |
-| Networking | 360 | 27.0% |
-| Incident response | 331 | 24.8% |
-| Linux | 223 | 16.7% |
-| IAM | 203 | 15.2% |
+| Cloud | 651 | 49.0% |
+| Python | 428 | 32.2% |
+| Networking | 358 | 26.9% |
+| Incident response | 331 | 24.9% |
+| Linux | 221 | 16.6% |
+| IAM | 203 | 15.3% |
 | English | 150 | 11.3% |
 | SIEM | 145 | 10.9% |
 
@@ -56,12 +56,12 @@ Best coverage per UTC day, with ties resolved by recency. Compare similar sample
 
 | Day (UTC) | Boards | Regional links | Junior titles |
 | --- | ---: | ---: | ---: |
+| 2026-12-27 | 258 / 260 | 1,329 | 7 |
 | 2026-12-26 | 258 / 260 | 1,332 | 7 |
 | 2026-12-25 | 258 / 260 | 1,332 | 7 |
 | 2026-12-24 | 258 / 260 | 1,387 | 9 |
 | 2026-12-23 | 259 / 260 | 1,407 | 10 |
 | 2026-12-22 | 259 / 260 | 1,409 | 10 |
 | 2026-12-21 | 259 / 260 | 1,389 | 10 |
-| 2026-12-20 | 259 / 260 | 1,386 | 8 |
 
 [Project](https://github.com/ZeldrisMercy/cyber-job-radar) · [Methodology](https://github.com/ZeldrisMercy/cyber-job-radar/blob/main/docs/contracts.md)
