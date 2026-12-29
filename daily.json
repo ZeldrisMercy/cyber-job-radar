@@ -340,6 +340,37 @@
     "support": 289
    },
    "with_description": 1193
+  },
+  "2026-12-29": {
+   "boards_ok": 257,
+   "boards_total": 260,
+   "generated_at": "2026-12-29T00:14:46.195574+00:00",
+   "junior_titles": 4,
+   "sample": 1146,
+   "senior_titles": 549,
+   "skills": {
+    "Cloud": 530,
+    "EDR": 116,
+    "English": 118,
+    "Firewall": 112,
+    "IAM": 191,
+    "Incident response": 322,
+    "Linux": 208,
+    "MITRE ATT&CK": 63,
+    "Networking": 336,
+    "Python": 417,
+    "SIEM": 148,
+    "Security+": 28,
+    "Windows Server": 34
+   },
+   "tracks": {
+    "defense": 76,
+    "infra": 346,
+    "infra_security": 146,
+    "security": 304,
+    "support": 274
+   },
+   "with_description": 1132
   }
  },
  "schema": 1
