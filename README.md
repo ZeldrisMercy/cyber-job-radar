@@ -1,17 +1,17 @@
 # Cyber Job Radar · Market overview
 
-**Partial coverage** · 2026-12-29 11:23 UTC · Alerts in this run: 3
+**Partial coverage** · 2026-12-29 21:52 UTC · Alerts in this run: 4
 
 Check the [workflow runs](https://github.com/ZeldrisMercy/cyber-job-radar/actions) if this snapshot is more than 12 hours old.
 
 | Metric | Current scan |
 | --- | ---: |
-| Boards returning listings | 257 / 260 |
-| Distinct URLs across all roles | 26,276 |
-| Regional title matches | 1,154 |
-| Brazil matches | 166 |
-| Remote or regional matches outside the Brazil group | 988 |
-| Matches with description text | 98.8% |
+| Boards returning listings | 256 / 260 |
+| Distinct URLs across all roles | 25,569 |
+| Regional title matches | 1,108 |
+| Brazil matches | 169 |
+| Remote or regional matches outside the Brazil group | 939 |
+| Matches with description text | 98.7% |
 
 Counts cover selected public boards. A listing can appear under multiple URLs. Regional matches include international listings with unverified work eligibility.
 
@@ -20,7 +20,7 @@ Counts cover selected public boards. A listing can appear under multiple URLs. R
 | Provider | Returning listings | Empty | Other gaps |
 | --- | ---: | ---: | ---: |
 | Ashby | 122 / 123 | 1 | 0 |
-| Greenhouse | 102 / 104 | 2 | 0 |
+| Greenhouse | 101 / 104 | 3 | 0 |
 | Lever | 33 / 33 | 0 | 0 |
 
 Empty, failed, skipped and quarantined boards do not contribute current matches. Independent portal searches are outside these figures.
@@ -29,24 +29,24 @@ Empty, failed, skipped and quarantined boards do not contribute current matches.
 
 | Category | Links | Share |
 | --- | ---: | ---: |
-| Infrastructure | 341 | 29.5% |
-| Security | 311 | 26.9% |
-| Support | 276 | 23.9% |
-| Infrastructure and security | 149 | 12.9% |
-| Defensive security | 77 | 6.7% |
+| Infrastructure | 334 | 30.1% |
+| Security | 294 | 26.5% |
+| Support | 268 | 24.2% |
+| Infrastructure and security | 139 | 12.5% |
+| Defensive security | 73 | 6.6% |
 
 ## Most mentioned skills
 
 | Category | Links | Share |
 | --- | ---: | ---: |
-| Cloud | 540 | 46.8% |
-| Python | 423 | 36.7% |
-| Networking | 342 | 29.6% |
-| Incident response | 326 | 28.2% |
-| Linux | 210 | 18.2% |
-| IAM | 193 | 16.7% |
-| SIEM | 149 | 12.9% |
-| EDR | 116 | 10.1% |
+| Cloud | 511 | 46.1% |
+| Python | 405 | 36.6% |
+| Networking | 323 | 29.2% |
+| Incident response | 301 | 27.2% |
+| Linux | 198 | 17.9% |
+| IAM | 181 | 16.3% |
+| SIEM | 132 | 11.9% |
+| English | 113 | 10.2% |
 
 Each skill counts once per regional URL. Mentions can overlap and may be optional.
 

@@ -7,22 +7,22 @@
    "greenhouse": 65,
    "lever": 14
   },
-  "ok": 157,
+  "ok": 156,
   "priority": 4,
-  "regional": 557
+  "regional": 558
  },
- "generated_at": "2026-12-29T11:23:05.701915+00:00",
+ "generated_at": "2026-12-29T21:52:28.156331+00:00",
  "original": {
   "boards": 101,
-  "brazil": 123,
+  "brazil": 126,
   "by_provider": {
    "ashby": 43,
    "greenhouse": 39,
    "lever": 19
   },
   "ok": 100,
-  "priority": 12,
-  "regional": 597
+  "priority": 11,
+  "regional": 550
  },
  "schema": 1
 }
