@@ -1,16 +1,16 @@
 # Cyber Job Radar · Market overview
 
-**Partial coverage** · 2026-12-31 11:20 UTC · Alerts in this run: 4
+**Partial coverage** · 2026-12-31 21:27 UTC · Alerts in this run: 4
 
 Check the [workflow runs](https://github.com/ZeldrisMercy/cyber-job-radar/actions) if this snapshot is more than 12 hours old.
 
 | Metric | Current scan |
 | --- | ---: |
 | Boards returning listings | 256 / 260 |
-| Distinct URLs across all roles | 25,483 |
-| Regional title matches | 1,104 |
-| Brazil matches | 164 |
-| Remote or regional matches outside the Brazil group | 940 |
+| Distinct URLs across all roles | 25,307 |
+| Regional title matches | 1,098 |
+| Brazil matches | 162 |
+| Remote or regional matches outside the Brazil group | 936 |
 | Matches with description text | 98.7% |
 
 Counts cover selected public boards. A listing can appear under multiple URLs. Regional matches include international listings with unverified work eligibility.
@@ -29,23 +29,23 @@ Empty, failed, skipped and quarantined boards do not contribute current matches.
 
 | Category | Links | Share |
 | --- | ---: | ---: |
-| Infrastructure | 331 | 30.0% |
-| Security | 298 | 27.0% |
-| Support | 261 | 23.6% |
-| Infrastructure and security | 143 | 13.0% |
-| Defensive security | 71 | 6.4% |
+| Infrastructure | 334 | 30.4% |
+| Security | 299 | 27.2% |
+| Support | 252 | 23.0% |
+| Infrastructure and security | 144 | 13.1% |
+| Defensive security | 69 | 6.3% |
 
 ## Most mentioned skills
 
 | Category | Links | Share |
 | --- | ---: | ---: |
-| Cloud | 513 | 46.5% |
-| Python | 414 | 37.5% |
-| Networking | 326 | 29.5% |
-| Incident response | 307 | 27.8% |
-| Linux | 200 | 18.1% |
-| IAM | 183 | 16.6% |
-| SIEM | 138 | 12.5% |
+| Cloud | 515 | 46.9% |
+| Python | 415 | 37.8% |
+| Networking | 327 | 29.8% |
+| Incident response | 306 | 27.9% |
+| Linux | 203 | 18.5% |
+| IAM | 183 | 16.7% |
+| SIEM | 141 | 12.8% |
 | English | 122 | 11.1% |
 
 Each skill counts once per regional URL. Mentions can overlap and may be optional.
@@ -56,7 +56,7 @@ Best coverage per UTC day, with ties resolved by recency. Compare similar sample
 
 | Day (UTC) | Boards | Regional links | Junior titles |
 | --- | ---: | ---: | ---: |
-| 2026-12-31 | 256 / 260 | 1,104 | 4 |
+| 2026-12-31 | 256 / 260 | 1,098 | 5 |
 | 2026-12-30 | 256 / 260 | 1,078 | 3 |
 | 2026-12-29 | 257 / 260 | 1,154 | 4 |
 | 2026-12-28 | 258 / 260 | 1,207 | 7 |
