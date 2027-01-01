@@ -1,0 +1,37 @@
+{
+ "observations": {
+  "2027-01-01T11:31:36.500506+00:00": {
+   "boards_ok": 256,
+   "boards_total": 260,
+   "junior_titles": 5,
+   "local_day": "2027-01-01",
+   "origin": "scan",
+   "sample": 1098,
+   "senior_titles": 530,
+   "skills": {
+    "Cloud": 515,
+    "EDR": 111,
+    "English": 122,
+    "Firewall": 98,
+    "IAM": 183,
+    "Incident response": 306,
+    "Linux": 203,
+    "MITRE ATT&CK": 56,
+    "Networking": 327,
+    "Python": 415,
+    "SIEM": 141,
+    "Security+": 31,
+    "Windows Server": 38
+   },
+   "tracks": {
+    "defense": 69,
+    "infra": 334,
+    "infra_security": 144,
+    "security": 299,
+    "support": 252
+   },
+   "with_description": 1084
+  }
+ },
+ "schema": 1
+}
